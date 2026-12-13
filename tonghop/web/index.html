@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BTL tổng hợp · Viết chữ trên không → SPI</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <div class="title">
+    <h1>Điều khiển động cơ bằng cử chỉ</h1>
+    <p>Khuôn mặt → khung người → tay phải → chữ viết → byte SPI</p>
+  </div>
+  <div class="chips">
+    <span class="chip" id="chipFace">Xác thực: …</span>
+    <span class="chip" id="chipSpi">SPI: …</span>
+    <span class="chip" id="chipFps">… FPS</span>
+  </div>
+</header>
+
+<div class="banner" id="banner" hidden></div>
+
+<ol class="rail" id="rail">
+  <li data-step="face"><b>1</b><div><strong>Khuôn mặt</strong><span id="railFace">Đang chờ</span></div></li>
+  <li data-step="person"><b>2</b><div><strong>Khung người</strong><span id="railPerson">Đang chờ</span></div></li>
+  <li data-step="hand"><b>3</b><div><strong>Tay phải</strong><span id="railHand">Đang chờ</span></div></li>
+  <li data-step="letter"><b>4</b><div><strong>Chữ viết</strong><span id="railLetter">Đang chờ</span></div></li>
+  <li data-step="spi"><b>5</b><div><strong>Byte SPI</strong><span id="railSpi">Đang chờ</span></div></li>
+</ol>
+
+<main>
+  <section class="stage">
+    <div class="video">
+      <img id="stream" alt="Hình camera có khung người, khuôn mặt, bàn tay và nét chữ">
+      <div class="state" id="writeState">READY</div>
+    </div>
+    <div class="hint">
+      <p id="hint">Đang khởi động…</p>
+      <div class="bar"><i id="progress"></i></div>
+    </div>
+    <ul class="gestures">
+      <li><b>Giơ riêng ngón trỏ, giữ yên</b>Bắt đầu viết</li>
+      <li><b>Chụm ngón cái và trỏ</b>Nhấc bút</li>
+      <li><b>Nắm tay 0,6 giây</b>Kết thúc, nhận dạng</li>
+      <li><b>Mở bàn tay 0,8 giây</b>Viết chữ tiếp</li>
+      <li><b>Dấu V 0,7 giây</b>Huỷ và dừng</li>
+    </ul>
+  </section>
+
+  <aside>
+    <section class="card result">
+      <h2>Chữ nhận dạng</h2>
+      <div class="resultRow">
+        <div class="letter" id="letter">–</div>
+        <img id="glyph" alt="Nét chữ vừa viết" width="112" height="112">
+      </div>
+      <p class="detail" id="resultDetail">Chưa có lần viết nào.</p>
+    </section>
+
+    <section class="card">
+      <h2>Lệnh SPI <small id="spiMode"></small></h2>
+      <div class="bytes" id="bytes">-- --</div>
+      <p class="detail" id="spiDetail">Chưa gửi lệnh nào.</p>
+      <table id="mapping"><thead><tr><th>Chữ</th><th>Hành động</th><th>2 byte (MOSI)</th></tr></thead><tbody></tbody></table>
+      <p class="counts" id="counts"></p>
+      <ul class="events" id="events"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Người trong khung hình</h2>
+      <p class="detail" id="controller">Chưa có người điều khiển.</p>
+      <ul class="faces" id="faces"></ul>
+      <p class="detail" id="handDetail"></p>
+    </section>
+
+    <div class="actions">
+      <button id="stopButton" class="danger">DỪNG (STOP)</button>
+      <button id="clearButton">Xoá nét đang viết</button>
+    </div>
+  </aside>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+{
+  "repos": {
+    "face": "external/BTL-AI",
+    "airwrite": "external/airwrite-ai-spi"
+  },
+  "camera": {
+    "source": "0",
+    "width": 640,
+    "height": 480,
+    "mirror": true,
+    "rtsp_env": "BTL_RTSP_URI"
+  },
+  "face": {
+    "mode": "passive",
+    "config": "config/crowd_auth.yaml",
+    "temporal_profile": "temporal_negative_latch",
+    "isolate_confirmed_spoof": true,
+    "gallery": null,
+    "preferred_member": null,
+    "reverify_ms": 2500,
+    "challenge_session_ms": 60000
+  },
+  "person": {
+    "model": "models/pose_landmarker_lite.task",
+    "max_people": 4,
+    "min_detection_confidence": 0.5,
+    "min_presence_confidence": 0.5,
+    "min_tracking_confidence": 0.5,
+    "min_visibility": 0.5,
+    "always_detect": true,
+    "track_min_iou": 0.3,
+    "track_gap_ms": 400,
+    "crossing_iou": 0.6
+  },
+  "link": {
+    "face_margin": 0.25
+  },
+  "hand": {
+    "model": "models/hand_landmarker.task",
+    "expected_side": "Right",
+    "min_handedness_score": 0.75,
+    "owner_wrist_radius": 0.16,
+    "cross_person_margin": 0.05,
+    "min_wrist_visibility": 0.7,
+    "min_hand_forearm_ratio": 0.3,
+    "min_scale_ratio": 0.7,
+    "min_scale_ratio_unconfirmed": 0.85,
+    "max_scale_ratio": 2.5,
+    "typical_scale_ratio": 1.1,
+    "reach_shoulder_widths": 1.8,
+    "unconfirmed_penalty": 0.2,
+    "score_ambiguity_margin": 0.1,
+    "other_face_reach": 5.0,
+    "other_face_margin": 0.15,
+    "other_face_memory_ms": 4000,
+    "lock_gap_ms": 500,
+    "lock_radius": 0.25
+  },
+  "writing": {
+    "recognition_config": "config/recognition.json",
+    "review_auto_next_ms": 6000,
+    "handsfree": {
+      "max_frame_gap_ms": 400
+    }
+  },
+  "spi": {
+    "protocol": "config/spi_protocol.json",
+    "keepalive": "person",
+    "hand_grace_ms": 400,
+    "journal_directory": "runs/spi"
+  },
+  "web": {
+    "host": "127.0.0.1",
+    "port": 8770,
+    "jpeg_quality": 80
+  }
+}

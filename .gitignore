@@ -1,0 +1,6 @@
+.venv/
+external/
+models/*.task
+runs/
+__pycache__/
+.pytest_cache/

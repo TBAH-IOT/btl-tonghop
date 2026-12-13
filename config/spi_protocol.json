@@ -1,0 +1,47 @@
+{
+  "classes": [
+    "S",
+    "G",
+    "R",
+    "T",
+    "UNKNOWN"
+  ],
+  "mapping_confirmed": false,
+  "control_codes_confirmed": false,
+  "commands": {
+    "S": {
+      "action": "forward",
+      "hex": "E034"
+    },
+    "G": {
+      "action": "reverse",
+      "hex": "FA59"
+    },
+    "R": {
+      "action": "speed_up",
+      "hex": "14DB"
+    },
+    "T": {
+      "action": "speed_down",
+      "hex": "2A33"
+    }
+  },
+  "control": {
+    "stop": "0000",
+    "heartbeat": "A55A"
+  },
+  "spi": {
+    "bus": 0,
+    "device": 0,
+    "mode": 0,
+    "hz": 100000,
+    "gap_ms": 2,
+    "hardware_confirmed": false
+  },
+  "runtime": {
+    "max_frame_age_ms": 500,
+    "max_auth_lease_ms": 500,
+    "heartbeat_ms": 100,
+    "receiver_timeout_ms": 500
+  }
+}
