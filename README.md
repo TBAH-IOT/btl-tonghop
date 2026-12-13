@@ -20,7 +20,7 @@ Camera ─► [BTL-AI] khuôn mặt: TRUE / FALSE / SPOOF
         [airwrite] ngón trỏ ─► nét vẽ ─► model chữ S/G/R/T/UNKNOWN
             │
             ▼
-        [airwrite] SpiEngine ─► 2 byte trên MOSI (mặc định: mô phỏng)
+        [airwrite] SpiEngine ─► 2 byte trên MOSI 
 ```
 
 ## Chạy thử trên Windows
