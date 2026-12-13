@@ -5,8 +5,7 @@ Ghép hai repo của nhóm thành một chương trình chạy được:
 - [BTL-AI](https://github.com/Qoquetoi666666/BTL-AI): nhận diện khuôn mặt, chống giả mạo, nhãn TRUE/FALSE/SPOOF theo từng mặt.
 - [airwrite-ai-spi](https://github.com/TBAH-IOT/airwrite-ai-spi): theo dõi ngón trỏ, nhận dạng chữ S/G/R/T, xuất hai byte SPI.
 
-Phần còn thiếu giữa hai repo là **khung người và cổ tay phải** của đúng người đã xác thực.
-Thư mục này bổ sung phần đó bằng MediaPipe Pose và nối toàn bộ thành một luồng, kèm giao diện web chạy trên máy.
+
 
 ```
 Camera ─► [BTL-AI] khuôn mặt: TRUE / FALSE / SPOOF
