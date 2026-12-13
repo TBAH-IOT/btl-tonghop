@@ -3,10 +3,10 @@
 
 #include <stdint.h>
 
-#define SPI_CMD_FORWARD    0xE034u
-#define SPI_CMD_REVERSE    0xFA59u
-#define SPI_CMD_SPEED_UP   0x14DBu
-#define SPI_CMD_SPEED_DOWN 0x2A33u
+#define SPI_CMD_FORWARD    0x2933u
+#define SPI_CMD_REVERSE    0x1904u
+#define SPI_CMD_SPEED_UP   0x0224u
+#define SPI_CMD_SPEED_DOWN 0x3C9Eu
 #define SPI_CMD_STOP       0x0000u
 #define SPI_CMD_HEARTBEAT  0xA55Au
 
