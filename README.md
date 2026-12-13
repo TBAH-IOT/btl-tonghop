@@ -93,10 +93,10 @@ Bảng mã nằm trong `config/spi_protocol.json`. Giá trị hiện tại là *
 
 | Chữ | Hành động | Hai byte trên MOSI |
 |---|---|---|
-| S | Quay thuận | `0xE0 0x34` |
-| G | Quay ngược | `0xFA 0x59` |
-| R | Tăng tốc | `0x14 0xDB` |
-| T | Giảm tốc | `0x2A 0x33` |
+| S | Quay thuận | `0x29 0x33` |
+| G | Quay ngược | `0x19 0x04` |
+| R | Tăng tốc | `0x02 0x24` |
+| T | Giảm tốc | `0x3C 0x9E` |
 | STOP | Dừng | `0x00 0x00` |
 | Heartbeat | Còn sống | `0xA5 0x5A` |
 
@@ -165,7 +165,7 @@ Cũng có thể thử lại bằng video quay sẵn: `--source duong_dan_video.m
 .venv\Scripts\python.exe -m pytest -q
 ```
 
-50 test chạy toàn luồng với bộ nhận diện giả lập: thành viên viết chữ và ra đúng `E0 34`; tay người ngoài không vẽ được
+50 test chạy toàn luồng với bộ nhận diện giả lập: thành viên viết chữ và ra đúng `29 33`; tay người ngoài không vẽ được
 khi thành viên đứng yên; người ngoài đứng một mình không có quyền; rời khung hình thì huỷ nét và STOP;
 SPOOF giữa chừng thì bỏ nét; ba kiểu keepalive; khung hình cũ không được cấp quyền.
 

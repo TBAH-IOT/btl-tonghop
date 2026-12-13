@@ -14,8 +14,8 @@ int main(void)
 {
     spi_cmd_t s;
     const uint8_t fwd[] = {0x29, 0x33}, rev[] = {0x19, 0x04}, up[] = {0x02, 0x24}, down[] = {0x3C, 0x9E};
-    const uint8_t stop[] = {0x00, 0x00}, hb[] = {0xA5, 0x5A}, swapped[] = {0x34, 0xE0};
-    const uint8_t one[] = {0xE0}, three[] = {0xE0, 0x34, 0x00}, junk[] = {0x12, 0x34};
+    const uint8_t stop[] = {0x00, 0x00}, hb[] = {0xA5, 0x5A}, swapped[] = {0x33, 0x29};
+    const uint8_t one[] = {0x29}, three[] = {0x29, 0x33, 0x00}, junk[] = {0x12, 0x34};
 
     spi_cmd_init(&s, 0);
     assert(spi_cmd_poll(&s, 10000) == SPI_EVT_NONE);
@@ -40,7 +40,7 @@ int main(void)
     assert(!s.running && s.bad_frames == 4);
 
     spi_cmd_on_nss_falling(&s);
-    spi_cmd_on_byte(&s, 0xE0);
+    spi_cmd_on_byte(&s, 0x29);
     assert(spi_cmd_on_nss_rising(&s, 9500) == SPI_EVT_BAD_FRAME);
     assert(frame(&s, fwd, 2, 9600) == SPI_EVT_FORWARD);
 

@@ -22,10 +22,10 @@ mọi thứ dưới đây **chưa được đo trên phần cứng thật**.
 
 | Ý nghĩa | Mã | Byte 1 | Byte 2 |
 |---|---|---|---|
-| S — quay thuận | E034 | `0xE0` | `0x34` |
-| G — quay ngược | FA59 | `0xFA` | `0x59` |
-| R — tăng tốc | 14DB | `0x14` | `0xDB` |
-| T — giảm tốc | 2A33 | `0x2A` | `0x33` |
+| S — quay thuận | 2933 | `0x29` | `0x33` |
+| G — quay ngược | 1904 | `0x19` | `0x04` |
+| R — tăng tốc | 0224 | `0x02` | `0x24` |
+| T — giảm tốc | 3C9E | `0x3C` | `0x9E` |
 | STOP | 0000 | `0x00` | `0x00` |
 | Heartbeat (mỗi 100 ms khi còn quyền) | A55A | `0xA5` | `0x5A` |
 

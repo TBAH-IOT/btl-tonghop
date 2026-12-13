@@ -79,14 +79,14 @@ def test_verified_member_writes_letter_and_two_bytes_go_out(repos, tmp_path):
     state = rig.write()
     assert state["writing"]["state"] == "REVIEW"
     assert state["result"]["accepted"] and state["result"]["label"] == "S"
-    assert state["result"]["spi_outcome"] == "simulated" and state["result"]["spi_bytes"] == "E0 34"
-    assert rig.codes()[0] == "0000" and rig.codes().count("E034") == 1
+    assert state["result"]["spi_outcome"] == "simulated" and state["result"]["spi_bytes"] == "29 33"
+    assert rig.codes()[0] == "0000" and rig.codes().count("2933") == 1
     assert "A55A" in rig.codes()
     assert state["controller"]["identity"] == "xuan_huan" and state["hand"]["verified"]
     assert rig.hands.calls, "hand model must only run inside the controller box"
     for _ in range(40):
         rig.frame([hand(WRIST, pose_name="OPEN")])
-    assert rig.codes().count("E034") == 1
+    assert rig.codes().count("2933") == 1
 
 
 def test_strokes_are_mirrored_to_the_writer_view(repos, tmp_path):
@@ -174,7 +174,7 @@ def test_keepalive_off_puts_only_letter_codes_on_the_wire(repos, tmp_path):
     rig = Rig(repos, tmp_path, spi={"keepalive": "off"})
     rig.member()
     state = rig.write()
-    assert rig.codes() == ["E034"] and state["spi"]["suppressed_control_frames"] > 0
+    assert rig.codes() == ["2933"] and state["spi"]["suppressed_control_frames"] > 0
 
 
 def test_cancel_gesture_sends_stop(repos, tmp_path):
@@ -190,7 +190,7 @@ def test_demo_mode_works_without_faces(repos, tmp_path):
     rig = Rig(repos, tmp_path, face_mode="off")
     rig.member()
     state = rig.write()
-    assert state["controller"]["identity"] == "DEMO" and state["result"]["spi_bytes"] == "E0 34"
+    assert state["controller"]["identity"] == "DEMO" and state["result"]["spi_bytes"] == "29 33"
 
 
 def test_review_returns_to_ready_automatically(repos, tmp_path):
@@ -254,7 +254,7 @@ def test_another_hand_entering_does_not_break_the_stroke(repos, tmp_path):
     assert state["writing"]["strokes"] == 1
     for _ in range(16):
         state = rig.frame([hand((0.62, 0.55), pose_name="OPEN"), hand(WRIST, tip, pose_name="FINISH")])
-    assert state["result"]["accepted"] and state["result"]["spi_bytes"] == "E0 34"
+    assert state["result"]["accepted"] and state["result"]["spi_bytes"] == "29 33"
 
 
 def test_front_person_writes_while_pose_points_at_the_hand_behind(repos, tmp_path):
@@ -272,7 +272,7 @@ def test_front_person_writes_while_pose_points_at_the_hand_behind(repos, tmp_pat
         rig.frame([behind, hand(own_wrist, tip, palm=0.11)])
     for _ in range(16):
         state = rig.frame([behind, hand(own_wrist, tip, palm=0.11, pose_name="FINISH")])
-    assert state["result"]["accepted"] and rig.codes().count("E034") == 1
+    assert state["result"]["accepted"] and rig.codes().count("2933") == 1
 
 
 def test_hand_behind_alone_cannot_start_even_when_pose_points_at_it(repos, tmp_path):
