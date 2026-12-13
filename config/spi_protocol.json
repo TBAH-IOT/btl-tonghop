@@ -11,19 +11,19 @@
   "commands": {
     "S": {
       "action": "forward",
-      "hex": "E034"
+      "hex": "2933"
     },
     "G": {
       "action": "reverse",
-      "hex": "FA59"
+      "hex": "1904"
     },
     "R": {
       "action": "speed_up",
-      "hex": "14DB"
+      "hex": "0224"
     },
     "T": {
       "action": "speed_down",
-      "hex": "2A33"
+      "hex": "3C9E"
     }
   },
   "control": {
