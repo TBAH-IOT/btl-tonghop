@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "candidate": "isolate_confirmed_spoof",
+  "default_policy_unchanged": true,
+  "model_or_threshold_changes": false,
+  "runs": [
+    {
+      "source": "logs/private/20261212T013019-da5cf8c5.jsonl",
+      "sha256": "03288061bd834f48e5c60fd492e68b78693e46a115770a947e42d9219a7732dd",
+      "frames": 1231,
+      "clock_sources": {
+        "APPROXIMATE_LATEST_PER_TRACK_DECISION": 1231
+      },
+      "baseline_label_mismatch_frames": 0,
+      "candidate_changed_label_frames": 0,
+      "results": {
+        "baseline": {
+          "labels": {
+            "UNKNOWN": 4,
+            "PENDING": 818,
+            "TRUE": 409
+          },
+          "auth": {
+            "LOCKED": 91,
+            "CHALLENGE": 731,
+            "VERIFIED": 3,
+            "ARMED": 406
+          },
+          "true_by_track": {
+            "1": 409
+          },
+          "controllable_by_track": {
+            "1": 406
+          }
+        },
+        "candidate": {
+          "labels": {
+            "UNKNOWN": 4,
+            "PENDING": 818,
+            "TRUE": 409
+          },
+          "auth": {
+            "LOCKED": 91,
+            "CHALLENGE": 731,
+            "VERIFIED": 3,
+            "ARMED": 406
+          },
+          "true_by_track": {
+            "1": 409
+          },
+          "controllable_by_track": {
+            "1": 406
+          }
+        }
+      },
+      "scope": "Same recorded upstream identity/PAD/challenge evidence; no inference, ground-truth change or official accuracy"
+    },
+    {
+      "source": "logs/private/20261212T013344-09a77893.jsonl",
+      "sha256": "c24d1752491e7a4cacd4d801e0a1c28a0b9e76c1eb6fb50e0a2d20ea0f71b0b9",
+      "frames": 1057,
+      "clock_sources": {
+        "APPROXIMATE_LATEST_PER_TRACK_DECISION": 1057
+      },
+      "baseline_label_mismatch_frames": 0,
+      "candidate_changed_label_frames": 0,
+      "results": {
+        "baseline": {
+          "labels": {
+            "UNKNOWN": 393,
+            "SPOOF": 286
+          },
+          "auth": {
+            "LOCKED": 679
+          },
+          "true_by_track": {},
+          "controllable_by_track": {}
+        },
+        "candidate": {
+          "labels": {
+            "UNKNOWN": 393,
+            "SPOOF": 286
+          },
+          "auth": {
+            "LOCKED": 679
+          },
+          "true_by_track": {},
+          "controllable_by_track": {}
+        }
+      },
+      "scope": "Same recorded upstream identity/PAD/challenge evidence; no inference, ground-truth change or official accuracy"
+    },
+    {
+      "source": "logs/private/20261212T013702-e7f46ecb.jsonl",
+      "sha256": "3ef01cf4077156d9d06ea7064c37d93f28985e978c5a959adc4c2b162a8c9830",
+      "frames": 828,
+      "clock_sources": {
+        "APPROXIMATE_LATEST_PER_TRACK_DECISION": 828
+      },
+      "baseline_label_mismatch_frames": 0,
+      "candidate_changed_label_frames": 0,
+      "results": {
+        "baseline": {
+          "labels": {
+            "UNKNOWN": 203,
+            "PENDING": 634,
+            "TRUE": 7
+          },
+          "auth": {
+            "LOCKED": 317,
+            "CHALLENGE": 520,
+            "VERIFIED": 1,
+            "ARMED": 6
+          },
+          "true_by_track": {
+            "1": 7
+          },
+          "controllable_by_track": {
+            "1": 6
+          }
+        },
+        "candidate": {
+          "labels": {
+            "UNKNOWN": 203,
+            "PENDING": 634,
+            "TRUE": 7
+          },
+          "auth": {
+            "LOCKED": 330,
+            "CHALLENGE": 507,
+            "VERIFIED": 1,
+            "ARMED": 6
+          },
+          "true_by_track": {
+            "1": 7
+          },
+          "controllable_by_track": {
+            "1": 6
+          }
+        }
+      },
+      "scope": "Same recorded upstream identity/PAD/challenge evidence; no inference, ground-truth change or official accuracy"
+    },
+    {
+      "source": "logs/private/20261212T055703-38008d51.jsonl",
+      "sha256": "3bab7ea435fd99ff060dc5053202b21f72b4190971189345db109a534599b21b",
+      "frames": 757,
+      "clock_sources": {
+        "APPROXIMATE_LATEST_PER_TRACK_DECISION": 757
+      },
+      "baseline_label_mismatch_frames": 0,
+      "candidate_changed_label_frames": 0,
+      "results": {
+        "baseline": {
+          "labels": {
+            "UNKNOWN": 1437
+          },
+          "auth": {
+            "LOCKED": 1437
+          },
+          "true_by_track": {},
+          "controllable_by_track": {}
+        },
+        "candidate": {
+          "labels": {
+            "UNKNOWN": 1437
+          },
+          "auth": {
+            "LOCKED": 1437
+          },
+          "true_by_track": {},
+          "controllable_by_track": {}
+        }
+      },
+      "scope": "Same recorded upstream identity/PAD/challenge evidence; no inference, ground-truth change or official accuracy"
+    },
+    {
+      "source": "logs/private/20261212T060055-2056fec4.jsonl",
+      "sha256": "61b8308859ddb70ea67bbbeedb2b467980a39571f80e77759c7152ff55288593",
+      "frames": 734,
+      "clock_sources": {
+        "APPROXIMATE_LATEST_PER_TRACK_DECISION": 734
+      },
+      "baseline_label_mismatch_frames": 0,
+      "candidate_changed_label_frames": 0,
+      "results": {
+        "baseline": {
+          "labels": {
+            "UNKNOWN": 1393,
+            "PENDING": 52,
+            "SPOOF": 1
+          },
+          "auth": {
+            "LOCKED": 1386,
+            "CHALLENGE": 60
+          },
+          "true_by_track": {},
+          "controllable_by_track": {}
+        },
+        "candidate": {
+          "labels": {
+            "UNKNOWN": 1393,
+            "PENDING": 52,
+            "SPOOF": 1
+          },
+          "auth": {
+            "LOCKED": 1394,
+            "CHALLENGE": 52
+          },
+          "true_by_track": {},
+          "controllable_by_track": {}
+        }
+      },
+      "scope": "Same recorded upstream identity/PAD/challenge evidence; no inference, ground-truth change or official accuracy"
+    }
+  ],
+  "limitations": [
+    "Not a PAD model/crop ablation",
+    "Frame observations are correlated",
+    "Approximate clocks cannot prove equality at unlogged deadline boundaries",
+    "No official APCER/BPCER or outsider FAR from these mixed recordings"
+  ]
+}

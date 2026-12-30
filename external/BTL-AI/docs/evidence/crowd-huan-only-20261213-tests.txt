@@ -1,0 +1,16 @@
+Diagnostic directory: /tmp/tmp3e15urei/logs/private/crowd_diagnostic_20261213T052553389528Z
+Saved diagnostic image 1 | detected faces: 0
+Saved diagnostic image 2 | detected faces: 0
+Saved diagnostic image 3 | detected faces: 0
+Saved diagnostic image 4 | detected faces: 0
+Saved diagnostic image 5 | detected faces: 0
+Saved diagnostic image 6 | detected faces: 0
+Saved diagnostic image 7 | detected faces: 0
+Saved diagnostic image 8 | detected faces: 0
+Saved diagnostic image 9 | detected faces: 0
+Saved diagnostic image 10 | detected faces: 0
+----------------------------------------------------------------------
+Ran 706 tests in 11.305s
+
+OK
+Deleted local diagnostic PNGs: 10

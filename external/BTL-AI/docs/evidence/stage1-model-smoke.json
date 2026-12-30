@@ -1,0 +1,24 @@
+{
+  "is_live_camera_test": false,
+  "fixture": "Two copies of face crop from user-provided assignment image.png; composed in memory only",
+  "original_image_sha256": "9789260e7191901f0c7ab579671a52862fac0109a27d9b1749e5e33083b63389",
+  "model_sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+  "model_source_revision": "48b10fa505aeb51fbd127fc60a5c660040e823b7",
+  "opencv_backend": "DNN_BACKEND_OPENCV / DNN_TARGET_CPU",
+  "detections_in_composed_image": 2,
+  "first_ids": [
+    1,
+    2
+  ],
+  "repeated_frame_ids": [
+    1,
+    2
+  ],
+  "blank_frame_detections": 0,
+  "returning_face_ids": [
+    3,
+    4
+  ],
+  "checks_passed": true,
+  "limitation": "No claim of live-person recall, identity, liveness, webcam FPS or real 3-person tracking."
+}

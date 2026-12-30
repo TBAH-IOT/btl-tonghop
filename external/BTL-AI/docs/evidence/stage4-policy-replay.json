@@ -1,0 +1,164 @@
+{
+  "kind": "authorization_policy_simulation_on_recorded_stage3_metadata",
+  "authorization_config": {
+    "max_frame_age_ms": 500,
+    "max_observation_gap_ms": 500,
+    "session_max_ms": 10000
+  },
+  "method": [
+    "Run the stage4 policy on logged track/identity/liveness metadata; no camera, encoder, PAD inference or active challenge is rerun.",
+    "Current detections are reconstructed from current track boxes/confidence/quality because older face_frame events do not include the original detector list.",
+    "The reconstructed detection count is checked against detected_faces for every source frame.",
+    "now_ms equals the source arrival timestamp: simulated extra inference latency is zero. Separate session tests cover expiry during inference.",
+    "Recorded operator case labels are retained as context, never used by authorization decisions."
+  ],
+  "trials": [
+    {
+      "source_session_id": "20261103T190252-6b211773",
+      "operator_case_context": "genuine_incomplete_control",
+      "source_audit_sha256": "1a5126b7efa1a21a407529cc6c1030dce85fdaa19bb1bf55cf0456b103798019",
+      "source_stage": 3,
+      "simulated_stage": 4,
+      "frames_processed": 898,
+      "authorization_decision_record_counts": {
+        "LOCKED": 268,
+        "CHALLENGE": 630
+      },
+      "reason_counts": {
+        "IDENTITY_NOT_CONFIRMED": 45,
+        "LIVENESS_NOT_CONFIRMED": 71,
+        "PAD_NOT_LIVE": 117,
+        "LOW_QUALITY": 23,
+        "TRACK_OCCLUDED": 3,
+        "TRACK_REACQUIRED": 3,
+        "CHALLENGE_PENDING": 630,
+        "IDENTITY_CHANGED": 6
+      },
+      "logical_safe_stop_requests": 0,
+      "final_auth_status": "LOCKED",
+      "commands_emitted": 0
+    },
+    {
+      "source_session_id": "20261103T190646-2c11fb38",
+      "operator_case_context": "genuine_successful_retry",
+      "source_audit_sha256": "692b6e09bd396a3a2c86f6640493acc0e8918d3ac34de0bfcfd99454c07a39ce",
+      "source_stage": 3,
+      "simulated_stage": 4,
+      "frames_processed": 900,
+      "authorization_decision_record_counts": {
+        "LOCKED": 97,
+        "CHALLENGE": 537,
+        "VERIFIED": 3,
+        "ARMED": 266
+      },
+      "reason_counts": {
+        "IDENTITY_NOT_CONFIRMED": 23,
+        "LOW_QUALITY": 19,
+        "LIVENESS_NOT_CONFIRMED": 46,
+        "CHALLENGE_PENDING": 537,
+        "TRACK_LOST": 1,
+        "TRACK_OCCLUDED": 6,
+        "FRESH_CHALLENGE_VERIFIED": 3,
+        "AUTHENTICATED_CURRENT_TRACK": 266,
+        "IDENTITY_CHANGED": 2
+      },
+      "logical_safe_stop_requests": 3,
+      "final_auth_status": "LOCKED",
+      "commands_emitted": 0
+    },
+    {
+      "source_session_id": "20261103T185213-05860e5c",
+      "operator_case_context": "operator_confirmed_phone_replay",
+      "source_audit_sha256": "d8eaf818d0e15a9af0cd98c6eb4d506c9a6b99c2a868135644d39e31a201a44f",
+      "source_stage": 3,
+      "simulated_stage": 4,
+      "frames_processed": 1462,
+      "authorization_decision_record_counts": {
+        "LOCKED": 1462
+      },
+      "reason_counts": {
+        "IDENTITY_NOT_CONFIRMED": 172,
+        "LOW_QUALITY": 301,
+        "PAD_NOT_LIVE": 985,
+        "TRACK_OCCLUDED": 2,
+        "TRACK_REACQUIRED": 2
+      },
+      "logical_safe_stop_requests": 0,
+      "final_auth_status": "LOCKED",
+      "commands_emitted": 0
+    },
+    {
+      "source_session_id": "20261103T180952-9f7819f4",
+      "operator_case_context": "earlier_replay_with_passive_live",
+      "source_audit_sha256": "5d42c45d8dc5a8e9cec6d0a1fa8ab58289062dfe990c941d4f9ecf652ca97ec9",
+      "source_stage": 3,
+      "simulated_stage": 4,
+      "frames_processed": 1146,
+      "authorization_decision_record_counts": {
+        "LOCKED": 200,
+        "CHALLENGE": 102
+      },
+      "reason_counts": {
+        "LOW_QUALITY": 101,
+        "TRACK_OCCLUDED": 88,
+        "TRACK_REACQUIRED": 4,
+        "IDENTITY_NOT_CONFIRMED": 4,
+        "PAD_NOT_LIVE": 1,
+        "LIVENESS_NOT_CONFIRMED": 2,
+        "CHALLENGE_PENDING": 102
+      },
+      "logical_safe_stop_requests": 0,
+      "final_auth_status": "LOCKED",
+      "commands_emitted": 0
+    },
+    {
+      "source_session_id": "20261103T134929-ddcd4459",
+      "operator_case_context": "phone_photo_scored_trial",
+      "source_audit_sha256": "f869268adb7ad19120960a284b5d6017b5d215134cc8dccfa72ce436be876ba9",
+      "source_stage": 3,
+      "simulated_stage": 4,
+      "frames_processed": 534,
+      "authorization_decision_record_counts": {
+        "LOCKED": 502
+      },
+      "reason_counts": {
+        "LOW_QUALITY": 77,
+        "TRACK_OCCLUDED": 46,
+        "IDENTITY_NOT_CONFIRMED": 45,
+        "TRACK_REACQUIRED": 2,
+        "PAD_NOT_LIVE": 332
+      },
+      "logical_safe_stop_requests": 0,
+      "final_auth_status": "LOCKED",
+      "commands_emitted": 0
+    },
+    {
+      "source_session_id": "20261103T182230-071a825b",
+      "operator_case_context": "printed_photo_scored_trial",
+      "source_audit_sha256": "3fa885da19f7bb09454d23ff32a66c716a5fedbf428cccd67c3be64bbf2270b9",
+      "source_stage": 3,
+      "simulated_stage": 4,
+      "frames_processed": 1014,
+      "authorization_decision_record_counts": {
+        "LOCKED": 1060
+      },
+      "reason_counts": {
+        "LOW_QUALITY": 77,
+        "TRACK_OCCLUDED": 48,
+        "IDENTITY_NOT_CONFIRMED": 483,
+        "PAD_NOT_LIVE": 450,
+        "TRACK_REACQUIRED": 2
+      },
+      "logical_safe_stop_requests": 0,
+      "final_auth_status": "LOCKED",
+      "commands_emitted": 0
+    }
+  ],
+  "limitations": [
+    "Offline logic verification is not a stage4 webcam acceptance test or an accuracy/grade claim.",
+    "Reconstructed detection metadata and simulated zero extra latency do not reproduce every runtime condition.",
+    "No gestures, command byte mapping, SPI or motor control are implemented by this simulation.",
+    "The earlier passive LIVE replay weakness remains documented even though an incomplete challenge grants no control.",
+    "Only aggregate counts and source hashes are exported; no face geometry, embeddings or pixels are included."
+  ]
+}

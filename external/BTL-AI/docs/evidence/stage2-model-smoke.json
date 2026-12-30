@@ -1,0 +1,25 @@
+{
+  "is_live_camera_test": false,
+  "fixture": "Two copies of face crop from user-provided assignment image.png, composed in memory only",
+  "original_image_sha256": "9789260e7191901f0c7ab579671a52862fac0109a27d9b1749e5e33083b63389",
+  "model_sha256": "0ba9fbfa01b5270c96627c4ef784da859931e02f04419c829e83484087c34e79",
+  "model_source_revision": "48b10fa505aeb51fbd127fc60a5c660040e823b7",
+  "opencv_backend": "DNN_BACKEND_OPENCV / DNN_TARGET_CPU",
+  "detections": 2,
+  "embedding_dimensions": [
+    128,
+    128
+  ],
+  "embedding_norms": [
+    1.0,
+    0.9999999403953552
+  ],
+  "same_fixture_cosine": 0.9768731594085693,
+  "probe_match": {
+    "identity": "member_001",
+    "score": 0.9768731489556557,
+    "reason": "MATCHED"
+  },
+  "checks_passed": true,
+  "limitation": "Wiring smoke only. Not independent subjects, recognition accuracy, enrollment, liveness, authorization, or webcam recognition FPS. No embeddings saved."
+}

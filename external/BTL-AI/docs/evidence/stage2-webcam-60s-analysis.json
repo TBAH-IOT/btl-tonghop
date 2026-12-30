@@ -1,0 +1,106 @@
+{
+  "capture_session_id": "20261103T124557-53e64c0a",
+  "frames_analyzed": 1055,
+  "detection_count_distribution": {
+    "1": 100,
+    "2": 955
+  },
+  "per_track": {
+    "1": {
+      "identity_observations": 739,
+      "identity_counts": {
+        "UNKNOWN": 235,
+        "member_001": 504
+      },
+      "reason_counts": {
+        "STABILIZING": 71,
+        "MATCHED": 504,
+        "LOW_QUALITY": 149,
+        "BELOW_THRESHOLD": 1,
+        "TRACK_OCCLUDED": 13,
+        "TRACK_REACQUIRED": 1
+      },
+      "epochs": [
+        0,
+        1,
+        2
+      ],
+      "quality_reasons": {
+        "BLUR": 105,
+        "LOW_CONFIDENCE": 81,
+        "TRACK_MISSING": 13,
+        "TRACK_RECOVERED": 12
+      },
+      "similarity_score_summary": {
+        "count": 576,
+        "min": 0.5141806645229149,
+        "max": 0.909053136758249
+      }
+    },
+    "2": {
+      "identity_observations": 984,
+      "identity_counts": {
+        "UNKNOWN": 984
+      },
+      "reason_counts": {
+        "LOW_QUALITY": 980,
+        "TRACK_OCCLUDED": 2,
+        "TRACK_REACQUIRED": 2
+      },
+      "epochs": [
+        0,
+        1,
+        2
+      ],
+      "quality_reasons": {
+        "BLUR": 984,
+        "LOW_CONFIDENCE": 116,
+        "FRAME_EDGE": 146,
+        "TRACK_MISSING": 2,
+        "TRACK_RECOVERED": 2
+      },
+      "similarity_score_summary": {
+        "count": 0,
+        "min": null,
+        "max": null
+      }
+    },
+    "3": {
+      "identity_observations": 303,
+      "identity_counts": {
+        "UNKNOWN": 108,
+        "member_001": 195
+      },
+      "reason_counts": {
+        "LOW_QUALITY": 73,
+        "STABILIZING": 34,
+        "MATCHED": 195,
+        "TRACK_OCCLUDED": 1
+      },
+      "epochs": [
+        0,
+        1
+      ],
+      "quality_reasons": {
+        "LOW_CONFIDENCE": 41,
+        "BLUR": 42,
+        "TRACK_MISSING": 1
+      },
+      "similarity_score_summary": {
+        "count": 229,
+        "min": 0.6669846436704235,
+        "max": 0.8788854339328744
+      }
+    }
+  },
+  "authorization": "Every audited event LOCKED/DENY; summary commands_emitted=0",
+  "user_confirmation": "Collected 30 samples and video recognized member_001. User also confirmed the other person displayed UNKNOWN and member_001 was assigned only to the user.",
+  "user_confirmation_scope": "Visual labels in the two-person session; not proof that the unscored other track passed image quality checks or was rejected by embedding similarity.",
+  "limitations": [
+    "Track IDs are geometric IDs and cannot identify a subject without user labels.",
+    "Track 2 had zero scored observations: UNKNOWN due to quality/tracking, not measured embedding rejection of an outsider.",
+    "699 member observations are frame outputs, not 699 independent trials or an accuracy rate.",
+    "Enrollment and capture were adjacent sessions on the same day; no independent-session FAR/FRR evaluation.",
+    "No liveness/PAD implementation; no motor commands."
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "session_id": "20261103T121152-ff204d1f",
+  "frames_logged": 1347,
+  "detections_per_frame": {
+    "1": 93,
+    "2": 1254
+  },
+  "total_detections": 2601,
+  "detector_uncertain": 1296,
+  "detector_uncertain_percent": 49.83,
+  "detector_quality_reasons": {
+    "BLUR": 1280,
+    "LOW_CONFIDENCE": 282,
+    "FRAME_EDGE": 1
+  },
+  "reason_counts_may_overlap": true,
+  "active_observations": 2599,
+  "reacquired_observations": 2,
+  "ambiguous_observations": 0,
+  "occluded_observations": 4,
+  "track_ids_created": [
+    1,
+    2
+  ],
+  "track_1": {
+    "first_frame": 10,
+    "last_frame": 1356,
+    "visible_frames": 1347,
+    "final_epoch": 0
+  },
+  "track_2": {
+    "first_frame": 99,
+    "last_frame": 1356,
+    "visible_frames": 1254,
+    "final_epoch": 2,
+    "recoveries": [
+      {
+        "frame": 1127,
+        "gap_from_last_seen_ms": 89
+      },
+      {
+        "frame": 1132,
+        "gap_from_last_seen_ms": 179
+      }
+    ]
+  },
+  "all_event_decisions": "LOCKED/DENY",
+  "user_confirmed_ids_stable_and_correct": true,
+  "limitations": "User visual confirmation on two people; no per-frame identity annotations, recall or three-person result."
+}

@@ -1,0 +1,13 @@
+# Chưa nhận bảng chính thức từ giảng viên. KHÔNG tự điền byte hoặc chân SPI.
+status: NOT_CONFIGURED
+gestures: []
+commands: {}
+spi:
+  jetson_model: null
+  master: null
+  mode: null
+  max_speed_hz: null
+  pins: null
+motor:
+  pwm: null
+  safe_stop_command: null

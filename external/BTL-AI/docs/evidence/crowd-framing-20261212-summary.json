@@ -1,0 +1,481 @@
+{
+  "schema_version": 1,
+  "scope": "FRAMING_CALIBRATION_NOT_PAD_OR_ACCURACY",
+  "session_id": "20261212T014050-733c8d66",
+  "frames": 673,
+  "source_sha256": "388abe29a733d12b6a3f874129c66f7e36391823fd3bbf20d4274ef3f8d8378d",
+  "config_sha256": "82069f822259bd39c959b05de2a92ab2587eb54458efccb671022cb2778b3716",
+  "source_path": "logs/private/20261212T014050-733c8d66.jsonl",
+  "detected_face_counts": {
+    "2": 103,
+    "1": 570
+  },
+  "frames_with_two_good_faces": 0,
+  "tracks": [
+    {
+      "track_id": 1,
+      "visible_observations": 673,
+      "quality_counts": {
+        "GOOD": 644,
+        "UNCERTAIN": 29
+      },
+      "quality_reasons": {
+        "FRAME_EDGE": 29
+      },
+      "median_face_size": [
+        168.7064666748047,
+        226.96022033691406
+      ],
+      "median_detector_score": 0.9333088397979736,
+      "median_blur": 139.5440505638901,
+      "epochs": [
+        0
+      ]
+    },
+    {
+      "track_id": 2,
+      "visible_observations": 24,
+      "quality_counts": {
+        "UNCERTAIN": 23,
+        "GOOD": 1
+      },
+      "quality_reasons": {
+        "LOW_CONFIDENCE": 23
+      },
+      "median_face_size": [
+        68.68840408325195,
+        92.88212966918945
+      ],
+      "median_detector_score": 0.8646451532840729,
+      "median_blur": 381.5411232414277,
+      "epochs": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "track_id": 3,
+      "visible_observations": 2,
+      "quality_counts": {
+        "UNCERTAIN": 2
+      },
+      "quality_reasons": {
+        "LOW_CONFIDENCE": 2
+      },
+      "median_face_size": [
+        68.28112030029297,
+        88.47092056274414
+      ],
+      "median_detector_score": 0.8309336304664612,
+      "median_blur": 342.6516456760918,
+      "epochs": [
+        0,
+        1
+      ]
+    },
+    {
+      "track_id": 4,
+      "visible_observations": 8,
+      "quality_counts": {
+        "UNCERTAIN": 8
+      },
+      "quality_reasons": {
+        "LOW_CONFIDENCE": 8
+      },
+      "median_face_size": [
+        74.68729782104492,
+        91.20457458496094
+      ],
+      "median_detector_score": 0.8225354850292206,
+      "median_blur": 364.9815329298484,
+      "epochs": [
+        0
+      ]
+    },
+    {
+      "track_id": 5,
+      "visible_observations": 3,
+      "quality_counts": {
+        "UNCERTAIN": 3
+      },
+      "quality_reasons": {
+        "LOW_CONFIDENCE": 3
+      },
+      "median_face_size": [
+        73.63905334472656,
+        93.94005584716797
+      ],
+      "median_detector_score": 0.8454790115356445,
+      "median_blur": 387.9535960800246,
+      "epochs": [
+        0
+      ]
+    },
+    {
+      "track_id": 6,
+      "visible_observations": 2,
+      "quality_counts": {
+        "UNCERTAIN": 2
+      },
+      "quality_reasons": {
+        "LOW_CONFIDENCE": 2
+      },
+      "median_face_size": [
+        69.30701446533203,
+        96.02214813232422
+      ],
+      "median_detector_score": 0.8353391587734222,
+      "median_blur": 759.4263413271909,
+      "epochs": [
+        0
+      ]
+    },
+    {
+      "track_id": 7,
+      "visible_observations": 28,
+      "quality_counts": {
+        "UNCERTAIN": 28
+      },
+      "quality_reasons": {
+        "LOW_CONFIDENCE": 28
+      },
+      "median_face_size": [
+        77.23700714111328,
+        96.2269401550293
+      ],
+      "median_detector_score": 0.8617366850376129,
+      "median_blur": 812.1849360545086,
+      "epochs": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "track_id": 8,
+      "visible_observations": 16,
+      "quality_counts": {
+        "UNCERTAIN": 16
+      },
+      "quality_reasons": {
+        "LOW_CONFIDENCE": 16
+      },
+      "median_face_size": [
+        83.34774398803711,
+        100.5528335571289
+      ],
+      "median_detector_score": 0.8190499544143677,
+      "median_blur": 909.8775336133156,
+      "epochs": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "track_id": 9,
+      "visible_observations": 13,
+      "quality_counts": {
+        "UNCERTAIN": 13
+      },
+      "quality_reasons": {
+        "LOW_CONFIDENCE": 13
+      },
+      "median_face_size": [
+        71.64214324951172,
+        93.8197250366211
+      ],
+      "median_detector_score": 0.8210246562957764,
+      "median_blur": 863.5190643733332,
+      "epochs": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "track_id": 10,
+      "visible_observations": 7,
+      "quality_counts": {
+        "UNCERTAIN": 7
+      },
+      "quality_reasons": {
+        "LOW_CONFIDENCE": 7
+      },
+      "median_face_size": [
+        71.59282684326172,
+        94.52892303466797
+      ],
+      "median_detector_score": 0.8502883315086365,
+      "median_blur": 805.6656441006462,
+      "epochs": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "new_display_ids": [
+    {
+      "frame_id": 10,
+      "track_id": 1,
+      "tracking_status": "ACTIVE",
+      "previous_geometric_candidates": []
+    },
+    {
+      "frame_id": 10,
+      "track_id": 2,
+      "tracking_status": "ACTIVE",
+      "previous_geometric_candidates": [
+        {
+          "track_id": 1,
+          "iou": 0.0,
+          "gap_ms": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 302,
+      "track_id": 3,
+      "tracking_status": "ACTIVE",
+      "previous_geometric_candidates": [
+        {
+          "track_id": 1,
+          "iou": 0.0,
+          "gap_ms": 0
+        },
+        {
+          "track_id": 2,
+          "iou": 0.0,
+          "gap_ms": 11231
+        }
+      ]
+    },
+    {
+      "frame_id": 395,
+      "track_id": 4,
+      "tracking_status": "ACTIVE",
+      "previous_geometric_candidates": [
+        {
+          "track_id": 3,
+          "iou": 0.299879547856549,
+          "gap_ms": 4145
+        },
+        {
+          "track_id": 1,
+          "iou": 0.0,
+          "gap_ms": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 533,
+      "track_id": 5,
+      "tracking_status": "ACTIVE",
+      "previous_geometric_candidates": [
+        {
+          "track_id": 4,
+          "iou": 0.30922810268183903,
+          "gap_ms": 5748
+        },
+        {
+          "track_id": 2,
+          "iou": 0.1423212141737367,
+          "gap_ms": 21521
+        }
+      ]
+    },
+    {
+      "frame_id": 544,
+      "track_id": 6,
+      "tracking_status": "ACTIVE",
+      "previous_geometric_candidates": [
+        {
+          "track_id": 3,
+          "iou": 0.32922915380361645,
+          "gap_ms": 10686
+        },
+        {
+          "track_id": 4,
+          "iou": 0.24806451774236757,
+          "gap_ms": 6233
+        }
+      ]
+    },
+    {
+      "frame_id": 556,
+      "track_id": 7,
+      "tracking_status": "ACTIVE",
+      "previous_geometric_candidates": [
+        {
+          "track_id": 6,
+          "iou": 0.6815428007958931,
+          "gap_ms": 487
+        },
+        {
+          "track_id": 3,
+          "iou": 0.5619156043308657,
+          "gap_ms": 11216
+        }
+      ]
+    },
+    {
+      "frame_id": 600,
+      "track_id": 8,
+      "tracking_status": "ACTIVE",
+      "previous_geometric_candidates": [
+        {
+          "track_id": 7,
+          "iou": 0.9493789385849007,
+          "gap_ms": 356
+        },
+        {
+          "track_id": 6,
+          "iou": 0.642982223159108,
+          "gap_ms": 2426
+        }
+      ]
+    },
+    {
+      "frame_id": 639,
+      "track_id": 9,
+      "tracking_status": "ACTIVE",
+      "previous_geometric_candidates": [
+        {
+          "track_id": 8,
+          "iou": 0.9466599511047078,
+          "gap_ms": 390
+        },
+        {
+          "track_id": 7,
+          "iou": 0.8398037105350389,
+          "gap_ms": 2064
+        }
+      ]
+    },
+    {
+      "frame_id": 673,
+      "track_id": 10,
+      "tracking_status": "ACTIVE",
+      "previous_geometric_candidates": [
+        {
+          "track_id": 9,
+          "iou": 0.8819586850068278,
+          "gap_ms": 902
+        },
+        {
+          "track_id": 8,
+          "iou": 0.5503889663093698,
+          "gap_ms": 2353
+        }
+      ]
+    }
+  ],
+  "offline_ablation": [
+    {
+      "reacquire_max_ms": 300,
+      "max_missing_ms": 500,
+      "visible_display_ids": 10,
+      "visible_id_epoch_pairs": 28,
+      "visible_tracking_status_counts": {
+        "ACTIVE": 758,
+        "REACQUIRED": 18
+      },
+      "baseline_log_mismatch_frame_ids": [],
+      "scope": "OFFLINE_DISPLAY_TRACKING_ONLY_NO_PAD_AUTH_REPLAY"
+    },
+    {
+      "reacquire_max_ms": 450,
+      "max_missing_ms": 500,
+      "visible_display_ids": 8,
+      "visible_id_epoch_pairs": 28,
+      "visible_tracking_status_counts": {
+        "ACTIVE": 756,
+        "REACQUIRED": 20
+      },
+      "baseline_log_mismatch_frame_ids": null,
+      "scope": "OFFLINE_DISPLAY_TRACKING_ONLY_NO_PAD_AUTH_REPLAY"
+    },
+    {
+      "reacquire_max_ms": 500,
+      "max_missing_ms": 500,
+      "visible_display_ids": 7,
+      "visible_id_epoch_pairs": 28,
+      "visible_tracking_status_counts": {
+        "ACTIVE": 755,
+        "REACQUIRED": 21
+      },
+      "baseline_log_mismatch_frame_ids": null,
+      "scope": "OFFLINE_DISPLAY_TRACKING_ONLY_NO_PAD_AUTH_REPLAY"
+    }
+  ],
+  "model_quality_auth_threshold_changes": false,
+  "media_saved": false,
+  "limitations": [
+    "No PAD or identity ran in calibration; TRUE unavailable by design",
+    "Track 1 is the larger face; role attribution is user report, not independent pixel review",
+    "Low detector confidence does not prove glare or blur cause",
+    "Offline display recovery does not validate identity, spoof rejection, crossings or permission safety"
+  ],
+  "repeat_calibration": {
+    "schema_version": 1,
+    "scope": "FRAMING_ONLY_NOT_PAD_TRIAL",
+    "case_id": "C03_calibration_R001",
+    "session_id": "20261212T014648-0a6ceecc",
+    "frames": 629,
+    "measured_seconds": 30.010074,
+    "fps": 20.96,
+    "detected_face_counts": {
+      "1": 481,
+      "2": 148
+    },
+    "frames_with_two_good_faces": 0,
+    "visible_track_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "largest_track": {
+      "track_id": 1,
+      "visible_observations": 629
+    },
+    "smaller_face_observations": 148,
+    "smaller_face_quality_counts": {
+      "UNCERTAIN": 148
+    },
+    "smaller_face_quality_reasons": {
+      "LOW_CONFIDENCE": 148
+    },
+    "smaller_face_confidence_median": 0.8366542458534241,
+    "raw_sha256": {
+      "logs/private/20261212T014648-0a6ceecc.jsonl": "dd98c7c738cc04554214e846f91be9d795d98af235c5aac940c6a49774490635",
+      "logs/private/20261212T014648-0a6ceecc.json": "ea37dd3d936a497dcc06c7b29cec570a2f09556cce4cfc4fa6cb81878e2cdfd0"
+    },
+    "media_saved": false,
+    "runtime_changes": false,
+    "visual_context": "User supplied screenshot: phone face appears washed out; cannot determine a numeric exposure cause or performance from screenshot alone",
+    "diagnosis": "Calibration does not evaluate TRUE. Small face intermittent and low confidence; no evidence for lowering quality thresholds."
+  }
+}

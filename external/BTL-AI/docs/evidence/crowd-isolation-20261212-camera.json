@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "case_id": "ISOLATION_MIXED_001",
+  "session_id": "20261212T063048-c2d66fb5",
+  "scope": "SINGLE_PARTICIPANT_REAL_PLUS_STATIC_SELF_PHOTO_AD_HOC_NOT_OFFICIAL_ACCURACY",
+  "git_head_at_measurement": "3f74a19a2b317b9464a7be8fdc8576b5aceadd28",
+  "frames": 654,
+  "measured_seconds": 60.017524,
+  "fps": 10.897,
+  "detected_face_counts": {
+    "2": 654
+  },
+  "verdict_counts": {
+    "TRUE": 206,
+    "FALSE": 0,
+    "SPOOF": 573,
+    "PENDING": 397,
+    "UNKNOWN": 132
+  },
+  "simultaneous_true_spoof_frames": 148,
+  "tracks": [
+    {
+      "track_id": 1,
+      "role": "REAL_FACE",
+      "role_source": "User post-trial confirmation",
+      "visible_observations": 654,
+      "epochs": [
+        0
+      ],
+      "median_face_size": [
+        163.10601806640625,
+        224.60372161865234
+      ],
+      "raw_pad_status_counts": {
+        "LIVE": 620,
+        "UNCERTAIN": 34
+      },
+      "raw_pad_reason_counts": {
+        "LIVE_THRESHOLD_MET": 620,
+        "PAD_CROP_OTHER_FACE": 34
+      },
+      "finite_pad_scores": 620,
+      "verdict_counts": {
+        "UNKNOWN": 51,
+        "PENDING": 397,
+        "TRUE": 206
+      },
+      "true_when_spoof": 148
+    },
+    {
+      "track_id": 2,
+      "role": "STATIC_PHONE_PHOTO",
+      "role_source": "User post-trial confirmation",
+      "visible_observations": 654,
+      "epochs": [
+        0
+      ],
+      "median_face_size": [
+        71.35379028320312,
+        100.10605239868164
+      ],
+      "raw_pad_status_counts": {
+        "SPOOF": 618,
+        "UNCERTAIN": 36
+      },
+      "raw_pad_reason_counts": {
+        "SPOOF_THRESHOLD_MET": 618,
+        "LOW_QUALITY": 36
+      },
+      "finite_pad_scores": 618,
+      "verdict_counts": {
+        "UNKNOWN": 81,
+        "SPOOF": 573
+      },
+      "true_when_spoof": 0
+    }
+  ],
+  "authorization": {
+    "observations": {
+      "LOCKED": 725,
+      "CHALLENGE": 377,
+      "VERIFIED": 2,
+      "ARMED": 204,
+      "EXPIRED": 0
+    },
+    "ever_armed": true,
+    "safe_stop_requests": 2,
+    "transitions": 14,
+    "policy_config": {
+      "max_frame_age_ms": 500,
+      "max_observation_gap_ms": 500,
+      "session_max_ms": 10000
+    },
+    "scope": "Per-track eligibility only; no gesture command or transport is implemented",
+    "clock_semantics": "Monotonic time after inference, in the same domain as camera arrival timestamps"
+  },
+  "processing_latency_ms": {
+    "p50": 65.24561700098275,
+    "p95": 89.44558110042637
+  },
+  "first_true_frame_id": 203,
+  "first_true_host_arrival_delta_ms": 18622,
+  "first_raw_live_to_true_host_arrival_ms": 18622,
+  "latency_scope": "Host arrival differences include random challenge; not sensor exposure/display or camera-to-command latency",
+  "final_verdicts": [
+    {
+      "track_id": 1,
+      "continuity_epoch": 0,
+      "label": "UNKNOWN",
+      "identity": "xuan_huan",
+      "reason": "PAD_CROP_OTHER_FACE"
+    },
+    {
+      "track_id": 2,
+      "continuity_epoch": 0,
+      "label": "UNKNOWN",
+      "identity": "UNKNOWN",
+      "reason": "LOW_QUALITY"
+    }
+  ],
+  "operator_confirmation": {
+    "confirmed_at_utc": "2026-12-12T06:32:54.504406+00:00",
+    "true_track_1_real_face": true,
+    "spoof_track_2_phone_photo": true,
+    "phone_static_entire_run": true,
+    "source": "User post-trial answers in chat",
+    "independent_pixel_verification": false
+  },
+  "commands_emitted": 0,
+  "errors": [],
+  "camera_closed": true,
+  "media_saved": false,
+  "files_unchanged_since_setup": true,
+  "raw_sha256": {
+    "logs/private/20261212T063048-c2d66fb5.json": "bc11cdc309dc7247b10e43b1a51bc5df8ae132d4daef2b35aa1621a537959063",
+    "logs/private/20261212T063048-c2d66fb5.jsonl": "325af1b117841c092ae0fdeae8d0b3143f3fa1c4e0c8821e92551a0719c5a143"
+  },
+  "remaining": [
+    "Outsider FALSE not physically tested; user alone",
+    "No printed photo/replay-video candidate tests",
+    "One session and correlated observations; no general accuracy or grade claim"
+  ]
+}

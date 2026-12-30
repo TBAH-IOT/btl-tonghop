@@ -1,0 +1,12 @@
+{
+  "name": "SFace face_recognition_sface_2021dec.onnx",
+  "repository": "https://github.com/opencv/opencv_zoo",
+  "revision": "48b10fa505aeb51fbd127fc60a5c660040e823b7",
+  "url": "https://media.githubusercontent.com/media/opencv/opencv_zoo/48b10fa505aeb51fbd127fc60a5c660040e823b7/models/face_recognition_sface/face_recognition_sface_2021dec.onnx",
+  "sha256": "0ba9fbfa01b5270c96627c4ef784da859931e02f04419c829e83484087c34e79",
+  "size_bytes": 38696353,
+  "filename": "face_recognition_sface_2021dec.onnx",
+  "license": "Apache-2.0",
+  "license_filename": "LICENSE.SFace",
+  "license_url": "https://raw.githubusercontent.com/opencv/opencv_zoo/48b10fa505aeb51fbd127fc60a5c660040e823b7/models/face_recognition_sface/LICENSE"
+}

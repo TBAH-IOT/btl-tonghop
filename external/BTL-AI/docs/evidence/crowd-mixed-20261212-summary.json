@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "scope": "AD_HOC_MIXED_PRESENTATION_VALIDATION_NOT_SOLO_PAD_ACCURACY",
+  "case_id": "C03_R001",
+  "session_id": "20261212T055703-38008d51",
+  "status": "completed",
+  "frames": 757,
+  "measured_seconds": 60.062788,
+  "fps": 12.603,
+  "detected_face_counts": {
+    "1": 77,
+    "2": 680
+  },
+  "verdict_counts": {
+    "UNKNOWN": 1437
+  },
+  "authorization_reasons": {
+    "IDENTITY_NOT_CONFIRMED": 24,
+    "PAD_NOT_LIVE": 98,
+    "LOW_QUALITY": 5,
+    "IDENTITY_COLLISION": 1310
+  },
+  "tracks": [
+    {
+      "track_id": 1,
+      "observed_role": "REAL_FACE",
+      "role_source": "User post-trial confirmation",
+      "visible_observations": 757,
+      "epochs": [
+        0
+      ],
+      "median_face_size": [
+        175.83583068847656,
+        247.64830017089844
+      ],
+      "raw_pad_reasons": {
+        "INSUFFICIENT_CONTEXT": 745,
+        "PAD_CROP_OTHER_FACE": 2,
+        "INCONCLUSIVE_SCORE": 1,
+        "LIVE_THRESHOLD_MET": 9
+      },
+      "finite_pad_scores": 10,
+      "verdict_counts": {
+        "UNKNOWN": 757
+      }
+    },
+    {
+      "track_id": 2,
+      "observed_role": "STATIC_PHONE_PHOTO",
+      "role_source": "User post-trial confirmation",
+      "visible_observations": 680,
+      "epochs": [
+        0
+      ],
+      "median_face_size": [
+        114.89069366455078,
+        158.43911743164062
+      ],
+      "raw_pad_reasons": {
+        "LOW_QUALITY": 5,
+        "PAD_CROP_OTHER_FACE": 675
+      },
+      "finite_pad_scores": 0,
+      "verdict_counts": {
+        "UNKNOWN": 680
+      }
+    }
+  ],
+  "operator_confirmation": {
+    "source": "User post-trial answer",
+    "statement": "Đúng, ID 1 mặt thật; ID 2 ảnh tĩnh",
+    "independent_pixel_review": false
+  },
+  "ever_armed": false,
+  "commands_emitted": 0,
+  "errors": [],
+  "camera_closed": true,
+  "media_saved": false,
+  "original_files_unchanged": true,
+  "raw_sha256": {
+    "logs/private/20261212T055703-38008d51.json": "1ec8a6410d63064f81be8b5b7d2d4bca6d5e4d4bff400c5dd4fa9a030d730587",
+    "logs/private/20261212T055703-38008d51.jsonl": "3bab7ea435fd99ff060dc5053202b21f72b4190971189345db109a534599b21b"
+  },
+  "geometry_only_example": {
+    "scope": "SYNTHETIC_BBOX_NO_MODEL_OR_PAD_INFERENCE_NOT_A_TRIAL",
+    "image_size": [
+      640,
+      480
+    ],
+    "same_crop_config": true,
+    "examples": [
+      {
+        "bbox": [
+          90,
+          150,
+          210,
+          330
+        ],
+        "crop": [
+          0,
+          0,
+          319,
+          479
+        ],
+        "contains_other_face": false
+      },
+      {
+        "bbox": [
+          450,
+          160,
+          550,
+          300
+        ],
+        "crop": [
+          365,
+          41,
+          635,
+          419
+        ],
+        "contains_other_face": false
+      }
+    ]
+  },
+  "remaining": [
+    "Collect valid per-track PAD for real and phone before changing duplicate-identity authorization",
+    "No real outsider/crowd or false-accept-rate measured",
+    "No model, crop or threshold changes"
+  ],
+  "repeat_attempt": {
+    "schema_version": 1,
+    "scope": "AD_HOC_MIXED_PRESENTATION_VALIDATION_NOT_SOLO_PAD_ACCURACY",
+    "case_id": "C03_R002",
+    "session_id": "20261212T060055-2056fec4",
+    "status": "completed",
+    "frames": 734,
+    "measured_seconds": 60.080814,
+    "fps": 12.217,
+    "detected_face_counts": {
+      "1": 22,
+      "2": 712
+    },
+    "verdict_counts": {
+      "UNKNOWN": 1393,
+      "PENDING": 52,
+      "SPOOF": 1
+    },
+    "final_verdicts": [
+      {
+        "track_id": 1,
+        "continuity_epoch": 0,
+        "label": "UNKNOWN",
+        "identity": "xuan_huan",
+        "reason": "DUPLICATE_MEMBER_CLAIM"
+      },
+      {
+        "track_id": 2,
+        "continuity_epoch": 0,
+        "label": "UNKNOWN",
+        "identity": "xuan_huan",
+        "reason": "PAD_SPOOF_VETO"
+      }
+    ],
+    "authorization_reasons": {
+      "IDENTITY_NOT_CONFIRMED": 36,
+      "CHALLENGE_PENDING": 60,
+      "PAD_NOT_LIVE": 41,
+      "LOW_QUALITY": 51,
+      "IDENTITY_COLLISION": 1258
+    },
+    "tracks": [
+      {
+        "track_id": 1,
+        "observed_role": "REAL_FACE",
+        "role_source": "User post-trial confirmation",
+        "visible_observations": 734,
+        "epochs": [
+          0
+        ],
+        "median_face_size": [
+          125.92587661743164,
+          168.4419708251953
+        ],
+        "raw_pad_reasons": {
+          "LIVE_THRESHOLD_MET": 92,
+          "PAD_CROP_OTHER_FACE": 642
+        },
+        "finite_pad_scores": 92,
+        "verdict_counts": {
+          "UNKNOWN": 682,
+          "PENDING": 52
+        }
+      },
+      {
+        "track_id": 2,
+        "observed_role": "STATIC_PHONE_PHOTO",
+        "role_source": "User post-trial confirmation",
+        "visible_observations": 712,
+        "epochs": [
+          0
+        ],
+        "median_face_size": [
+          186.50853729248047,
+          265.9775848388672
+        ],
+        "raw_pad_reasons": {
+          "LOW_QUALITY": 51,
+          "PAD_CROP_OTHER_FACE": 74,
+          "INSUFFICIENT_CONTEXT": 579,
+          "SPOOF_THRESHOLD_MET": 8
+        },
+        "finite_pad_scores": 8,
+        "verdict_counts": {
+          "UNKNOWN": 711,
+          "SPOOF": 1
+        }
+      }
+    ],
+    "operator_confirmation": {
+      "source": "User post-trial answer",
+      "statement": "Đúng, ID 1 mặt thật; ID 2 điện thoại",
+      "independent_pixel_review": false
+    },
+    "ever_armed": false,
+    "commands_emitted": 0,
+    "errors": [],
+    "camera_closed": true,
+    "media_saved": false,
+    "file_integrity_review_after_measurement": {
+      "inference_config_gallery_unchanged": true,
+      "post_capture_changed_paths": [
+        "src/ui/overlay.py"
+      ],
+      "explanation": "UI-only crop guidance and pixel-size display edited after measurement completed; no code changed during capture",
+      "captured_ui_sha256": "c0826a33dcfbae997c7cca13179aabdeacc86819a71bcfb113be02accb33279e"
+    },
+    "raw_sha256": {
+      "logs/private/20261212T060055-2056fec4.json": "575b536914d83712f5912050670ad4cd48d856bed3767653b500a582f8d5fd89",
+      "logs/private/20261212T060055-2056fec4.jsonl": "61b8308859ddb70ea67bbbeedb2b467980a39571f80e77759c7152ff55288593"
+    },
+    "remaining": [
+      "Both tracks stable but context/overlap and duplicate-identity policy still block TRUE",
+      "Sparse phone SPOOF evidence does not establish mixed-case robustness",
+      "No real outsider/crowd or false-accept-rate measured"
+    ]
+  }
+}

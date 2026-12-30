@@ -1,0 +1,10 @@
+test_full_attempt_denominators_and_recorded_scope_stay_visible (tests.unit.test_pad_presentation.PresentationTests.test_full_attempt_denominators_and_recorded_scope_stay_visible) ... ok
+test_nonresponse_denominator_cannot_be_changed_by_filtering (tests.unit.test_pad_presentation.PresentationTests.test_nonresponse_denominator_cannot_be_changed_by_filtering) ... ok
+test_pptx_contains_editable_text_not_face_media (tests.unit.test_pad_presentation.PresentationTests.test_pptx_contains_editable_text_not_face_media) ... ok
+test_selected_74_cannot_be_used_as_full_source (tests.unit.test_pad_presentation.PresentationTests.test_selected_74_cannot_be_used_as_full_source) ... ok
+test_unmeasured_demo_ids_cannot_be_marked_complete (tests.unit.test_pad_presentation.PresentationTests.test_unmeasured_demo_ids_cannot_be_marked_complete) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.025s
+
+OK

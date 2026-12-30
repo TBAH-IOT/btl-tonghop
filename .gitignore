@@ -1,7 +1,9 @@
 .venv/
 .venv38/
 .venv-jetson/
-external/
+external/*
+!external/BTL-AI/
+external/BTL-AI/.git/
 models/*.task
 runs/
 __pycache__/

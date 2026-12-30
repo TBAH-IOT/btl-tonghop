@@ -1,0 +1,249 @@
+{
+  "summary": {
+    "stage": 3,
+    "mode": "liveness_preview",
+    "status": "completed",
+    "auth_status": "LOCKED",
+    "decision": "DENY",
+    "protocol_status": "NOT_CONFIGURED",
+    "commands_emitted": 0,
+    "requested_duration_seconds": 90.0,
+    "warmup_frames_requested": 10,
+    "warmup_frames_read": 10,
+    "frames_read": 1462,
+    "measured_seconds": 90.046834,
+    "measured_fps": 16.236,
+    "read_latency_ms": {
+      "p50": 0.7452440004271921,
+      "p95": 23.260731099253462
+    },
+    "actual_frame_sizes": [
+      [
+        640,
+        480
+      ]
+    ],
+    "camera": {
+      "device": 0,
+      "backend": {
+        "requested": "auto",
+        "reported": "V4L2"
+      },
+      "requested": {
+        "width": 640,
+        "height": 480,
+        "fps": 30.0
+      },
+      "reported": {
+        "width": 640.0,
+        "height": 480.0,
+        "fps": 30.0
+      },
+      "warnings": [],
+      "is_open": true
+    },
+    "errors": [],
+    "timestamp_semantics": "Monotonic host arrival after read; not sensor exposure time",
+    "latency_semantics": "Time spent in read(), not camera-to-command latency",
+    "vision": {
+      "frames_processed": 1462,
+      "max_faces_in_frame": 1,
+      "max_retained_tracks": 1,
+      "uncertain_detections": 303,
+      "track_ids_seen": [
+        1
+      ],
+      "processing_latency_ms": {
+        "p50": 41.41360749963496,
+        "p95": 49.37217019923992
+      },
+      "identity_status": "TEMPLATE_MATCHING",
+      "liveness_status": "PAD_AND_RANDOM_CHALLENGE",
+      "member_match_observations": 985,
+      "liveness_observations": {
+        "LIVE": 0,
+        "SPOOF": 985,
+        "UNCERTAIN": 477
+      }
+    },
+    "test_case": "replay_video",
+    "test_case_source": "Operator label; not inferred ground truth",
+    "private_capture": {
+      "enabled": true,
+      "frames_saved": 60,
+      "directory": "logs/private/20261103T185213-05860e5c-frames",
+      "selection": "Any finite PAD score; independent of score, outcome, identity and test_case",
+      "max_frames": 60,
+      "min_interval_ms": 500,
+      "index_path": "logs/private/20261103T185213-05860e5c-frames/index.jsonl"
+    },
+    "camera_after_close": {
+      "device": 0,
+      "backend": {
+        "requested": "auto",
+        "reported": "V4L2"
+      },
+      "requested": {
+        "width": 640,
+        "height": 480,
+        "fps": 30.0
+      },
+      "reported": {
+        "width": 640.0,
+        "height": 480.0,
+        "fps": 30.0
+      },
+      "warnings": [],
+      "is_open": false
+    },
+    "environment": {
+      "created_at_utc": "2026-11-03T18:53:45.563309+00:00",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "machine": "x86_64",
+      "python": "3.12.15 (main, Oct  3 2026, 01:03:07) [Clang 22.1.3 ]",
+      "python_executable": ".venv/bin/python",
+      "cpu_logical_count": 8,
+      "packages": {
+        "opencv-python": "4.13.0.92",
+        "numpy": "2.4.2",
+        "PyYAML": "6.0.3"
+      },
+      "camera_devices": [
+        "/dev/video0",
+        "/dev/video1"
+      ],
+      "kernel_camera_devices": [
+        "/sys/class/video4linux/video0",
+        "/sys/class/video4linux/video1"
+      ],
+      "display": {
+        "DISPLAY": ":0",
+        "WAYLAND_DISPLAY": "wayland-0",
+        "XDG_SESSION_TYPE": "wayland"
+      },
+      "nvidia_smi_available": false,
+      "gpu_compute": "NOT_BENCHMARKED",
+      "camera_access": "OPENED",
+      "note": "Không có /dev/video* có thể do sandbox; không kết luận laptop không có webcam."
+    },
+    "session_id": "20261103T185213-05860e5c",
+    "config_path": "config/liveness.yaml",
+    "event_log_path": "logs/private/20261103T185213-05860e5c.jsonl"
+  },
+  "analysis": {
+    "frame_count": 1462,
+    "event_count": 1529,
+    "detection_count_distribution": {
+      "1": 1460,
+      "0": 2
+    },
+    "identity_reason_counts": {
+      "STABILIZING": 172,
+      "LOW_QUALITY": 301,
+      "MATCHED": 985,
+      "TRACK_OCCLUDED": 2,
+      "TRACK_REACQUIRED": 2
+    },
+    "liveness_reason_counts": {
+      "IDENTITY_NOT_CONFIRMED": 172,
+      "LOW_QUALITY": 301,
+      "SPOOF_THRESHOLD_MET": 985,
+      "TRACK_OCCLUDED": 2,
+      "TRACK_REACQUIRED": 2
+    },
+    "challenge_status_counts": {
+      "NOT_STARTED": 477,
+      "CANCELLED": 985
+    },
+    "current_track_quality_reason_counts": {
+      "LOW_CONFIDENCE": 303,
+      "TRACK_RECOVERED": 2
+    },
+    "pad_scored_count": 985,
+    "pad_status_counts": {
+      "SPOOF": 985
+    },
+    "pad_live_score_range": {
+      "min": 5.702561493937656e-09,
+      "max": 0.10906597539619173
+    },
+    "continuity_epochs_seen": [
+      0,
+      1,
+      2
+    ],
+    "all_events_locked_deny": true
+  },
+  "capture_sampling": {
+    "frames_saved": 60,
+    "first_frame_id": 18,
+    "last_frame_id": 712,
+    "first_since_first_processed_frame_ms": 480,
+    "last_since_first_processed_frame_ms": 43902,
+    "capture_window_ms": 43422,
+    "min_interval_ms": 500,
+    "max_interval_ms": 7585,
+    "decoded_unique_pixel_hash_count": 60,
+    "sampling_limit": "60-frame limit reached; saved frames cover the early portion of the 90-second session, not the full duration.",
+    "pixel_change_limitation": "Different pixels do not by themselves establish continuous video playback or attack ground truth."
+  },
+  "offline_passive_evaluation": {
+    "kind": "private_passive_pad_capture_evaluation",
+    "source_index_sha256": "7b91034a7b68651950301a6caca3d49a30c10b910f39ddc8d9d9fc0f2aef1bf0",
+    "pad_config": {
+      "model_path": "models/public_models/MiniFASNetV2.onnx",
+      "model_sha256": "b32929adc2d9c34b9486f8c4c7bc97c1b69bc0ea9befefc380e4faae4e463907",
+      "crop_scale": 2.7,
+      "min_crop_scale": 2.0,
+      "live_threshold": 0.9,
+      "spoof_threshold": 0.2,
+      "stable_frames": 3
+    },
+    "pad_backend": "PassivePAD",
+    "injected_pad": false,
+    "image_count": 60,
+    "prediction_count": 60,
+    "recorded_passive_status_counts": {
+      "LIVE": 0,
+      "SPOOF": 60,
+      "UNCERTAIN": 0
+    },
+    "reevaluated_passive_status_counts": {
+      "LIVE": 0,
+      "SPOOF": 60,
+      "UNCERTAIN": 0
+    },
+    "reevaluated_live_score_range": {
+      "min": 1.6583953777907018e-08,
+      "max": 0.006851168357277817
+    },
+    "interpretation": "Passive PAD reevaluation only; no identity, active challenge or authorization is reevaluated. These are selected previously PAD-scored frames, not independent trials or an accuracy estimate. Test-case labels are supplied by the operator, not inferred ground truth. A passive LIVE result does not establish liveness or grant motor permission."
+  },
+  "offline_comparison": {
+    "max_absolute_score_difference": 0.0,
+    "all_statuses_match": true
+  },
+  "user_confirmation": "Video was continuously playing; user reports only the video, with real face out of frame during the test.",
+  "local_visual_review": {
+    "sampled_capture_ordinals": [
+      0,
+      30,
+      59
+    ],
+    "observations": "Sampled frames show a phone displaying a face. The first sample also shows part of a lower real face at the upper edge; no second face was detected. No role is assigned to unreviewed detections.",
+    "scope": "Qualitative inspection of three PNGs, not proof of continuous playback throughout the session."
+  },
+  "interpretation": {
+    "operator_case_label": "replay_video",
+    "procedure": "Continuous phone replay according to operator confirmation; initial partial lower-face visibility is retained as context.",
+    "session_result": "All scored observations rejected by passive PAD; no combined LIVE or challenge ACTIVE/PASSED.",
+    "prior_replay_weakness": "The earlier 104 passive LIVE observations remain documented; this successful rejection does not reproduce or resolve that case."
+  },
+  "limitations": [
+    "One playback session and one device/lighting setting; 985 outputs and 60 selected PNGs are correlated, not independent trials or a population accuracy estimate.",
+    "Partial real lower-face visibility in the first sampled image is annotated; operator confirmation is not treated as pixel-verified ground truth for every frame.",
+    "No current independent genuine control capture at these settings yet; earlier genuine sessions include both noncompletion and a successful challenge.",
+    "No claim of APCER/BPCER, universal replay resistance or score-grade achievement.",
+    "Only aggregate metadata is exported; PNGs, face geometry, embeddings and original replay video remain private."
+  ]
+}

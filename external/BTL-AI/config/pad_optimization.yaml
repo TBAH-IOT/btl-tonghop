@@ -1,0 +1,58 @@
+# Separate validation candidates. Original model/quality thresholds are unchanged.
+schema_version: 1
+profiles:
+  baseline_diagnostics:
+    decision_policy: last_frame_v1
+    tracking: true
+    quality: &quality
+      multiscale_retry: false
+      retry_scales: [1.5, 2.0]
+      merge_iou: 0.5
+      max_retry_pixels: 8000000
+    temporal: null
+  quality_retry:
+    decision_policy: last_frame_v1
+    tracking: true
+    quality:
+      <<: *quality
+      multiscale_retry: true
+    temporal: null
+  temporal_fresh:
+    decision_policy: temporal_v2
+    tracking: true
+    quality: *quality
+    temporal: &temporal
+      min_live_frames: 3
+      min_live_ms: 250
+      min_spoof_frames: 3
+      min_spoof_ms: 250
+      window_ms: 1000
+      max_gap_ms: 500
+      spoof_hold_ms: 500
+      hold_spoof: false
+      keep_scored_gray: false
+      final_negative_latch: false
+  temporal_hold:
+    decision_policy: temporal_v2
+    tracking: true
+    quality: *quality
+    temporal:
+      <<: *temporal
+      hold_spoof: true
+  temporal_rolling:
+    decision_policy: temporal_v2
+    tracking: true
+    quality: *quality
+    temporal:
+      <<: *temporal
+      hold_spoof: true
+      keep_scored_gray: true
+  temporal_negative_latch:
+    decision_policy: temporal_v2
+    tracking: true
+    quality: *quality
+    temporal:
+      <<: *temporal
+      hold_spoof: true
+      keep_scored_gray: true
+      final_negative_latch: true

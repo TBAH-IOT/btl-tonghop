@@ -1,0 +1,47 @@
+{
+  "reports/pad_pilot_2/frame_predictions.csv": {
+    "source_sha256": "c81df639a2b44a4c5c9fd106b0830ae6037012aa326ab9bdbf9943f3eecc6e6c",
+    "frames": 3377,
+    "raw_reasons": {
+      "LIVE_THRESHOLD_MET": 403,
+      "INCONCLUSIVE_SCORE": 178,
+      "SPOOF_THRESHOLD_MET": 1336,
+      "INSUFFICIENT_CONTEXT": 111,
+      "LOW_QUALITY": 1131,
+      "NO_FACE": 218
+    },
+    "quality_subreasons": {},
+    "context_status": {},
+    "scored": 1917,
+    "multiface_frames": 0,
+    "recall": "NOT_MEASURED; annotated face boxes absent",
+    "repeated_pixels": "NOT_MEASURED; pixels absent",
+    "diagnostic_scope": "Recorded frames, not independent trials"
+  },
+  "reports/pad_distance_audit_1/frame_predictions.csv": {
+    "source_sha256": "8125337d5ca767ce54f48d1086b21014bc92b74000b2dd93a32f363b9ccd1186",
+    "frames": 2968,
+    "raw_reasons": {
+      "INCONCLUSIVE_SCORE": 409,
+      "LIVE_THRESHOLD_MET": 829,
+      "LOW_QUALITY": 928,
+      "SPOOF_THRESHOLD_MET": 739,
+      "MULTI_FACE": 5,
+      "NO_FACE": 58
+    },
+    "quality_subreasons": {
+      "LOW_CONFIDENCE": 295,
+      "SMALL_FACE": 720,
+      "BLUR": 5,
+      "FRAME_EDGE": 23
+    },
+    "context_status": {
+      "AVAILABLE": 2915
+    },
+    "scored": 1977,
+    "multiface_frames": 5,
+    "recall": "NOT_MEASURED; annotated face boxes absent",
+    "repeated_pixels": "NOT_MEASURED; pixels absent",
+    "diagnostic_scope": "Recorded frames, not independent trials"
+  }
+}

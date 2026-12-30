@@ -1,0 +1,11 @@
+import {readFile,writeFile,mkdir,readdir} from 'node:fs/promises';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+const root=path.dirname(fileURLToPath(import.meta.url));
+const files={};const types={'.html':'text/html; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.wasm':'application/wasm','.json':'application/json','.tflite':'application/octet-stream'};
+for(const name of ['index.html','style.css','app.mjs','core.mjs','quality.mjs','sync.mjs'])files[name==='index.html'?'/':'/'+name]={type:types[path.extname(name)],body:await readFile(path.join(root,'dist',name),'utf8')};
+files['/index.html']=files['/'];
+const vendor={};async function visit(dir){for(const entry of await readdir(path.join(root,'dist',dir),{withFileTypes:true})){const relative=dir+'/'+entry.name;if(entry.isDirectory())await visit(relative);else vendor['/'+relative]=types[path.extname(entry.name)]||'text/plain';}}await visit('vendor');
+await mkdir(path.join(root,'dist/server'),{recursive:true});
+await writeFile(path.join(root,'dist/server/index.js'),`const STATIC_FILES=${JSON.stringify(files)};\nconst PUBLIC_VENDOR=${JSON.stringify(vendor)};\n`+await readFile(path.join(root,'worker.mjs'),'utf8'));
+console.log('Built Worker with embedded UI, private R2 storage, public runtime allowlist.');

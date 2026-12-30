@@ -1,0 +1,4 @@
+# Stage 0: webcam CPU + YAML. Khong cai dong thoi opencv-python-headless.
+opencv-python==4.13.0.92
+numpy==2.4.2
+PyYAML==6.0.3

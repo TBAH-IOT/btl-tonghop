@@ -1,0 +1,11 @@
+import {strict as assert} from 'node:assert';
+import {evaluateQuality,freshQuality,summarizeQuality,pixelMetrics} from './dist/quality.mjs';
+const base={faces:[{box:{x:200,y:100,w:220,h:260},confidence:.95}],width:640,height:480,mean:110,blur:100,now:1000};
+const good=evaluateQuality(base);assert.equal(good.good,true);assert.equal(freshQuality(good,1500),true);assert.equal(freshQuality(good,2100),false);
+for(const [override,reason] of [[{faces:[]},'NO_FACE'],[{faces:[...base.faces,...base.faces]},'MULTI_FACE'],[{faces:null},'UNAVAILABLE'],[{mean:20},'DARK'],[{mean:245},'BRIGHT'],[{blur:1},'BLUR'],[{faces:[{box:{x:0,y:0,w:100,h:100},confidence:.4}]},'SMALL_FACE']])assert.ok(evaluateQuality({...base,...override}).reasons.includes(reason));
+const samples=Array.from({length:80},(_,i)=>({...good,at_ms:i*310}));assert.equal(summarizeQuality(samples,25).passed,true);
+assert.equal(summarizeQuality(samples.slice(0,3),25).passed,false);
+const contaminated=samples.map(s=>({...s,reasons:[...s.reasons]}));contaminated[3].good=false;contaminated[3].reasons=['MULTI_FACE'];assert.equal(summarizeQuality(contaminated,25).passed,false);
+const stale=samples.map(s=>({...s}));stale[40].at_ms+=2000;assert.equal(summarizeQuality(stale,25).passed,false);
+const constant=new Uint8ClampedArray(20*20*4).fill(100);const metric=pixelMetrics(constant,20,20);assert.ok(Math.abs(metric.mean-100)<1e-6);assert.equal(metric.blur,0);
+console.log('PASS quality: no-face/multi-face/size/light/blur, stale signal, temporal coverage and contamination veto');

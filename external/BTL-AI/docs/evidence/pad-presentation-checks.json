@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-10",
+  "status": "PASS",
+  "scope": "Presentation and submission preparation only; no new webcam trials or model inference",
+  "presentation": {
+    "slides": 8,
+    "pdf_pages": 8,
+    "pptx_opened_and_exported_by": "LibreOffice Impress headless",
+    "pdf_and_office_export_key_metrics_extracted": true,
+    "all_eight_office_rendered_slides_visually_reviewed": true,
+    "text_and_shapes_editable": true,
+    "face_media_embedded_in_slides": false
+  },
+  "builder_regression": {
+    "command": ".venv/bin/python -m unittest tests.unit.test_pad_presentation -v",
+    "tests": 5,
+    "result": "PASS",
+    "log": "pad-presentation-tests.txt"
+  },
+  "source_evidence": {
+    "docs/evidence/pad-solo-test-20261210-summary.json": "d40a5a141c86da72b68f27b716855f23b98de3f5bebff6aa43f1decb36521ded",
+    "docs/evidence/pad-recorded-demo-20261210-summary.json": "0e54781db226b28ea9ae4401077ac1f19e6641cdf7f1e98047800192578443e8"
+  },
+  "original_runs_raw_hashes_verified": [
+    "pad_test_20261210T080254_5c124bd3",
+    "pad_pilot_20261210T150833_bdb9d10f",
+    "pad_pilot_20261210T152311_67933110"
+  ],
+  "limits": [
+    "Microsoft PowerPoint itself was not available for an application-specific opening test; LibreOffice interoperability was checked.",
+    "Identity, active challenge and hardware claims remain outside the measured PAD scope.",
+    "Name, class and student ID were not supplied; not invented.",
+    "The MP4 is external to the slides and must be opened alongside the deck."
+  ]
+}

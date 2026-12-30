@@ -1,0 +1,143 @@
+{
+  "scope": "ALL_PROJECT_AUTHORED_SOURCE_FOUND_IN_IGNORED_OUTPUT_REPORT_LOG_DATA_DIRS; no face media/templates/secrets",
+  "files": [
+    {
+      "local_source": "reports/pad_single_member_20261210T071701Z/build_reviewed_report.py",
+      "repository_path": "tools/experiment_snapshots_20261213/reports/pad_single_member_20261210T071701Z/build_reviewed_report.py",
+      "sha256": "fd3982c5712194d834ce3559dce634014c7c35be5c370ff66d70af7fe08a1e84",
+      "bytes": 15239,
+      "kind": "VERBATIM_SOURCE_SNAPSHOT"
+    },
+    {
+      "local_source": "outputs/collection_review_20261210_v2/review.html",
+      "repository_path": "tools/experiment_snapshots_20261213/outputs/collection_review_20261210_v2/review.html",
+      "sha256": "7604cff362bbc7485bfc13a27cca35cf72a3b618b4af2101956242c719af6213",
+      "bytes": 1171,
+      "kind": "VERBATIM_SOURCE_SNAPSHOT"
+    },
+    {
+      "local_source": "outputs/pad_video_20261210T152310962358Z/record_trial.py",
+      "repository_path": "tools/recorded_demo_snapshot/record_trial.py",
+      "sha256": "e9986afa658641cb7069ec0cbb292e63707c6842e935202556c7c6def7c6dcb4",
+      "bytes": 5160,
+      "kind": "IDENTICAL_CANONICAL_SOURCE_ALREADY_TRACKED"
+    },
+    {
+      "local_source": "outputs/pad_video_20261210T152310962358Z/trial_with_unique_window.py",
+      "repository_path": "tools/recorded_demo_snapshot/trial_with_unique_window.py",
+      "sha256": "e2dbe33b30ca10343a2c8b9e58a1bf1d8ca705e1fb3fa7c093bb23ebd02ad7e2",
+      "bytes": 283,
+      "kind": "IDENTICAL_CANONICAL_SOURCE_ALREADY_TRACKED"
+    },
+    {
+      "local_source": "outputs/pad_sources_20261210/index.html",
+      "repository_path": "tools/experiment_snapshots_20261213/outputs/pad_sources_20261210/index.html",
+      "sha256": "8be19fcb3f7c0a8d9a943e3accf646d39a14d2a687c774cbc2fed610b3ced632",
+      "bytes": 663,
+      "kind": "VERBATIM_SOURCE_SNAPSHOT"
+    },
+    {
+      "local_source": "reports/crowd_self_clockfix_20261212_v1/audit_framing_snapshot.py",
+      "repository_path": "tools/experiment_snapshots_20261213/reports/crowd_self_clockfix_20261212_v1/audit_framing_snapshot.py",
+      "sha256": "9caafbf6fec54266d94881d48f04546ce6eaaf8d9d83d466cf554110ecd227c3",
+      "bytes": 3973,
+      "kind": "VERBATIM_SOURCE_SNAPSHOT"
+    },
+    {
+      "local_source": "reports/pad_single_member_test_20261210T080253Z/final_report_builder.py",
+      "repository_path": "tools/experiment_snapshots_20261213/reports/pad_single_member_test_20261210T080253Z/final_report_builder.py",
+      "sha256": "ddb42b0bf80dd87b07cc83a971d6d775888bf0485cae0d38c5326aadaa33552a",
+      "bytes": 16727,
+      "kind": "VERBATIM_SOURCE_SNAPSHOT"
+    },
+    {
+      "local_source": "outputs/collection-site-publish/build.mjs",
+      "repository_path": "web/face-collection/build.mjs",
+      "sha256": "cb533ece399b3a86b3f6f98ea0f48bf71d904a418b98dc87b48de01d4e2cc88d",
+      "bytes": 1377,
+      "kind": "IDENTICAL_CANONICAL_SOURCE_ALREADY_TRACKED"
+    },
+    {
+      "local_source": "outputs/collection-site-publish/dist/style.css",
+      "repository_path": "web/face-collection/dist/style.css",
+      "sha256": "f539645205136e4414e2d21350076e515ff86e2d82870c7ca7b291393fecf694",
+      "bytes": 5790,
+      "kind": "IDENTICAL_CANONICAL_SOURCE_ALREADY_TRACKED"
+    },
+    {
+      "local_source": "outputs/collection-site-publish/dist/core.mjs",
+      "repository_path": "web/face-collection/dist/core.mjs",
+      "sha256": "487b970db60f2b35aa0411f8a2726f50a8ff2135cd6a929454f7d8b534aca0bb",
+      "bytes": 5434,
+      "kind": "IDENTICAL_CANONICAL_SOURCE_ALREADY_TRACKED"
+    },
+    {
+      "local_source": "outputs/collection-site-publish/dist/sync.mjs",
+      "repository_path": "web/face-collection/dist/sync.mjs",
+      "sha256": "cf75a9044988ad5d7552143e6e2591f05ac4b9caabc717feccae60821567b615",
+      "bytes": 2417,
+      "kind": "IDENTICAL_CANONICAL_SOURCE_ALREADY_TRACKED"
+    },
+    {
+      "local_source": "outputs/collection-site-publish/dist/quality.mjs",
+      "repository_path": "web/face-collection/dist/quality.mjs",
+      "sha256": "e8ac7884d7cd7362a01d0fee3f0f7709da9e4879118e51c031c2bab55201d877",
+      "bytes": 5801,
+      "kind": "IDENTICAL_CANONICAL_SOURCE_ALREADY_TRACKED"
+    },
+    {
+      "local_source": "outputs/collection-site-publish/dist/server/index.js",
+      "repository_path": "web/face-collection/dist/server/index.js",
+      "sha256": "990c3dd0c7d4f0a935accb233632be5e352f7a7a494e510cdfc114f19685642a",
+      "bytes": 64744,
+      "kind": "PUBLISH_EXISTING_GENERATED_TEXT_BUNDLE"
+    },
+    {
+      "local_source": "outputs/collection-site-publish/dist/app.mjs",
+      "repository_path": "web/face-collection/dist/app.mjs",
+      "sha256": "2853e189ee36455bbfb90675c68f57038395ceb25aadad12e299189166c76efc",
+      "bytes": 17930,
+      "kind": "IDENTICAL_CANONICAL_SOURCE_ALREADY_TRACKED"
+    },
+    {
+      "local_source": "outputs/collection-site-publish/dist/index.html",
+      "repository_path": "web/face-collection/dist/index.html",
+      "sha256": "c73ca6fbece7804347d0b9a2164730102ccc1dbae74106dce0f5e77ae4421bc6",
+      "bytes": 8040,
+      "kind": "IDENTICAL_CANONICAL_SOURCE_ALREADY_TRACKED"
+    },
+    {
+      "local_source": "outputs/collection-site-publish/worker.mjs",
+      "repository_path": "web/face-collection/worker.mjs",
+      "sha256": "ac2fd4ce1dd5faaae92a1ddf114e49cd81751cb26662fcd6d6f7e62b5494de2b",
+      "bytes": 9434,
+      "kind": "IDENTICAL_CANONICAL_SOURCE_ALREADY_TRACKED"
+    },
+    {
+      "local_source": "outputs/collection-site-publish/dist/vendor/wasm/vision_wasm_nosimd_internal.js",
+      "repository_path": "web/face-collection/dist/vendor/wasm/vision_wasm_nosimd_internal.js",
+      "sha256": "9f8fc960e363f0fb2f42f7937b97ae9cf9a5630490f71031fa90caa9bb121938",
+      "bytes": 204669,
+      "kind": "IDENTICAL_CANONICAL_SOURCE_ALREADY_TRACKED"
+    },
+    {
+      "local_source": "outputs/collection-site-publish/dist/vendor/wasm/vision_wasm_internal.js",
+      "repository_path": "web/face-collection/dist/vendor/wasm/vision_wasm_internal.js",
+      "sha256": "6f6b86509cf9e163ea1cfec7edc8cf53732699c04781e4c21c557c1ba402310e",
+      "bytes": 204816,
+      "kind": "IDENTICAL_CANONICAL_SOURCE_ALREADY_TRACKED"
+    },
+    {
+      "local_source": "outputs/collection-site-publish/dist/vendor/vision_bundle.mjs",
+      "repository_path": "web/face-collection/dist/vendor/vision_bundle.mjs",
+      "sha256": "de83c48ff329717a27aeb528d5ef5f47f077c628a5302dc483aca5b513e7464b",
+      "bytes": 137160,
+      "kind": "IDENTICAL_CANONICAL_SOURCE_ALREADY_TRACKED"
+    }
+  ],
+  "summary": {
+    "VERBATIM_SOURCE_SNAPSHOT": 5,
+    "IDENTICAL_CANONICAL_SOURCE_ALREADY_TRACKED": 13,
+    "PUBLISH_EXISTING_GENERATED_TEXT_BUNDLE": 1
+  }
+}

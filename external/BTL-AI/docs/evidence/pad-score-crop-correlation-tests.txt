@@ -1,0 +1,16 @@
+test_differences_do_not_bridge_missing_score_frame_gap_track_change_or_long_time_gap (tests.unit.test_pad_score_audit.CorrelationTests.test_differences_do_not_bridge_missing_score_frame_gap_track_change_or_long_time_gap) ... ok
+test_first_difference_exposes_shared_slow_trend_without_claiming_causality (tests.unit.test_pad_score_audit.CorrelationTests.test_first_difference_exposes_shared_slow_trend_without_claiming_causality) ... ok
+test_missing_constant_or_too_few_pairs_are_unavailable_not_zero (tests.unit.test_pad_score_audit.CorrelationTests.test_missing_constant_or_too_few_pairs_are_unavailable_not_zero) ... ok
+test_pearson_and_spearman_known_monotonic_and_inverse_series (tests.unit.test_pad_score_audit.CorrelationTests.test_pearson_and_spearman_known_monotonic_and_inverse_series) ... ok
+test_spearman_uses_average_tie_ranks (tests.unit.test_pad_score_audit.CorrelationTests.test_spearman_uses_average_tie_ranks) ... ok
+test_half_open_crop_geometry_and_80_estimate_do_not_subtract_one_or_reconstruct_pixels (tests.unit.test_pad_score_audit.ScoreCropAuditTests.test_half_open_crop_geometry_and_80_estimate_do_not_subtract_one_or_reconstruct_pixels) ... ok
+test_invalid_geometry_and_nonfinite_diagnostics_fail (tests.unit.test_pad_score_audit.ScoreCropAuditTests.test_invalid_geometry_and_nonfinite_diagnostics_fail) ... ok
+test_missing_check_is_missing_feature_not_fake_crop (tests.unit.test_pad_score_audit.ScoreCropAuditTests.test_missing_check_is_missing_feature_not_fake_crop) ... ok
+test_real_clock_elapsed_events_and_input_hashes_are_preserved (tests.unit.test_pad_score_audit.ScoreCropAuditTests.test_real_clock_elapsed_events_and_input_hashes_are_preserved) ... ok
+test_source_change_is_detected_and_loader_validation_errors_are_not_bypassed (tests.unit.test_pad_score_audit.ScoreCropAuditTests.test_source_change_is_detected_and_loader_validation_errors_are_not_bypassed) ... ok
+test_writer_creates_standalone_plot_and_private_numeric_artifacts_without_overwrite (tests.unit.test_pad_score_audit.ScoreCropAuditTests.test_writer_creates_standalone_plot_and_private_numeric_artifacts_without_overwrite) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 2.310s
+
+OK

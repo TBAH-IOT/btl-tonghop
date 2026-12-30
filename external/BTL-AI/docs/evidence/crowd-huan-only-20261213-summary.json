@@ -1,0 +1,312 @@
+{
+  "scope": "AD_HOC_HUAN_ONLY_NOT_OFFICIAL_ACCURACY",
+  "allowed_ids": [
+    "xuan_huan"
+  ],
+  "runs": [
+    {
+      "session": "20261213T043732-ccd75af8",
+      "frames": 948,
+      "seconds": 60.034278,
+      "fps": 15.791,
+      "labels": {
+        "TRUE": 0,
+        "FALSE": 246,
+        "SPOOF": 0,
+        "PENDING": 195,
+        "UNKNOWN": 1497
+      },
+      "detected_face_histogram": {
+        "2": 683,
+        "1": 165,
+        "3": 100
+      },
+      "unique_display_ids": 10,
+      "simultaneous_true_false_frames": 0,
+      "processing_latency_ms": {
+        "p50": 55.07122550005761,
+        "p95": 98.1252203000224
+      },
+      "camera_closed": true,
+      "commands_emitted": 0,
+      "errors": [],
+      "raw_sha256": "6062267e9ab58cbeedeceecb69ecf9bf7f39b538fc6673bd4c2ece6c7e01b285"
+    },
+    {
+      "session": "20261213T050134-f0e95795",
+      "frames": 569,
+      "seconds": 60.013173,
+      "fps": 9.481,
+      "labels": {
+        "TRUE": 0,
+        "FALSE": 307,
+        "SPOOF": 0,
+        "PENDING": 102,
+        "UNKNOWN": 1201
+      },
+      "detected_face_histogram": {
+        "2": 265,
+        "3": 169,
+        "4": 135
+      },
+      "unique_display_ids": 10,
+      "simultaneous_true_false_frames": 0,
+      "processing_latency_ms": {
+        "p50": 79.21339199992872,
+        "p95": 116.58857519978483
+      },
+      "camera_closed": true,
+      "commands_emitted": 0,
+      "errors": [],
+      "raw_sha256": "d8237caa294352052e2638f4ce0867842b713460eaaa8d84dabe1aa036853971"
+    },
+    {
+      "session": "20261213T050346-1f8efe59",
+      "frames": 911,
+      "seconds": 90.013042,
+      "fps": 10.121,
+      "labels": {
+        "TRUE": 33,
+        "FALSE": 724,
+        "SPOOF": 0,
+        "PENDING": 654,
+        "UNKNOWN": 653
+      },
+      "detected_face_histogram": {
+        "2": 727,
+        "3": 134,
+        "4": 50
+      },
+      "unique_display_ids": 4,
+      "simultaneous_true_false_frames": 27,
+      "processing_latency_ms": {
+        "p50": 70.27384899993194,
+        "p95": 102.2589120000248
+      },
+      "camera_closed": true,
+      "commands_emitted": 0,
+      "errors": [],
+      "raw_sha256": "4b1612a67ecd2b550697154bd9ced09b1441d28b3d9cd7e54cd556ed2c9a09f8"
+    },
+    {
+      "session": "20261213T051451-e3e12a0c",
+      "frames": 1250,
+      "seconds": 90.016993,
+      "fps": 13.886,
+      "labels": {
+        "TRUE": 0,
+        "FALSE": 122,
+        "SPOOF": 0,
+        "PENDING": 78,
+        "UNKNOWN": 2644
+      },
+      "detected_face_histogram": {
+        "2": 925,
+        "3": 279,
+        "1": 46
+      },
+      "unique_display_ids": 15,
+      "simultaneous_true_false_frames": 0,
+      "processing_latency_ms": {
+        "p50": 43.11216049995892,
+        "p95": 75.91386214978684
+      },
+      "camera_closed": true,
+      "commands_emitted": 0,
+      "errors": [],
+      "raw_sha256": "5afe677dbeca85a429f44b24b557f28d5a017e581afb185546562b7907ebf4f2"
+    },
+    {
+      "session": "20261213T052020-2deb19f3",
+      "frames": 974,
+      "seconds": 90.015217,
+      "fps": 10.82,
+      "labels": {
+        "TRUE": 0,
+        "FALSE": 44,
+        "SPOOF": 0,
+        "PENDING": 93,
+        "UNKNOWN": 2804
+      },
+      "detected_face_histogram": {
+        "2": 238,
+        "3": 638,
+        "4": 98
+      },
+      "unique_display_ids": 29,
+      "simultaneous_true_false_frames": 0,
+      "processing_latency_ms": {
+        "p50": 63.1560479998825,
+        "p95": 88.08770740001819
+      },
+      "camera_closed": true,
+      "commands_emitted": 0,
+      "errors": [],
+      "raw_sha256": "65de97fc57f49b0da9ba38163b5abb67c7f2b4176a25c480c79af6f27e34efde"
+    },
+    {
+      "session": "20261213T052621-724d9003",
+      "frames": 978,
+      "seconds": 90.009572,
+      "fps": 10.866,
+      "labels": {
+        "TRUE": 54,
+        "FALSE": 935,
+        "SPOOF": 0,
+        "PENDING": 767,
+        "UNKNOWN": 200
+      },
+      "detected_face_histogram": {
+        "2": 978
+      },
+      "unique_display_ids": 2,
+      "simultaneous_true_false_frames": 54,
+      "processing_latency_ms": {
+        "p50": 64.44668600011028,
+        "p95": 88.10594725032388
+      },
+      "camera_closed": true,
+      "commands_emitted": 0,
+      "errors": [],
+      "raw_sha256": "63f9f6ecf337cc50274d202d28d655c8ee16b00f23d476631971c69f0df97745"
+    }
+  ],
+  "diagnostics": [
+    {
+      "capture": "crowd_diagnostic_20261213T051325142710Z",
+      "images": 10,
+      "faces": 20,
+      "baseline": {
+        "LIVE_THRESHOLD_MET": 15,
+        "PAD_CROP_OTHER_FACE": 2,
+        "INCONCLUSIVE_SCORE": 1,
+        "LOW_QUALITY": 2
+      },
+      "candidate": {
+        "LIVE_THRESHOLD_MET": 16,
+        "INCONCLUSIVE_SCORE": 1,
+        "PAD_CROP_OTHER_FACE": 1,
+        "LOW_QUALITY": 2
+      },
+      "changed_faces": 1,
+      "deployed": false
+    },
+    {
+      "capture": "crowd_diagnostic_20261213T052230944327Z",
+      "images": 10,
+      "faces": 22,
+      "baseline": {
+        "INSUFFICIENT_CONTEXT": 1,
+        "LIVE_THRESHOLD_MET": 12,
+        "LOW_QUALITY": 5,
+        "PAD_CROP_OTHER_FACE": 3,
+        "INCONCLUSIVE_SCORE": 1
+      },
+      "candidate": {
+        "INSUFFICIENT_CONTEXT": 1,
+        "LIVE_THRESHOLD_MET": 12,
+        "LOW_QUALITY": 5,
+        "PAD_CROP_OTHER_FACE": 3,
+        "INCONCLUSIVE_SCORE": 1
+      },
+      "changed_faces": 0,
+      "deployed": false
+    }
+  ],
+  "tracker_ablation": {
+    "scope": "OFFLINE_GEOMETRY_ONLY_NOT_DEPLOYED_NO_TRACK_GROUND_TRUTH",
+    "runs": [
+      {
+        "session": "20261213T051451-e3e12a0c",
+        "frames": 1250,
+        "variants": {
+          "baseline": {
+            "unique_display_ids": 15,
+            "track_states": {
+              "ACTIVE": 2725,
+              "OCCLUDED": 111,
+              "REACQUIRED": 8
+            },
+            "baseline_replay_mismatches": 0
+          },
+          "recovery_500ms": {
+            "unique_display_ids": 10,
+            "track_states": {
+              "ACTIVE": 2720,
+              "OCCLUDED": 98,
+              "REACQUIRED": 13
+            },
+            "baseline_replay_mismatches": null
+          },
+          "recovery_iou_0.4": {
+            "unique_display_ids": 15,
+            "track_states": {
+              "ACTIVE": 2725,
+              "OCCLUDED": 111,
+              "REACQUIRED": 8
+            },
+            "baseline_replay_mismatches": null
+          }
+        },
+        "matched_huan_observations_by_track": {
+          "2": 242,
+          "11": 25,
+          "13": 958,
+          "14": 1
+        }
+      },
+      {
+        "session": "20261213T052020-2deb19f3",
+        "frames": 974,
+        "variants": {
+          "baseline": {
+            "unique_display_ids": 29,
+            "track_states": {
+              "ACTIVE": 2749,
+              "OCCLUDED": 159,
+              "REACQUIRED": 33
+            },
+            "baseline_replay_mismatches": 0
+          },
+          "recovery_500ms": {
+            "unique_display_ids": 20,
+            "track_states": {
+              "ACTIVE": 2740,
+              "OCCLUDED": 142,
+              "REACQUIRED": 42
+            },
+            "baseline_replay_mismatches": null
+          },
+          "recovery_iou_0.4": {
+            "unique_display_ids": 28,
+            "track_states": {
+              "ACTIVE": 2748,
+              "OCCLUDED": 155,
+              "REACQUIRED": 34
+            },
+            "baseline_replay_mismatches": null
+          }
+        },
+        "matched_huan_observations_by_track": {
+          "2": 925
+        }
+      }
+    ]
+  },
+  "operator_confirmed_last_run": {
+    "track_1": "other real person",
+    "track_2": "Huan",
+    "real_people": 2,
+    "phone_present": "not confirmed"
+  },
+  "tests_passed": 706,
+  "official_metrics": {
+    "APCER": "NOT_MEASURED_MIXED_UNANNOTATED_AD_HOC_DATA",
+    "BPCER": "NOT_MEASURED_MIXED_UNANNOTATED_AD_HOC_DATA",
+    "APNRR": "NOT_MEASURED_MIXED_UNANNOTATED_AD_HOC_DATA",
+    "BPNRR": "NOT_MEASURED_MIXED_UNANNOTATED_AD_HOC_DATA",
+    "FAR": "NOT_MEASURED_MIXED_UNANNOTATED_AD_HOC_DATA",
+    "detection_recall": "NOT_MEASURED_MIXED_UNANNOTATED_AD_HOC_DATA"
+  },
+  "images_local_only": true
+}

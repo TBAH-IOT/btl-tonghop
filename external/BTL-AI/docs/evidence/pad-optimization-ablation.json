@@ -1,0 +1,2134 @@
+{
+  "schema_version": 1,
+  "status": "PILOT_VALIDATION_OFFLINE_ABLATION",
+  "run_id": "pad_pilot_20261104T005607_7abe7672",
+  "generated_at": "2026-11-04T05:07:54.953688+00:00",
+  "completion": {
+    "status": "COMPLETED",
+    "phase": "pilot",
+    "planned": 20,
+    "completed_planned": 20,
+    "total_attempts": 22,
+    "retry_attempts": 2,
+    "retry_trial_ids": [
+      "T01_P01_002_R001",
+      "T04_P01_001_R001"
+    ],
+    "missing_planned_trial_ids": [],
+    "completion_definition": "All planned IDs attempted, including failures; not an accuracy pass"
+  },
+  "baseline": {
+    "policy": "last_frame_v1",
+    "sticky_definition": "Any baseline single-frame LIVE",
+    "all_attempts": {
+      "run_id": "pad_pilot_20261104T005607_7abe7672",
+      "status": "COMPUTED",
+      "test_subjects": 1,
+      "person_ids": [
+        "P01"
+      ],
+      "trials_completed": 22,
+      "metrics": {
+        "apcer_print_percent": 0.0,
+        "apcer_phone_photo_percent": 0.0,
+        "apcer_replay_video_percent": 0.0,
+        "bpcer_percent": 0.0,
+        "apcer_worst_percent": 0.0,
+        "apcer_mean_3_percent": 0.0,
+        "acer_report_percent": 0.0,
+        "attack_accept_rate_percent": 0.0,
+        "bona_fide_denial_rate_percent": 33.333333333333336,
+        "apnrr_percent": 43.75,
+        "bpnrr_percent": 50.0,
+        "precision_spoof_percent": 100.0,
+        "recall_spoof_percent": 100.0,
+        "f1_spoof_percent": 100.0,
+        "accuracy_binary_percent": 100.0,
+        "fps_processed": null,
+        "latency_p95_ms": null
+      },
+      "counts": {
+        "trials_total": 22,
+        "attack_trials": 16,
+        "bona_fide_trials": 6,
+        "binary_trials": 12,
+        "nonresponse_trials": 10,
+        "final_decisions": {
+          "LIVE": 3,
+          "ERROR": 2,
+          "UNKNOWN": 8,
+          "SPOOF": 9
+        },
+        "by_ground_truth": {
+          "SPOOF": {
+            "total": 16,
+            "processed_binary": 9,
+            "unprocessed": 7,
+            "ever_accepted_live": 0,
+            "final_decisions": {
+              "LIVE": 0,
+              "SPOOF": 9,
+              "UNKNOWN": 6,
+              "NO_FACE": 0,
+              "ERROR": 1
+            }
+          },
+          "LIVE": {
+            "total": 6,
+            "processed_binary": 3,
+            "unprocessed": 3,
+            "ever_accepted_live": 4,
+            "final_decisions": {
+              "LIVE": 3,
+              "SPOOF": 0,
+              "UNKNOWN": 2,
+              "NO_FACE": 0,
+              "ERROR": 1
+            }
+          }
+        },
+        "by_attack_type": {
+          "PRINT": {
+            "total": 5,
+            "processed_binary": 2,
+            "unprocessed": 3,
+            "classified_live": 0,
+            "classified_spoof": 2,
+            "ever_accepted_live": 0,
+            "final_decisions": {
+              "LIVE": 0,
+              "SPOOF": 2,
+              "UNKNOWN": 3,
+              "NO_FACE": 0,
+              "ERROR": 0
+            },
+            "status": "MEASURED"
+          },
+          "PHONE_PHOTO": {
+            "total": 5,
+            "processed_binary": 4,
+            "unprocessed": 1,
+            "classified_live": 0,
+            "classified_spoof": 4,
+            "ever_accepted_live": 0,
+            "final_decisions": {
+              "LIVE": 0,
+              "SPOOF": 4,
+              "UNKNOWN": 1,
+              "NO_FACE": 0,
+              "ERROR": 0
+            },
+            "status": "MEASURED"
+          },
+          "REPLAY_VIDEO": {
+            "total": 6,
+            "processed_binary": 3,
+            "unprocessed": 3,
+            "classified_live": 0,
+            "classified_spoof": 3,
+            "ever_accepted_live": 0,
+            "final_decisions": {
+              "LIVE": 0,
+              "SPOOF": 3,
+              "UNKNOWN": 2,
+              "NO_FACE": 0,
+              "ERROR": 1
+            },
+            "status": "MEASURED"
+          }
+        }
+      },
+      "denominators": {
+        "apcer_print_percent": {
+          "numerator": 0,
+          "denominator": 2
+        },
+        "apcer_phone_photo_percent": {
+          "numerator": 0,
+          "denominator": 4
+        },
+        "apcer_replay_video_percent": {
+          "numerator": 0,
+          "denominator": 3
+        },
+        "bpcer_percent": {
+          "numerator": 0,
+          "denominator": 3
+        },
+        "attack_accept_rate_percent": {
+          "numerator": 0,
+          "denominator": 16
+        },
+        "bona_fide_denial_rate_percent": {
+          "numerator": 2,
+          "denominator": 6
+        },
+        "apnrr_percent": {
+          "numerator": 7,
+          "denominator": 16
+        },
+        "bpnrr_percent": {
+          "numerator": 3,
+          "denominator": 6
+        },
+        "precision_spoof_percent": {
+          "numerator": 9,
+          "denominator": 9
+        },
+        "recall_spoof_percent": {
+          "numerator": 9,
+          "denominator": 9
+        },
+        "f1_spoof_percent": {
+          "numerator": 18,
+          "denominator": 18
+        },
+        "accuracy_binary_percent": {
+          "numerator": 12,
+          "denominator": 12
+        }
+      },
+      "confusion_matrix": {
+        "positive": "SPOOF",
+        "TP": 9,
+        "FN": 0,
+        "FP": 0,
+        "TN": 3,
+        "included_binary_trials": 12,
+        "excluded_nonresponses": 10
+      },
+      "policies": {
+        "unit": "trial",
+        "rates_unit": "percent",
+        "classification_denominator": "valid_processed=true iff final_decision is LIVE or SPOOF",
+        "nonresponse": "UNKNOWN/NO_FACE/ERROR; includes scored gray-zone UNKNOWN",
+        "operational_acceptance": "ever_accepted_live is sticky PAD acceptance, not motor authorization",
+        "bona_fide_denial": "all LIVE ground-truth trials with ever_accepted_live=false",
+        "acer_report": "BTL internal mean of all three per-attack APCER values, averaged with BPCER",
+        "missing_groups": "None means unavailable; worst/mean APCER require all three attack groups",
+        "timing": "frame-level FPS/latency unavailable from trials.csv alone"
+      },
+      "final_decision_percent": {
+        "LIVE": 13.636363636363637,
+        "SPOOF": 40.90909090909091,
+        "UNKNOWN": 36.36363636363637,
+        "NO_FACE": 0.0,
+        "ERROR": 9.090909090909092
+      }
+    },
+    "planned_only": {
+      "run_id": "pad_pilot_20261104T005607_7abe7672",
+      "status": "COMPUTED",
+      "test_subjects": 1,
+      "person_ids": [
+        "P01"
+      ],
+      "trials_completed": 20,
+      "metrics": {
+        "apcer_print_percent": 0.0,
+        "apcer_phone_photo_percent": 0.0,
+        "apcer_replay_video_percent": 0.0,
+        "bpcer_percent": 0.0,
+        "apcer_worst_percent": 0.0,
+        "apcer_mean_3_percent": 0.0,
+        "acer_report_percent": 0.0,
+        "attack_accept_rate_percent": 0.0,
+        "bona_fide_denial_rate_percent": 40.0,
+        "apnrr_percent": 46.666666666666664,
+        "bpnrr_percent": 40.0,
+        "precision_spoof_percent": 100.0,
+        "recall_spoof_percent": 100.0,
+        "f1_spoof_percent": 100.0,
+        "accuracy_binary_percent": 100.0,
+        "fps_processed": null,
+        "latency_p95_ms": null
+      },
+      "counts": {
+        "trials_total": 20,
+        "attack_trials": 15,
+        "bona_fide_trials": 5,
+        "binary_trials": 11,
+        "nonresponse_trials": 9,
+        "final_decisions": {
+          "LIVE": 3,
+          "ERROR": 2,
+          "UNKNOWN": 7,
+          "SPOOF": 8
+        },
+        "by_ground_truth": {
+          "SPOOF": {
+            "total": 15,
+            "processed_binary": 8,
+            "unprocessed": 7,
+            "ever_accepted_live": 0,
+            "final_decisions": {
+              "LIVE": 0,
+              "SPOOF": 8,
+              "UNKNOWN": 6,
+              "NO_FACE": 0,
+              "ERROR": 1
+            }
+          },
+          "LIVE": {
+            "total": 5,
+            "processed_binary": 3,
+            "unprocessed": 2,
+            "ever_accepted_live": 3,
+            "final_decisions": {
+              "LIVE": 3,
+              "SPOOF": 0,
+              "UNKNOWN": 1,
+              "NO_FACE": 0,
+              "ERROR": 1
+            }
+          }
+        },
+        "by_attack_type": {
+          "PRINT": {
+            "total": 5,
+            "processed_binary": 2,
+            "unprocessed": 3,
+            "classified_live": 0,
+            "classified_spoof": 2,
+            "ever_accepted_live": 0,
+            "final_decisions": {
+              "LIVE": 0,
+              "SPOOF": 2,
+              "UNKNOWN": 3,
+              "NO_FACE": 0,
+              "ERROR": 0
+            },
+            "status": "MEASURED"
+          },
+          "PHONE_PHOTO": {
+            "total": 5,
+            "processed_binary": 4,
+            "unprocessed": 1,
+            "classified_live": 0,
+            "classified_spoof": 4,
+            "ever_accepted_live": 0,
+            "final_decisions": {
+              "LIVE": 0,
+              "SPOOF": 4,
+              "UNKNOWN": 1,
+              "NO_FACE": 0,
+              "ERROR": 0
+            },
+            "status": "MEASURED"
+          },
+          "REPLAY_VIDEO": {
+            "total": 5,
+            "processed_binary": 2,
+            "unprocessed": 3,
+            "classified_live": 0,
+            "classified_spoof": 2,
+            "ever_accepted_live": 0,
+            "final_decisions": {
+              "LIVE": 0,
+              "SPOOF": 2,
+              "UNKNOWN": 2,
+              "NO_FACE": 0,
+              "ERROR": 1
+            },
+            "status": "MEASURED"
+          }
+        }
+      },
+      "denominators": {
+        "apcer_print_percent": {
+          "numerator": 0,
+          "denominator": 2
+        },
+        "apcer_phone_photo_percent": {
+          "numerator": 0,
+          "denominator": 4
+        },
+        "apcer_replay_video_percent": {
+          "numerator": 0,
+          "denominator": 2
+        },
+        "bpcer_percent": {
+          "numerator": 0,
+          "denominator": 3
+        },
+        "attack_accept_rate_percent": {
+          "numerator": 0,
+          "denominator": 15
+        },
+        "bona_fide_denial_rate_percent": {
+          "numerator": 2,
+          "denominator": 5
+        },
+        "apnrr_percent": {
+          "numerator": 7,
+          "denominator": 15
+        },
+        "bpnrr_percent": {
+          "numerator": 2,
+          "denominator": 5
+        },
+        "precision_spoof_percent": {
+          "numerator": 8,
+          "denominator": 8
+        },
+        "recall_spoof_percent": {
+          "numerator": 8,
+          "denominator": 8
+        },
+        "f1_spoof_percent": {
+          "numerator": 16,
+          "denominator": 16
+        },
+        "accuracy_binary_percent": {
+          "numerator": 11,
+          "denominator": 11
+        }
+      },
+      "confusion_matrix": {
+        "positive": "SPOOF",
+        "TP": 8,
+        "FN": 0,
+        "FP": 0,
+        "TN": 3,
+        "included_binary_trials": 11,
+        "excluded_nonresponses": 9
+      },
+      "policies": {
+        "unit": "trial",
+        "rates_unit": "percent",
+        "classification_denominator": "valid_processed=true iff final_decision is LIVE or SPOOF",
+        "nonresponse": "UNKNOWN/NO_FACE/ERROR; includes scored gray-zone UNKNOWN",
+        "operational_acceptance": "ever_accepted_live is sticky PAD acceptance, not motor authorization",
+        "bona_fide_denial": "all LIVE ground-truth trials with ever_accepted_live=false",
+        "acer_report": "BTL internal mean of all three per-attack APCER values, averaged with BPCER",
+        "missing_groups": "None means unavailable; worst/mean APCER require all three attack groups",
+        "timing": "frame-level FPS/latency unavailable from trials.csv alone"
+      },
+      "final_decision_percent": {
+        "LIVE": 15.0,
+        "SPOOF": 40.0,
+        "UNKNOWN": 35.0,
+        "NO_FACE": 0.0,
+        "ERROR": 10.0
+      }
+    }
+  },
+  "variants": {
+    "strict_fresh": {
+      "config": {
+        "min_live_frames": 3,
+        "min_live_ms": 250,
+        "min_spoof_frames": 3,
+        "min_spoof_ms": 250,
+        "window_ms": 1000,
+        "max_gap_ms": 500,
+        "spoof_hold_ms": 500,
+        "hold_spoof": false,
+        "keep_scored_gray": false,
+        "final_negative_latch": false
+      },
+      "all_attempts": {
+        "run_id": "pad_pilot_20261104T005607_7abe7672",
+        "status": "COMPUTED",
+        "test_subjects": 1,
+        "person_ids": [
+          "P01"
+        ],
+        "trials_completed": 22,
+        "metrics": {
+          "apcer_print_percent": 0.0,
+          "apcer_phone_photo_percent": 0.0,
+          "apcer_replay_video_percent": 0.0,
+          "bpcer_percent": 0.0,
+          "apcer_worst_percent": 0.0,
+          "apcer_mean_3_percent": 0.0,
+          "acer_report_percent": 0.0,
+          "attack_accept_rate_percent": 0.0,
+          "bona_fide_denial_rate_percent": 50.0,
+          "apnrr_percent": 68.75,
+          "bpnrr_percent": 66.66666666666667,
+          "precision_spoof_percent": 100.0,
+          "recall_spoof_percent": 100.0,
+          "f1_spoof_percent": 100.0,
+          "accuracy_binary_percent": 100.0,
+          "fps_processed": null,
+          "latency_p95_ms": null
+        },
+        "counts": {
+          "trials_total": 22,
+          "attack_trials": 16,
+          "bona_fide_trials": 6,
+          "binary_trials": 7,
+          "nonresponse_trials": 15,
+          "final_decisions": {
+            "LIVE": 2,
+            "ERROR": 2,
+            "UNKNOWN": 13,
+            "SPOOF": 5
+          },
+          "by_ground_truth": {
+            "SPOOF": {
+              "total": 16,
+              "processed_binary": 5,
+              "unprocessed": 11,
+              "ever_accepted_live": 0,
+              "final_decisions": {
+                "LIVE": 0,
+                "SPOOF": 5,
+                "UNKNOWN": 10,
+                "NO_FACE": 0,
+                "ERROR": 1
+              }
+            },
+            "LIVE": {
+              "total": 6,
+              "processed_binary": 2,
+              "unprocessed": 4,
+              "ever_accepted_live": 3,
+              "final_decisions": {
+                "LIVE": 2,
+                "SPOOF": 0,
+                "UNKNOWN": 3,
+                "NO_FACE": 0,
+                "ERROR": 1
+              }
+            }
+          },
+          "by_attack_type": {
+            "PRINT": {
+              "total": 5,
+              "processed_binary": 1,
+              "unprocessed": 4,
+              "classified_live": 0,
+              "classified_spoof": 1,
+              "ever_accepted_live": 0,
+              "final_decisions": {
+                "LIVE": 0,
+                "SPOOF": 1,
+                "UNKNOWN": 4,
+                "NO_FACE": 0,
+                "ERROR": 0
+              },
+              "status": "MEASURED"
+            },
+            "PHONE_PHOTO": {
+              "total": 5,
+              "processed_binary": 3,
+              "unprocessed": 2,
+              "classified_live": 0,
+              "classified_spoof": 3,
+              "ever_accepted_live": 0,
+              "final_decisions": {
+                "LIVE": 0,
+                "SPOOF": 3,
+                "UNKNOWN": 2,
+                "NO_FACE": 0,
+                "ERROR": 0
+              },
+              "status": "MEASURED"
+            },
+            "REPLAY_VIDEO": {
+              "total": 6,
+              "processed_binary": 1,
+              "unprocessed": 5,
+              "classified_live": 0,
+              "classified_spoof": 1,
+              "ever_accepted_live": 0,
+              "final_decisions": {
+                "LIVE": 0,
+                "SPOOF": 1,
+                "UNKNOWN": 4,
+                "NO_FACE": 0,
+                "ERROR": 1
+              },
+              "status": "MEASURED"
+            }
+          }
+        },
+        "denominators": {
+          "apcer_print_percent": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "apcer_phone_photo_percent": {
+            "numerator": 0,
+            "denominator": 3
+          },
+          "apcer_replay_video_percent": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "bpcer_percent": {
+            "numerator": 0,
+            "denominator": 2
+          },
+          "attack_accept_rate_percent": {
+            "numerator": 0,
+            "denominator": 16
+          },
+          "bona_fide_denial_rate_percent": {
+            "numerator": 3,
+            "denominator": 6
+          },
+          "apnrr_percent": {
+            "numerator": 11,
+            "denominator": 16
+          },
+          "bpnrr_percent": {
+            "numerator": 4,
+            "denominator": 6
+          },
+          "precision_spoof_percent": {
+            "numerator": 5,
+            "denominator": 5
+          },
+          "recall_spoof_percent": {
+            "numerator": 5,
+            "denominator": 5
+          },
+          "f1_spoof_percent": {
+            "numerator": 10,
+            "denominator": 10
+          },
+          "accuracy_binary_percent": {
+            "numerator": 7,
+            "denominator": 7
+          }
+        },
+        "confusion_matrix": {
+          "positive": "SPOOF",
+          "TP": 5,
+          "FN": 0,
+          "FP": 0,
+          "TN": 2,
+          "included_binary_trials": 7,
+          "excluded_nonresponses": 15
+        },
+        "policies": {
+          "unit": "trial",
+          "rates_unit": "percent",
+          "classification_denominator": "valid_processed=true iff final_decision is LIVE or SPOOF",
+          "nonresponse": "UNKNOWN/NO_FACE/ERROR; includes scored gray-zone UNKNOWN",
+          "operational_acceptance": "ever_accepted_live is sticky PAD acceptance, not motor authorization",
+          "bona_fide_denial": "all LIVE ground-truth trials with ever_accepted_live=false",
+          "acer_report": "BTL internal mean of all three per-attack APCER values, averaged with BPCER",
+          "missing_groups": "None means unavailable; worst/mean APCER require all three attack groups",
+          "timing": "frame-level FPS/latency unavailable from trials.csv alone"
+        },
+        "final_decision_percent": {
+          "LIVE": 9.090909090909092,
+          "SPOOF": 22.727272727272727,
+          "UNKNOWN": 59.09090909090909,
+          "NO_FACE": 0.0,
+          "ERROR": 9.090909090909092
+        }
+      },
+      "planned_only": {
+        "run_id": "pad_pilot_20261104T005607_7abe7672",
+        "status": "COMPUTED",
+        "test_subjects": 1,
+        "person_ids": [
+          "P01"
+        ],
+        "trials_completed": 20,
+        "metrics": {
+          "apcer_print_percent": 0.0,
+          "apcer_phone_photo_percent": 0.0,
+          "apcer_replay_video_percent": null,
+          "bpcer_percent": 0.0,
+          "apcer_worst_percent": null,
+          "apcer_mean_3_percent": null,
+          "acer_report_percent": null,
+          "attack_accept_rate_percent": 0.0,
+          "bona_fide_denial_rate_percent": 40.0,
+          "apnrr_percent": 73.33333333333333,
+          "bpnrr_percent": 60.0,
+          "precision_spoof_percent": 100.0,
+          "recall_spoof_percent": 100.0,
+          "f1_spoof_percent": 100.0,
+          "accuracy_binary_percent": 100.0,
+          "fps_processed": null,
+          "latency_p95_ms": null
+        },
+        "counts": {
+          "trials_total": 20,
+          "attack_trials": 15,
+          "bona_fide_trials": 5,
+          "binary_trials": 6,
+          "nonresponse_trials": 14,
+          "final_decisions": {
+            "LIVE": 2,
+            "ERROR": 2,
+            "UNKNOWN": 12,
+            "SPOOF": 4
+          },
+          "by_ground_truth": {
+            "SPOOF": {
+              "total": 15,
+              "processed_binary": 4,
+              "unprocessed": 11,
+              "ever_accepted_live": 0,
+              "final_decisions": {
+                "LIVE": 0,
+                "SPOOF": 4,
+                "UNKNOWN": 10,
+                "NO_FACE": 0,
+                "ERROR": 1
+              }
+            },
+            "LIVE": {
+              "total": 5,
+              "processed_binary": 2,
+              "unprocessed": 3,
+              "ever_accepted_live": 3,
+              "final_decisions": {
+                "LIVE": 2,
+                "SPOOF": 0,
+                "UNKNOWN": 2,
+                "NO_FACE": 0,
+                "ERROR": 1
+              }
+            }
+          },
+          "by_attack_type": {
+            "PRINT": {
+              "total": 5,
+              "processed_binary": 1,
+              "unprocessed": 4,
+              "classified_live": 0,
+              "classified_spoof": 1,
+              "ever_accepted_live": 0,
+              "final_decisions": {
+                "LIVE": 0,
+                "SPOOF": 1,
+                "UNKNOWN": 4,
+                "NO_FACE": 0,
+                "ERROR": 0
+              },
+              "status": "MEASURED"
+            },
+            "PHONE_PHOTO": {
+              "total": 5,
+              "processed_binary": 3,
+              "unprocessed": 2,
+              "classified_live": 0,
+              "classified_spoof": 3,
+              "ever_accepted_live": 0,
+              "final_decisions": {
+                "LIVE": 0,
+                "SPOOF": 3,
+                "UNKNOWN": 2,
+                "NO_FACE": 0,
+                "ERROR": 0
+              },
+              "status": "MEASURED"
+            },
+            "REPLAY_VIDEO": {
+              "total": 5,
+              "processed_binary": 0,
+              "unprocessed": 5,
+              "classified_live": 0,
+              "classified_spoof": 0,
+              "ever_accepted_live": 0,
+              "final_decisions": {
+                "LIVE": 0,
+                "SPOOF": 0,
+                "UNKNOWN": 4,
+                "NO_FACE": 0,
+                "ERROR": 1
+              },
+              "status": "NO_BINARY_DECISIONS"
+            }
+          }
+        },
+        "denominators": {
+          "apcer_print_percent": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "apcer_phone_photo_percent": {
+            "numerator": 0,
+            "denominator": 3
+          },
+          "apcer_replay_video_percent": {
+            "numerator": 0,
+            "denominator": 0
+          },
+          "bpcer_percent": {
+            "numerator": 0,
+            "denominator": 2
+          },
+          "attack_accept_rate_percent": {
+            "numerator": 0,
+            "denominator": 15
+          },
+          "bona_fide_denial_rate_percent": {
+            "numerator": 2,
+            "denominator": 5
+          },
+          "apnrr_percent": {
+            "numerator": 11,
+            "denominator": 15
+          },
+          "bpnrr_percent": {
+            "numerator": 3,
+            "denominator": 5
+          },
+          "precision_spoof_percent": {
+            "numerator": 4,
+            "denominator": 4
+          },
+          "recall_spoof_percent": {
+            "numerator": 4,
+            "denominator": 4
+          },
+          "f1_spoof_percent": {
+            "numerator": 8,
+            "denominator": 8
+          },
+          "accuracy_binary_percent": {
+            "numerator": 6,
+            "denominator": 6
+          }
+        },
+        "confusion_matrix": {
+          "positive": "SPOOF",
+          "TP": 4,
+          "FN": 0,
+          "FP": 0,
+          "TN": 2,
+          "included_binary_trials": 6,
+          "excluded_nonresponses": 14
+        },
+        "policies": {
+          "unit": "trial",
+          "rates_unit": "percent",
+          "classification_denominator": "valid_processed=true iff final_decision is LIVE or SPOOF",
+          "nonresponse": "UNKNOWN/NO_FACE/ERROR; includes scored gray-zone UNKNOWN",
+          "operational_acceptance": "ever_accepted_live is sticky PAD acceptance, not motor authorization",
+          "bona_fide_denial": "all LIVE ground-truth trials with ever_accepted_live=false",
+          "acer_report": "BTL internal mean of all three per-attack APCER values, averaged with BPCER",
+          "missing_groups": "None means unavailable; worst/mean APCER require all three attack groups",
+          "timing": "frame-level FPS/latency unavailable from trials.csv alone"
+        },
+        "final_decision_percent": {
+          "LIVE": 10.0,
+          "SPOOF": 20.0,
+          "UNKNOWN": 60.0,
+          "NO_FACE": 0.0,
+          "ERROR": 10.0
+        }
+      },
+      "decision_compute_ms": {
+        "samples": 3377,
+        "mean": 0.009415486230381995,
+        "p50": 0.008422,
+        "p95": 0.015037999999999998,
+        "p99": 0.024734319999999987
+      },
+      "finish_compute_ms": {
+        "samples": 22,
+        "mean": 0.007471227272727272,
+        "p50": 0.0061329999999999996,
+        "p95": 0.016832699999999996,
+        "p99": null
+      }
+    },
+    "strict_hold": {
+      "config": {
+        "min_live_frames": 3,
+        "min_live_ms": 250,
+        "min_spoof_frames": 3,
+        "min_spoof_ms": 250,
+        "window_ms": 1000,
+        "max_gap_ms": 500,
+        "spoof_hold_ms": 500,
+        "hold_spoof": true,
+        "keep_scored_gray": false,
+        "final_negative_latch": false
+      },
+      "all_attempts": {
+        "run_id": "pad_pilot_20261104T005607_7abe7672",
+        "status": "COMPUTED",
+        "test_subjects": 1,
+        "person_ids": [
+          "P01"
+        ],
+        "trials_completed": 22,
+        "metrics": {
+          "apcer_print_percent": 0.0,
+          "apcer_phone_photo_percent": 0.0,
+          "apcer_replay_video_percent": 0.0,
+          "bpcer_percent": 0.0,
+          "apcer_worst_percent": 0.0,
+          "apcer_mean_3_percent": 0.0,
+          "acer_report_percent": 0.0,
+          "attack_accept_rate_percent": 0.0,
+          "bona_fide_denial_rate_percent": 50.0,
+          "apnrr_percent": 68.75,
+          "bpnrr_percent": 66.66666666666667,
+          "precision_spoof_percent": 100.0,
+          "recall_spoof_percent": 100.0,
+          "f1_spoof_percent": 100.0,
+          "accuracy_binary_percent": 100.0,
+          "fps_processed": null,
+          "latency_p95_ms": null
+        },
+        "counts": {
+          "trials_total": 22,
+          "attack_trials": 16,
+          "bona_fide_trials": 6,
+          "binary_trials": 7,
+          "nonresponse_trials": 15,
+          "final_decisions": {
+            "LIVE": 2,
+            "ERROR": 2,
+            "UNKNOWN": 13,
+            "SPOOF": 5
+          },
+          "by_ground_truth": {
+            "SPOOF": {
+              "total": 16,
+              "processed_binary": 5,
+              "unprocessed": 11,
+              "ever_accepted_live": 0,
+              "final_decisions": {
+                "LIVE": 0,
+                "SPOOF": 5,
+                "UNKNOWN": 10,
+                "NO_FACE": 0,
+                "ERROR": 1
+              }
+            },
+            "LIVE": {
+              "total": 6,
+              "processed_binary": 2,
+              "unprocessed": 4,
+              "ever_accepted_live": 3,
+              "final_decisions": {
+                "LIVE": 2,
+                "SPOOF": 0,
+                "UNKNOWN": 3,
+                "NO_FACE": 0,
+                "ERROR": 1
+              }
+            }
+          },
+          "by_attack_type": {
+            "PRINT": {
+              "total": 5,
+              "processed_binary": 1,
+              "unprocessed": 4,
+              "classified_live": 0,
+              "classified_spoof": 1,
+              "ever_accepted_live": 0,
+              "final_decisions": {
+                "LIVE": 0,
+                "SPOOF": 1,
+                "UNKNOWN": 4,
+                "NO_FACE": 0,
+                "ERROR": 0
+              },
+              "status": "MEASURED"
+            },
+            "PHONE_PHOTO": {
+              "total": 5,
+              "processed_binary": 3,
+              "unprocessed": 2,
+              "classified_live": 0,
+              "classified_spoof": 3,
+              "ever_accepted_live": 0,
+              "final_decisions": {
+                "LIVE": 0,
+                "SPOOF": 3,
+                "UNKNOWN": 2,
+                "NO_FACE": 0,
+                "ERROR": 0
+              },
+              "status": "MEASURED"
+            },
+            "REPLAY_VIDEO": {
+              "total": 6,
+              "processed_binary": 1,
+              "unprocessed": 5,
+              "classified_live": 0,
+              "classified_spoof": 1,
+              "ever_accepted_live": 0,
+              "final_decisions": {
+                "LIVE": 0,
+                "SPOOF": 1,
+                "UNKNOWN": 4,
+                "NO_FACE": 0,
+                "ERROR": 1
+              },
+              "status": "MEASURED"
+            }
+          }
+        },
+        "denominators": {
+          "apcer_print_percent": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "apcer_phone_photo_percent": {
+            "numerator": 0,
+            "denominator": 3
+          },
+          "apcer_replay_video_percent": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "bpcer_percent": {
+            "numerator": 0,
+            "denominator": 2
+          },
+          "attack_accept_rate_percent": {
+            "numerator": 0,
+            "denominator": 16
+          },
+          "bona_fide_denial_rate_percent": {
+            "numerator": 3,
+            "denominator": 6
+          },
+          "apnrr_percent": {
+            "numerator": 11,
+            "denominator": 16
+          },
+          "bpnrr_percent": {
+            "numerator": 4,
+            "denominator": 6
+          },
+          "precision_spoof_percent": {
+            "numerator": 5,
+            "denominator": 5
+          },
+          "recall_spoof_percent": {
+            "numerator": 5,
+            "denominator": 5
+          },
+          "f1_spoof_percent": {
+            "numerator": 10,
+            "denominator": 10
+          },
+          "accuracy_binary_percent": {
+            "numerator": 7,
+            "denominator": 7
+          }
+        },
+        "confusion_matrix": {
+          "positive": "SPOOF",
+          "TP": 5,
+          "FN": 0,
+          "FP": 0,
+          "TN": 2,
+          "included_binary_trials": 7,
+          "excluded_nonresponses": 15
+        },
+        "policies": {
+          "unit": "trial",
+          "rates_unit": "percent",
+          "classification_denominator": "valid_processed=true iff final_decision is LIVE or SPOOF",
+          "nonresponse": "UNKNOWN/NO_FACE/ERROR; includes scored gray-zone UNKNOWN",
+          "operational_acceptance": "ever_accepted_live is sticky PAD acceptance, not motor authorization",
+          "bona_fide_denial": "all LIVE ground-truth trials with ever_accepted_live=false",
+          "acer_report": "BTL internal mean of all three per-attack APCER values, averaged with BPCER",
+          "missing_groups": "None means unavailable; worst/mean APCER require all three attack groups",
+          "timing": "frame-level FPS/latency unavailable from trials.csv alone"
+        },
+        "final_decision_percent": {
+          "LIVE": 9.090909090909092,
+          "SPOOF": 22.727272727272727,
+          "UNKNOWN": 59.09090909090909,
+          "NO_FACE": 0.0,
+          "ERROR": 9.090909090909092
+        }
+      },
+      "planned_only": {
+        "run_id": "pad_pilot_20261104T005607_7abe7672",
+        "status": "COMPUTED",
+        "test_subjects": 1,
+        "person_ids": [
+          "P01"
+        ],
+        "trials_completed": 20,
+        "metrics": {
+          "apcer_print_percent": 0.0,
+          "apcer_phone_photo_percent": 0.0,
+          "apcer_replay_video_percent": null,
+          "bpcer_percent": 0.0,
+          "apcer_worst_percent": null,
+          "apcer_mean_3_percent": null,
+          "acer_report_percent": null,
+          "attack_accept_rate_percent": 0.0,
+          "bona_fide_denial_rate_percent": 40.0,
+          "apnrr_percent": 73.33333333333333,
+          "bpnrr_percent": 60.0,
+          "precision_spoof_percent": 100.0,
+          "recall_spoof_percent": 100.0,
+          "f1_spoof_percent": 100.0,
+          "accuracy_binary_percent": 100.0,
+          "fps_processed": null,
+          "latency_p95_ms": null
+        },
+        "counts": {
+          "trials_total": 20,
+          "attack_trials": 15,
+          "bona_fide_trials": 5,
+          "binary_trials": 6,
+          "nonresponse_trials": 14,
+          "final_decisions": {
+            "LIVE": 2,
+            "ERROR": 2,
+            "UNKNOWN": 12,
+            "SPOOF": 4
+          },
+          "by_ground_truth": {
+            "SPOOF": {
+              "total": 15,
+              "processed_binary": 4,
+              "unprocessed": 11,
+              "ever_accepted_live": 0,
+              "final_decisions": {
+                "LIVE": 0,
+                "SPOOF": 4,
+                "UNKNOWN": 10,
+                "NO_FACE": 0,
+                "ERROR": 1
+              }
+            },
+            "LIVE": {
+              "total": 5,
+              "processed_binary": 2,
+              "unprocessed": 3,
+              "ever_accepted_live": 3,
+              "final_decisions": {
+                "LIVE": 2,
+                "SPOOF": 0,
+                "UNKNOWN": 2,
+                "NO_FACE": 0,
+                "ERROR": 1
+              }
+            }
+          },
+          "by_attack_type": {
+            "PRINT": {
+              "total": 5,
+              "processed_binary": 1,
+              "unprocessed": 4,
+              "classified_live": 0,
+              "classified_spoof": 1,
+              "ever_accepted_live": 0,
+              "final_decisions": {
+                "LIVE": 0,
+                "SPOOF": 1,
+                "UNKNOWN": 4,
+                "NO_FACE": 0,
+                "ERROR": 0
+              },
+              "status": "MEASURED"
+            },
+            "PHONE_PHOTO": {
+              "total": 5,
+              "processed_binary": 3,
+              "unprocessed": 2,
+              "classified_live": 0,
+              "classified_spoof": 3,
+              "ever_accepted_live": 0,
+              "final_decisions": {
+                "LIVE": 0,
+                "SPOOF": 3,
+                "UNKNOWN": 2,
+                "NO_FACE": 0,
+                "ERROR": 0
+              },
+              "status": "MEASURED"
+            },
+            "REPLAY_VIDEO": {
+              "total": 5,
+              "processed_binary": 0,
+              "unprocessed": 5,
+              "classified_live": 0,
+              "classified_spoof": 0,
+              "ever_accepted_live": 0,
+              "final_decisions": {
+                "LIVE": 0,
+                "SPOOF": 0,
+                "UNKNOWN": 4,
+                "NO_FACE": 0,
+                "ERROR": 1
+              },
+              "status": "NO_BINARY_DECISIONS"
+            }
+          }
+        },
+        "denominators": {
+          "apcer_print_percent": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "apcer_phone_photo_percent": {
+            "numerator": 0,
+            "denominator": 3
+          },
+          "apcer_replay_video_percent": {
+            "numerator": 0,
+            "denominator": 0
+          },
+          "bpcer_percent": {
+            "numerator": 0,
+            "denominator": 2
+          },
+          "attack_accept_rate_percent": {
+            "numerator": 0,
+            "denominator": 15
+          },
+          "bona_fide_denial_rate_percent": {
+            "numerator": 2,
+            "denominator": 5
+          },
+          "apnrr_percent": {
+            "numerator": 11,
+            "denominator": 15
+          },
+          "bpnrr_percent": {
+            "numerator": 3,
+            "denominator": 5
+          },
+          "precision_spoof_percent": {
+            "numerator": 4,
+            "denominator": 4
+          },
+          "recall_spoof_percent": {
+            "numerator": 4,
+            "denominator": 4
+          },
+          "f1_spoof_percent": {
+            "numerator": 8,
+            "denominator": 8
+          },
+          "accuracy_binary_percent": {
+            "numerator": 6,
+            "denominator": 6
+          }
+        },
+        "confusion_matrix": {
+          "positive": "SPOOF",
+          "TP": 4,
+          "FN": 0,
+          "FP": 0,
+          "TN": 2,
+          "included_binary_trials": 6,
+          "excluded_nonresponses": 14
+        },
+        "policies": {
+          "unit": "trial",
+          "rates_unit": "percent",
+          "classification_denominator": "valid_processed=true iff final_decision is LIVE or SPOOF",
+          "nonresponse": "UNKNOWN/NO_FACE/ERROR; includes scored gray-zone UNKNOWN",
+          "operational_acceptance": "ever_accepted_live is sticky PAD acceptance, not motor authorization",
+          "bona_fide_denial": "all LIVE ground-truth trials with ever_accepted_live=false",
+          "acer_report": "BTL internal mean of all three per-attack APCER values, averaged with BPCER",
+          "missing_groups": "None means unavailable; worst/mean APCER require all three attack groups",
+          "timing": "frame-level FPS/latency unavailable from trials.csv alone"
+        },
+        "final_decision_percent": {
+          "LIVE": 10.0,
+          "SPOOF": 20.0,
+          "UNKNOWN": 60.0,
+          "NO_FACE": 0.0,
+          "ERROR": 10.0
+        }
+      },
+      "decision_compute_ms": {
+        "samples": 3377,
+        "mean": 0.010717725496002369,
+        "p50": 0.009912,
+        "p95": 0.018474799999999996,
+        "p99": 0.03035491999999993
+      },
+      "finish_compute_ms": {
+        "samples": 22,
+        "mean": 0.006960636363636363,
+        "p50": 0.006115000000000001,
+        "p95": 0.01028255,
+        "p99": null
+      }
+    },
+    "rolling_hold": {
+      "config": {
+        "min_live_frames": 3,
+        "min_live_ms": 250,
+        "min_spoof_frames": 3,
+        "min_spoof_ms": 250,
+        "window_ms": 1000,
+        "max_gap_ms": 500,
+        "spoof_hold_ms": 500,
+        "hold_spoof": true,
+        "keep_scored_gray": true,
+        "final_negative_latch": false
+      },
+      "all_attempts": {
+        "run_id": "pad_pilot_20261104T005607_7abe7672",
+        "status": "COMPUTED",
+        "test_subjects": 1,
+        "person_ids": [
+          "P01"
+        ],
+        "trials_completed": 22,
+        "metrics": {
+          "apcer_print_percent": 0.0,
+          "apcer_phone_photo_percent": 0.0,
+          "apcer_replay_video_percent": 0.0,
+          "bpcer_percent": 0.0,
+          "apcer_worst_percent": 0.0,
+          "apcer_mean_3_percent": 0.0,
+          "acer_report_percent": 0.0,
+          "attack_accept_rate_percent": 0.0,
+          "bona_fide_denial_rate_percent": 50.0,
+          "apnrr_percent": 68.75,
+          "bpnrr_percent": 50.0,
+          "precision_spoof_percent": 100.0,
+          "recall_spoof_percent": 100.0,
+          "f1_spoof_percent": 100.0,
+          "accuracy_binary_percent": 100.0,
+          "fps_processed": null,
+          "latency_p95_ms": null
+        },
+        "counts": {
+          "trials_total": 22,
+          "attack_trials": 16,
+          "bona_fide_trials": 6,
+          "binary_trials": 8,
+          "nonresponse_trials": 14,
+          "final_decisions": {
+            "LIVE": 3,
+            "ERROR": 2,
+            "UNKNOWN": 12,
+            "SPOOF": 5
+          },
+          "by_ground_truth": {
+            "SPOOF": {
+              "total": 16,
+              "processed_binary": 5,
+              "unprocessed": 11,
+              "ever_accepted_live": 0,
+              "final_decisions": {
+                "LIVE": 0,
+                "SPOOF": 5,
+                "UNKNOWN": 10,
+                "NO_FACE": 0,
+                "ERROR": 1
+              }
+            },
+            "LIVE": {
+              "total": 6,
+              "processed_binary": 3,
+              "unprocessed": 3,
+              "ever_accepted_live": 3,
+              "final_decisions": {
+                "LIVE": 3,
+                "SPOOF": 0,
+                "UNKNOWN": 2,
+                "NO_FACE": 0,
+                "ERROR": 1
+              }
+            }
+          },
+          "by_attack_type": {
+            "PRINT": {
+              "total": 5,
+              "processed_binary": 1,
+              "unprocessed": 4,
+              "classified_live": 0,
+              "classified_spoof": 1,
+              "ever_accepted_live": 0,
+              "final_decisions": {
+                "LIVE": 0,
+                "SPOOF": 1,
+                "UNKNOWN": 4,
+                "NO_FACE": 0,
+                "ERROR": 0
+              },
+              "status": "MEASURED"
+            },
+            "PHONE_PHOTO": {
+              "total": 5,
+              "processed_binary": 3,
+              "unprocessed": 2,
+              "classified_live": 0,
+              "classified_spoof": 3,
+              "ever_accepted_live": 0,
+              "final_decisions": {
+                "LIVE": 0,
+                "SPOOF": 3,
+                "UNKNOWN": 2,
+                "NO_FACE": 0,
+                "ERROR": 0
+              },
+              "status": "MEASURED"
+            },
+            "REPLAY_VIDEO": {
+              "total": 6,
+              "processed_binary": 1,
+              "unprocessed": 5,
+              "classified_live": 0,
+              "classified_spoof": 1,
+              "ever_accepted_live": 0,
+              "final_decisions": {
+                "LIVE": 0,
+                "SPOOF": 1,
+                "UNKNOWN": 4,
+                "NO_FACE": 0,
+                "ERROR": 1
+              },
+              "status": "MEASURED"
+            }
+          }
+        },
+        "denominators": {
+          "apcer_print_percent": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "apcer_phone_photo_percent": {
+            "numerator": 0,
+            "denominator": 3
+          },
+          "apcer_replay_video_percent": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "bpcer_percent": {
+            "numerator": 0,
+            "denominator": 3
+          },
+          "attack_accept_rate_percent": {
+            "numerator": 0,
+            "denominator": 16
+          },
+          "bona_fide_denial_rate_percent": {
+            "numerator": 3,
+            "denominator": 6
+          },
+          "apnrr_percent": {
+            "numerator": 11,
+            "denominator": 16
+          },
+          "bpnrr_percent": {
+            "numerator": 3,
+            "denominator": 6
+          },
+          "precision_spoof_percent": {
+            "numerator": 5,
+            "denominator": 5
+          },
+          "recall_spoof_percent": {
+            "numerator": 5,
+            "denominator": 5
+          },
+          "f1_spoof_percent": {
+            "numerator": 10,
+            "denominator": 10
+          },
+          "accuracy_binary_percent": {
+            "numerator": 8,
+            "denominator": 8
+          }
+        },
+        "confusion_matrix": {
+          "positive": "SPOOF",
+          "TP": 5,
+          "FN": 0,
+          "FP": 0,
+          "TN": 3,
+          "included_binary_trials": 8,
+          "excluded_nonresponses": 14
+        },
+        "policies": {
+          "unit": "trial",
+          "rates_unit": "percent",
+          "classification_denominator": "valid_processed=true iff final_decision is LIVE or SPOOF",
+          "nonresponse": "UNKNOWN/NO_FACE/ERROR; includes scored gray-zone UNKNOWN",
+          "operational_acceptance": "ever_accepted_live is sticky PAD acceptance, not motor authorization",
+          "bona_fide_denial": "all LIVE ground-truth trials with ever_accepted_live=false",
+          "acer_report": "BTL internal mean of all three per-attack APCER values, averaged with BPCER",
+          "missing_groups": "None means unavailable; worst/mean APCER require all three attack groups",
+          "timing": "frame-level FPS/latency unavailable from trials.csv alone"
+        },
+        "final_decision_percent": {
+          "LIVE": 13.636363636363637,
+          "SPOOF": 22.727272727272727,
+          "UNKNOWN": 54.54545454545455,
+          "NO_FACE": 0.0,
+          "ERROR": 9.090909090909092
+        }
+      },
+      "planned_only": {
+        "run_id": "pad_pilot_20261104T005607_7abe7672",
+        "status": "COMPUTED",
+        "test_subjects": 1,
+        "person_ids": [
+          "P01"
+        ],
+        "trials_completed": 20,
+        "metrics": {
+          "apcer_print_percent": 0.0,
+          "apcer_phone_photo_percent": 0.0,
+          "apcer_replay_video_percent": null,
+          "bpcer_percent": 0.0,
+          "apcer_worst_percent": null,
+          "apcer_mean_3_percent": null,
+          "acer_report_percent": null,
+          "attack_accept_rate_percent": 0.0,
+          "bona_fide_denial_rate_percent": 40.0,
+          "apnrr_percent": 73.33333333333333,
+          "bpnrr_percent": 40.0,
+          "precision_spoof_percent": 100.0,
+          "recall_spoof_percent": 100.0,
+          "f1_spoof_percent": 100.0,
+          "accuracy_binary_percent": 100.0,
+          "fps_processed": null,
+          "latency_p95_ms": null
+        },
+        "counts": {
+          "trials_total": 20,
+          "attack_trials": 15,
+          "bona_fide_trials": 5,
+          "binary_trials": 7,
+          "nonresponse_trials": 13,
+          "final_decisions": {
+            "LIVE": 3,
+            "ERROR": 2,
+            "UNKNOWN": 11,
+            "SPOOF": 4
+          },
+          "by_ground_truth": {
+            "SPOOF": {
+              "total": 15,
+              "processed_binary": 4,
+              "unprocessed": 11,
+              "ever_accepted_live": 0,
+              "final_decisions": {
+                "LIVE": 0,
+                "SPOOF": 4,
+                "UNKNOWN": 10,
+                "NO_FACE": 0,
+                "ERROR": 1
+              }
+            },
+            "LIVE": {
+              "total": 5,
+              "processed_binary": 3,
+              "unprocessed": 2,
+              "ever_accepted_live": 3,
+              "final_decisions": {
+                "LIVE": 3,
+                "SPOOF": 0,
+                "UNKNOWN": 1,
+                "NO_FACE": 0,
+                "ERROR": 1
+              }
+            }
+          },
+          "by_attack_type": {
+            "PRINT": {
+              "total": 5,
+              "processed_binary": 1,
+              "unprocessed": 4,
+              "classified_live": 0,
+              "classified_spoof": 1,
+              "ever_accepted_live": 0,
+              "final_decisions": {
+                "LIVE": 0,
+                "SPOOF": 1,
+                "UNKNOWN": 4,
+                "NO_FACE": 0,
+                "ERROR": 0
+              },
+              "status": "MEASURED"
+            },
+            "PHONE_PHOTO": {
+              "total": 5,
+              "processed_binary": 3,
+              "unprocessed": 2,
+              "classified_live": 0,
+              "classified_spoof": 3,
+              "ever_accepted_live": 0,
+              "final_decisions": {
+                "LIVE": 0,
+                "SPOOF": 3,
+                "UNKNOWN": 2,
+                "NO_FACE": 0,
+                "ERROR": 0
+              },
+              "status": "MEASURED"
+            },
+            "REPLAY_VIDEO": {
+              "total": 5,
+              "processed_binary": 0,
+              "unprocessed": 5,
+              "classified_live": 0,
+              "classified_spoof": 0,
+              "ever_accepted_live": 0,
+              "final_decisions": {
+                "LIVE": 0,
+                "SPOOF": 0,
+                "UNKNOWN": 4,
+                "NO_FACE": 0,
+                "ERROR": 1
+              },
+              "status": "NO_BINARY_DECISIONS"
+            }
+          }
+        },
+        "denominators": {
+          "apcer_print_percent": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "apcer_phone_photo_percent": {
+            "numerator": 0,
+            "denominator": 3
+          },
+          "apcer_replay_video_percent": {
+            "numerator": 0,
+            "denominator": 0
+          },
+          "bpcer_percent": {
+            "numerator": 0,
+            "denominator": 3
+          },
+          "attack_accept_rate_percent": {
+            "numerator": 0,
+            "denominator": 15
+          },
+          "bona_fide_denial_rate_percent": {
+            "numerator": 2,
+            "denominator": 5
+          },
+          "apnrr_percent": {
+            "numerator": 11,
+            "denominator": 15
+          },
+          "bpnrr_percent": {
+            "numerator": 2,
+            "denominator": 5
+          },
+          "precision_spoof_percent": {
+            "numerator": 4,
+            "denominator": 4
+          },
+          "recall_spoof_percent": {
+            "numerator": 4,
+            "denominator": 4
+          },
+          "f1_spoof_percent": {
+            "numerator": 8,
+            "denominator": 8
+          },
+          "accuracy_binary_percent": {
+            "numerator": 7,
+            "denominator": 7
+          }
+        },
+        "confusion_matrix": {
+          "positive": "SPOOF",
+          "TP": 4,
+          "FN": 0,
+          "FP": 0,
+          "TN": 3,
+          "included_binary_trials": 7,
+          "excluded_nonresponses": 13
+        },
+        "policies": {
+          "unit": "trial",
+          "rates_unit": "percent",
+          "classification_denominator": "valid_processed=true iff final_decision is LIVE or SPOOF",
+          "nonresponse": "UNKNOWN/NO_FACE/ERROR; includes scored gray-zone UNKNOWN",
+          "operational_acceptance": "ever_accepted_live is sticky PAD acceptance, not motor authorization",
+          "bona_fide_denial": "all LIVE ground-truth trials with ever_accepted_live=false",
+          "acer_report": "BTL internal mean of all three per-attack APCER values, averaged with BPCER",
+          "missing_groups": "None means unavailable; worst/mean APCER require all three attack groups",
+          "timing": "frame-level FPS/latency unavailable from trials.csv alone"
+        },
+        "final_decision_percent": {
+          "LIVE": 15.0,
+          "SPOOF": 20.0,
+          "UNKNOWN": 55.0,
+          "NO_FACE": 0.0,
+          "ERROR": 10.0
+        }
+      },
+      "decision_compute_ms": {
+        "samples": 3377,
+        "mean": 0.011766117559964465,
+        "p50": 0.011173,
+        "p95": 0.016682599999999992,
+        "p99": 0.028643959999999916
+      },
+      "finish_compute_ms": {
+        "samples": 22,
+        "mean": 0.00827218181818182,
+        "p50": 0.0080685,
+        "p95": 0.012048799999999998,
+        "p99": null
+      }
+    },
+    "rolling_negative_latch": {
+      "config": {
+        "min_live_frames": 3,
+        "min_live_ms": 250,
+        "min_spoof_frames": 3,
+        "min_spoof_ms": 250,
+        "window_ms": 1000,
+        "max_gap_ms": 500,
+        "spoof_hold_ms": 500,
+        "hold_spoof": true,
+        "keep_scored_gray": true,
+        "final_negative_latch": true
+      },
+      "all_attempts": {
+        "run_id": "pad_pilot_20261104T005607_7abe7672",
+        "status": "COMPUTED",
+        "test_subjects": 1,
+        "person_ids": [
+          "P01"
+        ],
+        "trials_completed": 22,
+        "metrics": {
+          "apcer_print_percent": 0.0,
+          "apcer_phone_photo_percent": 0.0,
+          "apcer_replay_video_percent": 0.0,
+          "bpcer_percent": 0.0,
+          "apcer_worst_percent": 0.0,
+          "apcer_mean_3_percent": 0.0,
+          "acer_report_percent": 0.0,
+          "attack_accept_rate_percent": 0.0,
+          "bona_fide_denial_rate_percent": 50.0,
+          "apnrr_percent": 37.5,
+          "bpnrr_percent": 50.0,
+          "precision_spoof_percent": 100.0,
+          "recall_spoof_percent": 100.0,
+          "f1_spoof_percent": 100.0,
+          "accuracy_binary_percent": 100.0,
+          "fps_processed": null,
+          "latency_p95_ms": null
+        },
+        "counts": {
+          "trials_total": 22,
+          "attack_trials": 16,
+          "bona_fide_trials": 6,
+          "binary_trials": 13,
+          "nonresponse_trials": 9,
+          "final_decisions": {
+            "LIVE": 3,
+            "ERROR": 2,
+            "UNKNOWN": 7,
+            "SPOOF": 10
+          },
+          "by_ground_truth": {
+            "SPOOF": {
+              "total": 16,
+              "processed_binary": 10,
+              "unprocessed": 6,
+              "ever_accepted_live": 0,
+              "final_decisions": {
+                "LIVE": 0,
+                "SPOOF": 10,
+                "UNKNOWN": 5,
+                "NO_FACE": 0,
+                "ERROR": 1
+              }
+            },
+            "LIVE": {
+              "total": 6,
+              "processed_binary": 3,
+              "unprocessed": 3,
+              "ever_accepted_live": 3,
+              "final_decisions": {
+                "LIVE": 3,
+                "SPOOF": 0,
+                "UNKNOWN": 2,
+                "NO_FACE": 0,
+                "ERROR": 1
+              }
+            }
+          },
+          "by_attack_type": {
+            "PRINT": {
+              "total": 5,
+              "processed_binary": 2,
+              "unprocessed": 3,
+              "classified_live": 0,
+              "classified_spoof": 2,
+              "ever_accepted_live": 0,
+              "final_decisions": {
+                "LIVE": 0,
+                "SPOOF": 2,
+                "UNKNOWN": 3,
+                "NO_FACE": 0,
+                "ERROR": 0
+              },
+              "status": "MEASURED"
+            },
+            "PHONE_PHOTO": {
+              "total": 5,
+              "processed_binary": 4,
+              "unprocessed": 1,
+              "classified_live": 0,
+              "classified_spoof": 4,
+              "ever_accepted_live": 0,
+              "final_decisions": {
+                "LIVE": 0,
+                "SPOOF": 4,
+                "UNKNOWN": 1,
+                "NO_FACE": 0,
+                "ERROR": 0
+              },
+              "status": "MEASURED"
+            },
+            "REPLAY_VIDEO": {
+              "total": 6,
+              "processed_binary": 4,
+              "unprocessed": 2,
+              "classified_live": 0,
+              "classified_spoof": 4,
+              "ever_accepted_live": 0,
+              "final_decisions": {
+                "LIVE": 0,
+                "SPOOF": 4,
+                "UNKNOWN": 1,
+                "NO_FACE": 0,
+                "ERROR": 1
+              },
+              "status": "MEASURED"
+            }
+          }
+        },
+        "denominators": {
+          "apcer_print_percent": {
+            "numerator": 0,
+            "denominator": 2
+          },
+          "apcer_phone_photo_percent": {
+            "numerator": 0,
+            "denominator": 4
+          },
+          "apcer_replay_video_percent": {
+            "numerator": 0,
+            "denominator": 4
+          },
+          "bpcer_percent": {
+            "numerator": 0,
+            "denominator": 3
+          },
+          "attack_accept_rate_percent": {
+            "numerator": 0,
+            "denominator": 16
+          },
+          "bona_fide_denial_rate_percent": {
+            "numerator": 3,
+            "denominator": 6
+          },
+          "apnrr_percent": {
+            "numerator": 6,
+            "denominator": 16
+          },
+          "bpnrr_percent": {
+            "numerator": 3,
+            "denominator": 6
+          },
+          "precision_spoof_percent": {
+            "numerator": 10,
+            "denominator": 10
+          },
+          "recall_spoof_percent": {
+            "numerator": 10,
+            "denominator": 10
+          },
+          "f1_spoof_percent": {
+            "numerator": 20,
+            "denominator": 20
+          },
+          "accuracy_binary_percent": {
+            "numerator": 13,
+            "denominator": 13
+          }
+        },
+        "confusion_matrix": {
+          "positive": "SPOOF",
+          "TP": 10,
+          "FN": 0,
+          "FP": 0,
+          "TN": 3,
+          "included_binary_trials": 13,
+          "excluded_nonresponses": 9
+        },
+        "policies": {
+          "unit": "trial",
+          "rates_unit": "percent",
+          "classification_denominator": "valid_processed=true iff final_decision is LIVE or SPOOF",
+          "nonresponse": "UNKNOWN/NO_FACE/ERROR; includes scored gray-zone UNKNOWN",
+          "operational_acceptance": "ever_accepted_live is sticky PAD acceptance, not motor authorization",
+          "bona_fide_denial": "all LIVE ground-truth trials with ever_accepted_live=false",
+          "acer_report": "BTL internal mean of all three per-attack APCER values, averaged with BPCER",
+          "missing_groups": "None means unavailable; worst/mean APCER require all three attack groups",
+          "timing": "frame-level FPS/latency unavailable from trials.csv alone"
+        },
+        "final_decision_percent": {
+          "LIVE": 13.636363636363637,
+          "SPOOF": 45.45454545454545,
+          "UNKNOWN": 31.818181818181817,
+          "NO_FACE": 0.0,
+          "ERROR": 9.090909090909092
+        }
+      },
+      "planned_only": {
+        "run_id": "pad_pilot_20261104T005607_7abe7672",
+        "status": "COMPUTED",
+        "test_subjects": 1,
+        "person_ids": [
+          "P01"
+        ],
+        "trials_completed": 20,
+        "metrics": {
+          "apcer_print_percent": 0.0,
+          "apcer_phone_photo_percent": 0.0,
+          "apcer_replay_video_percent": 0.0,
+          "bpcer_percent": 0.0,
+          "apcer_worst_percent": 0.0,
+          "apcer_mean_3_percent": 0.0,
+          "acer_report_percent": 0.0,
+          "attack_accept_rate_percent": 0.0,
+          "bona_fide_denial_rate_percent": 40.0,
+          "apnrr_percent": 40.0,
+          "bpnrr_percent": 40.0,
+          "precision_spoof_percent": 100.0,
+          "recall_spoof_percent": 100.0,
+          "f1_spoof_percent": 100.0,
+          "accuracy_binary_percent": 100.0,
+          "fps_processed": null,
+          "latency_p95_ms": null
+        },
+        "counts": {
+          "trials_total": 20,
+          "attack_trials": 15,
+          "bona_fide_trials": 5,
+          "binary_trials": 12,
+          "nonresponse_trials": 8,
+          "final_decisions": {
+            "LIVE": 3,
+            "ERROR": 2,
+            "UNKNOWN": 6,
+            "SPOOF": 9
+          },
+          "by_ground_truth": {
+            "SPOOF": {
+              "total": 15,
+              "processed_binary": 9,
+              "unprocessed": 6,
+              "ever_accepted_live": 0,
+              "final_decisions": {
+                "LIVE": 0,
+                "SPOOF": 9,
+                "UNKNOWN": 5,
+                "NO_FACE": 0,
+                "ERROR": 1
+              }
+            },
+            "LIVE": {
+              "total": 5,
+              "processed_binary": 3,
+              "unprocessed": 2,
+              "ever_accepted_live": 3,
+              "final_decisions": {
+                "LIVE": 3,
+                "SPOOF": 0,
+                "UNKNOWN": 1,
+                "NO_FACE": 0,
+                "ERROR": 1
+              }
+            }
+          },
+          "by_attack_type": {
+            "PRINT": {
+              "total": 5,
+              "processed_binary": 2,
+              "unprocessed": 3,
+              "classified_live": 0,
+              "classified_spoof": 2,
+              "ever_accepted_live": 0,
+              "final_decisions": {
+                "LIVE": 0,
+                "SPOOF": 2,
+                "UNKNOWN": 3,
+                "NO_FACE": 0,
+                "ERROR": 0
+              },
+              "status": "MEASURED"
+            },
+            "PHONE_PHOTO": {
+              "total": 5,
+              "processed_binary": 4,
+              "unprocessed": 1,
+              "classified_live": 0,
+              "classified_spoof": 4,
+              "ever_accepted_live": 0,
+              "final_decisions": {
+                "LIVE": 0,
+                "SPOOF": 4,
+                "UNKNOWN": 1,
+                "NO_FACE": 0,
+                "ERROR": 0
+              },
+              "status": "MEASURED"
+            },
+            "REPLAY_VIDEO": {
+              "total": 5,
+              "processed_binary": 3,
+              "unprocessed": 2,
+              "classified_live": 0,
+              "classified_spoof": 3,
+              "ever_accepted_live": 0,
+              "final_decisions": {
+                "LIVE": 0,
+                "SPOOF": 3,
+                "UNKNOWN": 1,
+                "NO_FACE": 0,
+                "ERROR": 1
+              },
+              "status": "MEASURED"
+            }
+          }
+        },
+        "denominators": {
+          "apcer_print_percent": {
+            "numerator": 0,
+            "denominator": 2
+          },
+          "apcer_phone_photo_percent": {
+            "numerator": 0,
+            "denominator": 4
+          },
+          "apcer_replay_video_percent": {
+            "numerator": 0,
+            "denominator": 3
+          },
+          "bpcer_percent": {
+            "numerator": 0,
+            "denominator": 3
+          },
+          "attack_accept_rate_percent": {
+            "numerator": 0,
+            "denominator": 15
+          },
+          "bona_fide_denial_rate_percent": {
+            "numerator": 2,
+            "denominator": 5
+          },
+          "apnrr_percent": {
+            "numerator": 6,
+            "denominator": 15
+          },
+          "bpnrr_percent": {
+            "numerator": 2,
+            "denominator": 5
+          },
+          "precision_spoof_percent": {
+            "numerator": 9,
+            "denominator": 9
+          },
+          "recall_spoof_percent": {
+            "numerator": 9,
+            "denominator": 9
+          },
+          "f1_spoof_percent": {
+            "numerator": 18,
+            "denominator": 18
+          },
+          "accuracy_binary_percent": {
+            "numerator": 12,
+            "denominator": 12
+          }
+        },
+        "confusion_matrix": {
+          "positive": "SPOOF",
+          "TP": 9,
+          "FN": 0,
+          "FP": 0,
+          "TN": 3,
+          "included_binary_trials": 12,
+          "excluded_nonresponses": 8
+        },
+        "policies": {
+          "unit": "trial",
+          "rates_unit": "percent",
+          "classification_denominator": "valid_processed=true iff final_decision is LIVE or SPOOF",
+          "nonresponse": "UNKNOWN/NO_FACE/ERROR; includes scored gray-zone UNKNOWN",
+          "operational_acceptance": "ever_accepted_live is sticky PAD acceptance, not motor authorization",
+          "bona_fide_denial": "all LIVE ground-truth trials with ever_accepted_live=false",
+          "acer_report": "BTL internal mean of all three per-attack APCER values, averaged with BPCER",
+          "missing_groups": "None means unavailable; worst/mean APCER require all three attack groups",
+          "timing": "frame-level FPS/latency unavailable from trials.csv alone"
+        },
+        "final_decision_percent": {
+          "LIVE": 15.0,
+          "SPOOF": 45.0,
+          "UNKNOWN": 30.0,
+          "NO_FACE": 0.0,
+          "ERROR": 10.0
+        }
+      },
+      "decision_compute_ms": {
+        "samples": 3377,
+        "mean": 0.01083377021024578,
+        "p50": 0.010603,
+        "p95": 0.016141799999999977,
+        "p99": 0.028370359999999997
+      },
+      "finish_compute_ms": {
+        "samples": 22,
+        "mean": 0.011006,
+        "p50": 0.0102875,
+        "p95": 0.0182448,
+        "p99": null
+      }
+    }
+  },
+  "not_evaluable": {
+    "adaptive_quality": "NOT_EVALUABLE: missing raw frames, detector quality subreasons/confidence/blur",
+    "crop_geometry": "NOT_EVALUABLE: missing raw frames and bbox/context geometry",
+    "track_continuity": "NOT_EVALUABLE: no bbox, track ID or continuity epoch",
+    "new_inference_fps_latency": "NOT_EVALUABLE: CSV replay does not run camera/detector/PAD"
+  },
+  "provenance": {
+    "input_sha256": {
+      "config.json": "8635912497af426381be997ed1705b1359bd804aef0b5c4792d8cf694ccf1131",
+      "manifest.json": "b450fdc6a3bedfe058416df13a2769709b6a4c38b2de984fd10c7c3d6bf24eaa",
+      "trials.csv": "5589b19ca59250118f38436f10ac2982c84339938700ebd82907d8d78c7913c0",
+      "frame_predictions.csv": "c81df639a2b44a4c5c9fd106b0830ae6037012aa326ab9bdbf9943f3eecc6e6c"
+    },
+    "source_fingerprint_sha256": "5a6c54770125b6c5647386c2177505e166c55c0eef8456c2ee08fdc2053b0b5a",
+    "source_commit": "f4840f0f0be7752d55944ede22a59d3b3cf344e3",
+    "source_manifest_sha256": "6e7b855c72fac2bb762f55a16a1a07e92b82f77163e74b1df3601b0f19205563",
+    "live_threshold": 0.9,
+    "spoof_threshold": 0.2,
+    "temporal_source_sha256": "cb74ccc55c3ea7f9ea5fe2878909fb261f9b1183e23548b836896138556f784f",
+    "ablation_source_sha256": "8be03e7d3961c62b2fb642010d0e45f7ee854c50b4d1041c44c9ba1e156594d3"
+  },
+  "policies": {
+    "scope": "Validation selection only; official test still NOT_EVALUATED; no automatic best-policy selection",
+    "causality": "Temporal engine receives only predictions observed so far, never ground truth/attack/trial identity",
+    "sticky": "New-policy LIVE computed at each causal prefix, retained through later UNKNOWN/ERROR",
+    "clock": "Logged acquisition timestamps; finish at last observation, no invented inference-arrival/deadline clock",
+    "continuity": "track_key=None, unverified solo-sequence proxy; actual person continuity cannot be checked",
+    "input_pixels": "No images opened, generated or saved; unscored frames remain unscored",
+    "quality": "Scored baseline frame implies GOOD baseline gate; unscored quality_good remains unknown",
+    "errors": "Original ERROR and multi-face contamination retained; trials/retries never discarded",
+    "metrics": "All attempts and planned-only separately, same trial-level denominators as baseline",
+    "compute_benchmark": "perf_counter_ns around each replay update/finish, excluding construction/CSV/I/O; decision-only local microbenchmark, not end-to-end FPS",
+    "generalization": "P01 repeated validation data, not independent accuracy or resolution of old 104-LIVE replay"
+  },
+  "original_ablation_json_sha256": "b7e2bfba34d62b38edcbc498cddf7ab3645231b0b84383798fd49cc7fdddb1ee",
+  "artifact_scope": "Numeric validation evidence only; no images, embeddings or participant names; no new presentation trials."
+}

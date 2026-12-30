@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-10",
+  "status": "PASS",
+  "scope": "Handoff documentation and CLI smoke checks; no camera or new PAD trials",
+  "checks": {
+    "measured_runtime_source_hashes_unchanged": true,
+    "runtime_config_optimization_and_two_model_hashes_unchanged": true,
+    "original_80_trial_and_12267_frame_hashes_unchanged": true,
+    "temporary_cli_plan_fingerprint_valid": true,
+    "temporary_pilot_plan_count": 20,
+    "documented_demo_trial_count": 4,
+    "demo_conditions_all_normal_60cm_front": true,
+    "attack_source_ids_match_existing_test_sources": true,
+    "explicit_temporal_negative_latch_profile": true,
+    "multiscale_retry_remains_false": true,
+    "empty_cli_report_status": "NOT_EVALUATED",
+    "empty_cli_report_trial_count": 0,
+    "empty_cli_report_classification_metrics_null": true,
+    "documented_trial_options_exist": true,
+    "handoff_and_report_links_resolve": true
+  },
+  "regression": {
+    "latest_runtime_suite_count": 640,
+    "result": "PASS",
+    "evidence": "collection-quality-tests.txt",
+    "rerun_for_documentation_only_stage": false
+  },
+  "new_webcam_trials": 0,
+  "new_face_media_saved": 0,
+  "demo_webcam_validation": "NOT_RUN",
+  "source_trials_sha256": "d238fa99c8e7f8e66b9b5ac2d70a343a99f4ba760025f6d562ebf72e5982a1e2",
+  "source_frames_sha256": "1db83ab4580b0d59dd74d36ecfb72f65861b82996805937d14bc3fc150181745",
+  "known_limits": [
+    "Four-trial demo is a partial pilot plan, not a new 80-trial evaluation.",
+    "Historical nonresponses and protocol-unverified trial are retained.",
+    "Separate active-challenge and authorization flows are not measured by the 80-trial run."
+  ]
+}

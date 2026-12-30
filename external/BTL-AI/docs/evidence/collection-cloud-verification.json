@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-09",
+  "collection_version": "collection_web_v2",
+  "site_url": "https://face-collection-huan-20261209.genialseahorse2.chatgpt.site",
+  "site_version": 3,
+  "site_commit": "45125e9b2dfe4841bd9ed97ecd534bf1621c7ec6",
+  "quality_scope": "COLLECTION_HEURISTICS_NOT_IDENTITY_OR_PAD",
+  "storage": "PRIVATE_R2_AUTHENTICATED_ACCESS",
+  "storage_probe_passed": true,
+  "probe_created_participant_data": false,
+  "remote_files_at_initialization": 0,
+  "local_new_files_at_initialization": 0,
+  "sync_service": "collection-cloud-sync.service",
+  "sync_service_observed": "active",
+  "sync_interval_seconds": 15,
+  "python_suite_passed": 626,
+  "python_suite_failed": 0,
+  "python_http_client_followup_tests_passed": 5,
+  "javascript_suites": [
+    "core",
+    "quality",
+    "worker",
+    "sync"
+  ],
+  "browser_local": "PASS_REAL_MODEL_NO_FACE_GATE_AND_INJECTED_EXAMPLE_ONLY_CAPTURE_FLOW",
+  "browser_production": "PASS_HTTPS_REAL_MODEL_NO_FACE_GATE_AND_INJECTED_EXAMPLE_ONLY_CAPTURE_FLOW",
+  "real_participant_trials": "NOT_RUN",
+  "quality_validation_accuracy": "NOT_MEASURED",
+  "pad_model_configs_and_historical_results": "UNCHANGED"
+}

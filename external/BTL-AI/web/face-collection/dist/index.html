@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Thu ảnh/video có phản hồi chất lượng và gửi vào kho riêng của nhóm khi bạn đồng ý.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' blob: data:; media-src 'self' blob:; connect-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Phòng thu dữ liệu · Nhóm AI</title>
+  <link rel="stylesheet" href="style.css"><script type="module" src="app.mjs"></script>
+</head>
+<body>
+<header><a class="brand" href="./">NHÓM AI <span>/ PHÒNG THU</span></a><span class="privacy">Kho dữ liệu riêng · Gửi khi bạn đồng ý</span></header>
+<main>
+  <section class="intro"><p class="eyebrow">THU DỮ LIỆU CÓ HƯỚNG DẪN</p><h1>Một phiên quay rõ ràng.<br>Một bộ dữ liệu có nguồn gốc.</h1><p>Chọn đúng người, kiểm tra chất lượng trực tiếp, rồi làm theo chỉ dẫn. File đạt kiểm tra thu hình sẽ được gửi vào kho riêng nếu bạn đồng ý; nhóm vẫn kiểm tra danh tính trước khi sử dụng.</p></section>
+  <nav aria-label="Các bước"><span id="step1" class="active">1 · Chuẩn bị</span><span id="step2">2 · Quay & chụp</span><span id="step3">3 · Xem lại & tải</span></nav>
+  <div class="workspace">
+    <aside class="panel" id="setup"><h2>Phiên của bạn</h2>
+      <label for="person">Bạn là ai?</label><select id="person"><option value="xuan_huan">Xuân Huấn</option><option value="anh_hao">Anh Hào</option><option value="van_hoang">Văn Hoàng</option><option value="nhat_trung">Nhật Trung</option></select>
+      <label for="session">Mục đích của phiên</label><select id="session"><option value="E01">E01 · Đăng ký lần 1</option><option value="E02">E02 · Đăng ký lần 2</option><option value="V01">V01 · Validation lần 1</option><option value="V02">V02 · Validation lần 2</option><option value="T01">T01 · Test độc lập lần 1</option><option value="T02">T02 · Test độc lập lần 2</option></select>
+      <p class="hint" id="sessionHint"></p>
+      <label for="cameraName">Tên thiết bị quay</label><input id="cameraName" placeholder="VD: webcam laptop Huấn / iPhone Hào" maxlength="100" required>
+      <label for="lighting">Ánh sáng thực tế</label><select id="lighting"><option value="front_even">Đều, từ phía trước</option><option value="bright">Sáng mạnh</option><option value="low">Hơi tối</option><option value="backlit">Ngược sáng</option></select>
+      <label for="notes">Bối cảnh / ghi chú</label><textarea id="notes" rows="2" maxlength="500" placeholder="VD: phòng khách, buổi sáng, có đeo kính"></textarea>
+      <label for="invite">Mã thu dữ liệu riêng của bạn</label><input id="invite" type="password" autocomplete="off" placeholder="Huấn gửi riêng mã này" maxlength="100">
+      <label class="check"><input id="identity" type="checkbox"><span>Tôi là người được chọn và chỉ quay chính mình.</span></label>
+      <label class="check"><input id="consent" type="checkbox"><span>Tôi đồng ý thu ảnh/video cho bài tập của nhóm.</span></label>
+      <label class="check"><input id="uploadConsent" type="checkbox"><span>Tôi đồng ý tự gửi file đạt kiểm tra thu hình vào kho riêng trên web; nhóm tải về dự án và xác minh trước khi sử dụng. Tôi có thể yêu cầu xóa.</span></label>
+      <button id="enable" class="primary">Mở camera</button><button id="close" class="quiet" disabled>Tắt camera</button>
+      <p class="hint">Không ghi âm. Không bật gửi tự động thì chỉ lưu trên thiết bị. Giữ tab mở đến khi báo đã lưu; file lỗi mạng có nút gửi lại.</p>
+    </aside>
+    <section class="capture">
+      <div class="camera-shell">
+        <video id="preview" autoplay muted playsinline aria-label="Camera xem trước"></video><div class="oval" aria-hidden="true"></div>
+        <div id="placeholder"><span class="camera-icon">◉</span><strong>Camera đang tắt</strong><span>Điền thông tin và chọn “Mở camera”</span></div>
+        <div class="camera-top"><span id="cameraStatus">CHƯA KẾT NỐI</span><span id="settings"></span></div>
+        <div class="coach"><span id="timer">SẴN SÀNG KHI BẠN SẴN SÀNG</span><h2 id="instruction">Đặt máy ngang tầm mắt</h2><p id="detail">Ngồi cách khoảng 60–80 cm, giữ cả đầu và vai trong hình.</p><progress id="progress" max="1" value="0" aria-label="Tiến độ quay"></progress></div>
+      </div>
+      <div class="quality-panel" aria-live="polite"><strong id="qualityTitle">Chờ mở camera để kiểm tra chất lượng</strong><p id="qualityDetail">Kiểm tra mặt, ánh sáng, độ nét và bố cục tại thiết bị. Đây không phải nhận diện danh tính hoặc chống giả mạo.</p></div>
+      <div id="syncStatus" role="status">Chưa bật gửi tự động.</div>
+      <div id="message" role="status" aria-live="polite">Chỉ một người trong hình. Chờ tín hiệu đủ điều kiện thu hình ổn định trước khi quay.</div>
+      <div class="toolbar"><button id="record" class="primary" disabled>Quay theo hướng dẫn</button><button id="stop" class="danger" disabled>Dừng sớm</button><button id="photo" disabled>Chụp ảnh gốc</button><label class="inline"><input type="checkbox" id="mirror" checked> Lật gương xem trước</label></div>
+      <div class="tips"><div><b>Ánh sáng từ phía trước</b><p>Tắt làm đẹp / filter. Tránh cửa sổ phía sau và phản chiếu trên kính.</p></div><div><b>Chuyển động chậm</b><p>Quay nhẹ, giữ từng tư thế. Không cắt sát mặt; giữ nguyên khung hình gốc.</p></div><div><b>Phiên thực sự khác nhau</b><p>Đổi buổi hoặc bối cảnh giữa E01/E02. Không chia frame cùng clip cho train và test.</p></div></div>
+    </section>
+  </div>
+  <section class="panel review"><div class="review-title"><div><p class="eyebrow">FILE TRONG PHIÊN NÀY</p><h2>Xem lại trước khi gửi <span id="count">0 file</span></h2></div><button id="download" class="primary" disabled>Tải gói ZIP</button></div><p>Kiểm tra mặt rõ, đúng người, không có người khác lọt vào. Video quay dở chỉ được xem lại; hãy quay đủ một lượt để xuất dữ liệu. Ảnh và video xuất có nhãn <b>chưa được nhóm xác minh</b>.</p><div id="assets" class="assets"><p class="empty">Ảnh và video bạn giữ sẽ xuất hiện ở đây.</p></div><button id="clear" class="quiet" disabled>Xóa các file khỏi phiên và bắt đầu lại</button><p id="exportStatus" role="status"></p></section>
+  <details class="panel"><summary>Lịch thu đề xuất & cách gửi cho nhóm</summary><p>E01/E02: quay 45 giây, mỗi phiên 1–2 clip. V01/V02 và T01/T02: mỗi phiên 2–3 clip 25 giây và 2–3 ảnh nguyên bản. Giữ riêng phiên test đến sau khi nhóm chốt cấu hình. Mỗi phiên phải được quay thật ở thời điểm hoặc bối cảnh riêng.</p><p>Chỉ quay trực tiếp người thật tại đây. Ảnh/video gốc không phải bằng chứng đã vượt chống giả mạo. Để thử PAD, sau này nhóm phải quay lại việc trình chiếu ảnh, video hoặc bản in bằng camera đánh giá.</p><p>Sau khi tải ZIP, gửi file gốc qua kênh riêng của nhóm dưới dạng tệp, tránh ứng dụng nén video. Bạn có thể xóa file đã tải bằng trình quản lý tệp trên thiết bị.</p></details>
+  <footer>Thu nguồn dữ liệu · Không đánh giá accuracy · Không đăng ký gallery tự động</footer>
+</main>
+</body></html>

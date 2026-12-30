@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-12",
+  "scope": "GALLERY_AND_SOFTWARE_CROWD_LABELS_NOT_PHYSICAL_CROWD_ACCURACY",
+  "gallery": {
+    "member_template_counts": {
+      "anh_hao": 40,
+      "van_hoang": 40,
+      "xuan_huan": 40
+    },
+    "sha256": "809c7dc9fef6d80945d37a84eb63c1b02ce0ca2f7851249c2d2b38ef67920d6f",
+    "enrollment_only": true,
+    "legacy_gallery_unchanged": true
+  },
+  "validation": {
+    "assets": 29,
+    "by_member": {
+      "anh_hao": {
+        "assets": 2,
+        "sampled_observation_outcomes": {
+          "anh_hao": 70,
+          "LOW_QUALITY": 1
+        }
+      },
+      "van_hoang": {
+        "assets": 16,
+        "sampled_observation_outcomes": {
+          "van_hoang": 341,
+          "LOW_QUALITY": 25
+        }
+      },
+      "xuan_huan": {
+        "assets": 11,
+        "sampled_observation_outcomes": {
+          "xuan_huan": 181
+        }
+      }
+    },
+    "scope": "Selected V files; correlated observations; no outsider, PAD or crowd accuracy",
+    "test_decoded": 0
+  },
+  "protected_inputs_unchanged": {
+    "data/processed/members.npz": true,
+    "config/liveness.yaml": true,
+    "config/pad_optimization.yaml": true,
+    "config/team_members.yaml": true,
+    "config/team_auth.yaml": true,
+    "models/public_models/MiniFASNetV2.onnx": true,
+    "models/public_models/face_detection_yunet_2023mar.onnx": true,
+    "models/public_models/face_recognition_sface_2021dec.onnx": true,
+    "reports/pad_single_member_test_20261210T080253Z/trials.csv": true,
+    "reports/pad_single_member_test_20261210T080253Z/frame_predictions.csv": true,
+    "outputs/collection_high_quality_20261210/sources.json": true,
+    "outputs/collection_high_quality_20261210/selection.json": true
+  },
+  "tests": {
+    "baseline": 645,
+    "current": 671,
+    "status": "PASS",
+    "elapsed_seconds": 10.848
+  },
+  "physical_validation": {
+    "crowd": "NOT_MEASURED",
+    "outsider_false_accept": "NOT_MEASURED",
+    "ever_authorized_attack": "NOT_MEASURED",
+    "APCER": "NOT_MEASURED",
+    "BPCER": "NOT_MEASURED",
+    "APNRR": "NOT_MEASURED",
+    "BPNRR": "NOT_MEASURED",
+    "camera_fps": "NOT_MEASURED",
+    "first_authentication_latency": "NOT_MEASURED"
+  },
+  "semantics": {
+    "TRUE": "Current verified enrolled member with PAD + active challenge and policy validity",
+    "FALSE": "Quality-gated stable nonmatch to enrolled gallery plus current temporal PAD LIVE; never permission",
+    "SPOOF": "Current sustained temporal PAD attack evidence; never permission",
+    "PENDING_UNKNOWN": "Retained; no forced binary decision"
+  },
+  "limits": [
+    "No trained/replaced model or threshold/crop change",
+    "Duplicate identity claims conservatively lock permission",
+    "Other detected face in PAD crop rejects inference",
+    "Member without adequate enrolled templates is not recognized as a member",
+    "No gesture backend, motor command or SPI output"
+  ],
+  "unchanged_parameters": [
+    "YuNet/SFace/MiniFASNetV2 checkpoints",
+    "Detector quality gates and tracker",
+    "Recognition similarity/margin/stability",
+    "PAD crop/preprocessing/thresholds/temporal profile",
+    "Active challenge and authorization policy"
+  ]
+}

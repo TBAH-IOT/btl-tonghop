@@ -1,0 +1,3 @@
+# Optional charts for the evaluation report; never changes inference weights.
+-r requirements-laptop.txt
+matplotlib==3.10.7

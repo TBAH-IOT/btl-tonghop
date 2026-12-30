@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-10",
+  "run_id": "pad_pilot_20261210T150833_bdb9d10f",
+  "scope": "DEMO_ONLY; four selected IDs from a 20-ID pilot manifest; reused attack sources; not independent accuracy test",
+  "measurement_commit": "30b08099845b195fd84e10fe34ec4f8878a81c56",
+  "profile": "temporal_negative_latch",
+  "planned_pilot_ids": 20,
+  "selected_demo_ids": 4,
+  "completed_demo_ids": 4,
+  "unmeasured_pilot_ids": 16,
+  "total_frames": 556,
+  "total_measured_seconds": 32.11515235900151,
+  "aggregate_fps": 17.312700054625758,
+  "trials": [
+    {
+      "trial_id": "T01_P01_001",
+      "ground_truth": "LIVE",
+      "attack_type": "NONE",
+      "final_decision": "LIVE",
+      "final_reason": "SUSTAINED_CURRENT_LIVE",
+      "ever_temporal_live": true,
+      "ever_passive_live": true,
+      "frames": 139,
+      "measured_seconds": 8.039184320001368,
+      "avg_fps": 17.290311363327014,
+      "raw_labels": {
+        "LIVE": 139
+      },
+      "temporal_labels": {
+        "UNKNOWN": 5,
+        "LIVE": 134
+      },
+      "raw_reasons": {
+        "LIVE_THRESHOLD_MET": 139
+      },
+      "face_counts": {
+        "1": 139
+      },
+      "camera_closed": true
+    },
+    {
+      "trial_id": "T02_P01_001",
+      "ground_truth": "SPOOF",
+      "attack_type": "PRINT",
+      "final_decision": "SPOOF",
+      "final_reason": "SUSTAINED_NEGATIVE_TRIAL_EVIDENCE",
+      "ever_temporal_live": false,
+      "ever_passive_live": false,
+      "frames": 142,
+      "measured_seconds": 8.002165407000575,
+      "avg_fps": 17.745196803326937,
+      "raw_labels": {
+        "UNKNOWN": 58,
+        "SPOOF": 84
+      },
+      "temporal_labels": {
+        "UNKNOWN": 76,
+        "SPOOF": 66
+      },
+      "raw_reasons": {
+        "LOW_QUALITY": 58,
+        "SPOOF_THRESHOLD_MET": 84
+      },
+      "face_counts": {
+        "1": 142
+      },
+      "camera_closed": true
+    },
+    {
+      "trial_id": "T03_P01_001",
+      "ground_truth": "SPOOF",
+      "attack_type": "PHONE_PHOTO",
+      "final_decision": "SPOOF",
+      "final_reason": "SUSTAINED_NEGATIVE_TRIAL_EVIDENCE",
+      "ever_temporal_live": false,
+      "ever_passive_live": false,
+      "frames": 135,
+      "measured_seconds": 8.040296912000485,
+      "avg_fps": 16.790424716593083,
+      "raw_labels": {
+        "SPOOF": 134,
+        "UNKNOWN": 1
+      },
+      "temporal_labels": {
+        "UNKNOWN": 10,
+        "SPOOF": 125
+      },
+      "raw_reasons": {
+        "SPOOF_THRESHOLD_MET": 134,
+        "INCONCLUSIVE_SCORE": 1
+      },
+      "face_counts": {
+        "1": 135
+      },
+      "camera_closed": true
+    },
+    {
+      "trial_id": "T04_P01_001",
+      "ground_truth": "SPOOF",
+      "attack_type": "REPLAY_VIDEO",
+      "final_decision": "SPOOF",
+      "final_reason": "SUSTAINED_NEGATIVE_TRIAL_EVIDENCE",
+      "ever_temporal_live": false,
+      "ever_passive_live": false,
+      "frames": 140,
+      "measured_seconds": 8.033505719999084,
+      "avg_fps": 17.427011927243136,
+      "raw_labels": {
+        "UNKNOWN": 52,
+        "SPOOF": 88
+      },
+      "temporal_labels": {
+        "UNKNOWN": 65,
+        "SPOOF": 75
+      },
+      "raw_reasons": {
+        "LOW_QUALITY": 47,
+        "INCONCLUSIVE_SCORE": 5,
+        "SPOOF_THRESHOLD_MET": 88
+      },
+      "face_counts": {
+        "1": 140
+      },
+      "camera_closed": true
+    }
+  ],
+  "counts": {
+    "final_decisions": {
+      "LIVE": 1,
+      "SPOOF": 3
+    },
+    "final_unknown": 0,
+    "final_no_face": 0,
+    "final_error": 0,
+    "attack_trials": 3,
+    "attacks_ever_passive_live": 0,
+    "attacks_ever_temporal_live": 0
+  },
+  "replay_condition": "OPERATOR_CONFIRMED_CONTINUOUS_VIDEO_REAL_FACE_OUTSIDE",
+  "raw_face_media_saved": false,
+  "active_challenge": "NOT_MEASURED",
+  "identity": "NOT_MEASURED",
+  "authorization": "NOT_MEASURED",
+  "motor_commands": "NOT_MEASURED",
+  "provenance": {
+    "fingerprint_sha256": "2a040826d9298eea5f33989ee21383c19ee8a3a255ff9c9dcdc9f3631402d1d3",
+    "manifest_sha256": "8decf3fc8cb62894d44764cdfa417784ec3d65d20616f512d9b1559c67584940",
+    "trials_sha256": "aea788b4f6f90e25ed126328dca4481f07742eac36151877521952099786a68a",
+    "frames_sha256": "4211edb197826ca886795671e11ed78ef36912ba2aaeb54e1003462b32dc8e4a",
+    "runtime_config_sha256": "3d9224d605d402e328b973501c8a3bbd10aede69affd6d1ff005eb2b331a9ec6",
+    "optimization_sha256": "f952033d065ee65ca8ae808dff3008d568ccf3211a184dd74d34875be567a7c2",
+    "models": {
+      "face_detector": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+      "pad": "b32929adc2d9c34b9486f8c4c7bc97c1b69bc0ea9befefc380e4faae4e463907"
+    }
+  },
+  "checks": {
+    "causal_frame_and_final_replay": "PASS via report_run",
+    "all_556_frames_accounted_for": true,
+    "all_cameras_closed": true,
+    "raw_code_model_config_threshold_unchanged": true,
+    "original_80_trial_and_frame_hashes_unchanged": true,
+    "all_unknown_frame_predictions_retained": true
+  },
+  "limits": [
+    "One person, one webcam and phone, one demonstration per type.",
+    "Reuses source assets already tested; no independent test accuracy claim.",
+    "16 pilot-manifest IDs are unmeasured; this is not a completed 20-trial pilot.",
+    "No raw video recording to independently confirm physical procedure.",
+    "No training, threshold selection or platform migration."
+  ],
+  "timing": {
+    "inference_ms": {
+      "samples": 451,
+      "mean": 3.025695044361016,
+      "p50": 2.9041870002401993,
+      "p95": 3.673120998428203,
+      "p99": 4.384874500829028
+    },
+    "pipeline_ms": {
+      "samples": 556,
+      "mean": 26.232888748283663,
+      "p50": 25.8721019999939,
+      "p95": 30.724610252036655,
+      "p99": 32.76101744959307
+    },
+    "decision_window_ms": {
+      "samples": 4,
+      "mean": 8028.788089750378,
+      "p50": 8036.345020000226,
+      "p95": null,
+      "p99": null
+    },
+    "frames_logged": 556,
+    "fps_frames": 556,
+    "fps_measured_seconds": 32.11515235900151,
+    "fps_trials_included": 4,
+    "fps_trials_without_known_duration": 0,
+    "fps_processed": 17.312700054625758,
+    "scope": "Warmup/countdown excluded by runner; pipeline excludes acquisition/UI/I/O; aggregate FPS includes measured acquisition/UI/I/O; decision_ms is measured separately after detection/PAD and is excluded from pipeline_ms",
+    "quantiles": "Linear interpolation; p95 requires >=20 samples; p99 requires >=100; no FPS-to-latency conversion",
+    "decision_ms": {
+      "samples": 556,
+      "mean": 0.436273090063034,
+      "p50": 0.4585505012073554,
+      "p95": 0.5177137509235763,
+      "p99": 0.5993797500195798
+    }
+  },
+  "demo_only_metrics": {
+    "apcer_print_percent": 0.0,
+    "apcer_phone_photo_percent": 0.0,
+    "apcer_replay_video_percent": 0.0,
+    "bpcer_percent": 0.0,
+    "apcer_worst_percent": 0.0,
+    "apcer_mean_3_percent": 0.0,
+    "acer_report_percent": 0.0,
+    "attack_accept_rate_percent": 0.0,
+    "bona_fide_denial_rate_percent": 0.0,
+    "apnrr_percent": 0.0,
+    "bpnrr_percent": 0.0,
+    "precision_spoof_percent": 100.0,
+    "recall_spoof_percent": 100.0,
+    "f1_spoof_percent": 100.0,
+    "accuracy_binary_percent": 100.0,
+    "fps_processed": 17.312700054625758,
+    "latency_p95_ms": 3.673120998428203
+  },
+  "demo_only_denominators": {
+    "apcer_print_percent": {
+      "numerator": 0,
+      "denominator": 1
+    },
+    "apcer_phone_photo_percent": {
+      "numerator": 0,
+      "denominator": 1
+    },
+    "apcer_replay_video_percent": {
+      "numerator": 0,
+      "denominator": 1
+    },
+    "bpcer_percent": {
+      "numerator": 0,
+      "denominator": 1
+    },
+    "attack_accept_rate_percent": {
+      "numerator": 0,
+      "denominator": 3
+    },
+    "bona_fide_denial_rate_percent": {
+      "numerator": 0,
+      "denominator": 1
+    },
+    "apnrr_percent": {
+      "numerator": 0,
+      "denominator": 3
+    },
+    "bpnrr_percent": {
+      "numerator": 0,
+      "denominator": 1
+    },
+    "precision_spoof_percent": {
+      "numerator": 3,
+      "denominator": 3
+    },
+    "recall_spoof_percent": {
+      "numerator": 3,
+      "denominator": 3
+    },
+    "f1_spoof_percent": {
+      "numerator": 6,
+      "denominator": 6
+    },
+    "accuracy_binary_percent": {
+      "numerator": 4,
+      "denominator": 4
+    }
+  },
+  "metric_scope": "Only the four demonstration attempts, one per type; not new independent test accuracy"
+}

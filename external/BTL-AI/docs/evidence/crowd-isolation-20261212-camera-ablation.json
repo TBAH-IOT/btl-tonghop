@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "candidate": "isolate_confirmed_spoof",
+  "default_policy_unchanged": true,
+  "model_or_threshold_changes": false,
+  "runs": [
+    {
+      "source": "logs/private/20261212T063048-c2d66fb5.jsonl",
+      "sha256": "325af1b117841c092ae0fdeae8d0b3143f3fa1c4e0c8821e92551a0719c5a143",
+      "frames": 654,
+      "clock_sources": {
+        "EXACT_LOGGED_AUTHORIZATION_CLOCK": 654
+      },
+      "baseline_label_mismatch_frames": 593,
+      "recorded_policy": "candidate",
+      "recorded_policy_label_mismatch_frames": 0,
+      "candidate_changed_label_frames": 593,
+      "results": {
+        "baseline": {
+          "labels": {
+            "UNKNOWN": 663,
+            "PENDING": 72,
+            "SPOOF": 573
+          },
+          "auth": {
+            "LOCKED": 1295,
+            "CHALLENGE": 13
+          },
+          "true_by_track": {},
+          "controllable_by_track": {}
+        },
+        "candidate": {
+          "labels": {
+            "UNKNOWN": 132,
+            "PENDING": 397,
+            "SPOOF": 573,
+            "TRUE": 206
+          },
+          "auth": {
+            "LOCKED": 725,
+            "CHALLENGE": 377,
+            "VERIFIED": 2,
+            "ARMED": 204
+          },
+          "true_by_track": {
+            "1": 206
+          },
+          "controllable_by_track": {
+            "1": 204
+          }
+        },
+        "guard_only_ablation": {
+          "labels": {
+            "UNKNOWN": 663,
+            "PENDING": 72,
+            "SPOOF": 573
+          },
+          "auth": {
+            "LOCKED": 1299,
+            "CHALLENGE": 9
+          },
+          "true_by_track": {},
+          "controllable_by_track": {}
+        }
+      },
+      "scope": "Same recorded upstream identity/PAD/challenge evidence; no inference, ground-truth change or official accuracy"
+    }
+  ],
+  "limitations": [
+    "Not a PAD model/crop ablation",
+    "Frame observations are correlated",
+    "Approximate clocks cannot prove equality at unlogged deadline boundaries",
+    "No official APCER/BPCER or outsider FAR from these mixed recordings"
+  ]
+}

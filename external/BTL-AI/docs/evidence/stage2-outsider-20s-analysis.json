@@ -1,0 +1,31 @@
+{
+  "session_id": "20261103T131103-c4049eb9",
+  "user_confirmation": "Available outsider stood alone and remained UNKNOWN",
+  "frames_analyzed": 380,
+  "detection_count_distribution": {
+    "0": 96,
+    "1": 284
+  },
+  "identity_counts": {
+    "UNKNOWN": 284
+  },
+  "reason_counts": {
+    "LOW_QUALITY": 28,
+    "BELOW_THRESHOLD": 256
+  },
+  "scored_observations": 256,
+  "similarity_score_summary": {
+    "min": 0.1775410753195209,
+    "max": 0.3016809208430677
+  },
+  "configured_acceptance_score": 0.55,
+  "member_match_observations": 0,
+  "all_events_locked_deny": true,
+  "conclusion": "In this one available-outsider session, 256 good-quality detections were compared and rejected below threshold; no member match.",
+  "limitations": [
+    "Frames are temporally correlated, not 256 independent trials.",
+    "One outsider and one session only; no population FAR or independent-session metric.",
+    "Second outsider and three-person testing deferred per user availability.",
+    "No liveness/PAD or motor authorization implemented yet."
+  ]
+}

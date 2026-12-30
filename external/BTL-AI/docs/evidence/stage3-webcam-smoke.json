@@ -1,0 +1,302 @@
+{
+  "evidence_scope": "Unlabeled real-webcam wiring smoke only; no instructed challenge or presentation-attack trial, and most faces lacked image quality or crop context. Does not establish PAD accuracy or representative full-inference throughput.",
+  "sessions": [
+    {
+      "summary": {
+        "stage": 3,
+        "mode": "liveness_headless",
+        "status": "completed",
+        "auth_status": "LOCKED",
+        "decision": "DENY",
+        "protocol_status": "NOT_CONFIGURED",
+        "commands_emitted": 0,
+        "requested_duration_seconds": 3.0,
+        "warmup_frames_requested": 10,
+        "warmup_frames_read": 10,
+        "frames_read": 84,
+        "measured_seconds": 3.012033,
+        "measured_fps": 27.888,
+        "read_latency_ms": {
+          "p50": 0.4498345001593407,
+          "p95": 15.157879000344108
+        },
+        "actual_frame_sizes": [
+          [
+            640,
+            480
+          ]
+        ],
+        "camera": {
+          "device": 0,
+          "backend": {
+            "requested": "auto",
+            "reported": "V4L2"
+          },
+          "requested": {
+            "width": 640,
+            "height": 480,
+            "fps": 30.0
+          },
+          "reported": {
+            "width": 640.0,
+            "height": 480.0,
+            "fps": 30.0
+          },
+          "warnings": [],
+          "is_open": true
+        },
+        "errors": [],
+        "timestamp_semantics": "Monotonic host arrival after read; not sensor exposure time",
+        "latency_semantics": "Time spent in read(), not camera-to-command latency",
+        "vision": {
+          "frames_processed": 84,
+          "max_faces_in_frame": 1,
+          "max_retained_tracks": 1,
+          "uncertain_detections": 50,
+          "track_ids_seen": [
+            1
+          ],
+          "processing_latency_ms": {
+            "p50": 28.171131500130286,
+            "p95": 47.579831400389594
+          },
+          "identity_status": "TEMPLATE_MATCHING",
+          "liveness_status": "PAD_AND_RANDOM_CHALLENGE",
+          "member_match_observations": 14,
+          "liveness_observations": {
+            "LIVE": 0,
+            "SPOOF": 0,
+            "UNCERTAIN": 84
+          }
+        },
+        "test_case": "unspecified",
+        "test_case_source": "Operator label; not inferred ground truth",
+        "camera_after_close": {
+          "device": 0,
+          "backend": {
+            "requested": "auto",
+            "reported": "V4L2"
+          },
+          "requested": {
+            "width": 640,
+            "height": 480,
+            "fps": 30.0
+          },
+          "reported": {
+            "width": 640.0,
+            "height": 480.0,
+            "fps": 30.0
+          },
+          "warnings": [],
+          "is_open": false
+        },
+        "environment": {
+          "created_at_utc": "2026-11-03T13:22:48.360503+00:00",
+          "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+          "machine": "x86_64",
+          "python": "3.12.15 (main, Oct  3 2026, 01:03:07) [Clang 22.1.3 ]",
+          "python_executable": ".venv/bin/python",
+          "cpu_logical_count": 8,
+          "packages": {
+            "opencv-python": "4.13.0.92",
+            "numpy": "2.4.2",
+            "PyYAML": "6.0.3"
+          },
+          "camera_devices": [
+            "/dev/video0",
+            "/dev/video1"
+          ],
+          "kernel_camera_devices": [
+            "/sys/class/video4linux/video0",
+            "/sys/class/video4linux/video1"
+          ],
+          "display": {
+            "DISPLAY": ":0",
+            "WAYLAND_DISPLAY": "wayland-0",
+            "XDG_SESSION_TYPE": "wayland"
+          },
+          "nvidia_smi_available": false,
+          "gpu_compute": "NOT_BENCHMARKED",
+          "camera_access": "OPENED",
+          "note": "Không có /dev/video* có thể do sandbox; không kết luận laptop không có webcam."
+        },
+        "session_id": "20261103T132244-6045a29d",
+        "config_path": "config/liveness.yaml",
+        "event_log_path": "logs/private/20261103T132244-6045a29d.jsonl"
+      },
+      "analysis": {
+        "frames_analyzed": 84,
+        "reason_counts": {
+          "LOW_QUALITY": 50,
+          "IDENTITY_NOT_CONFIRMED": 20,
+          "PAD_STABILIZING": 1,
+          "INSUFFICIENT_CONTEXT": 13
+        },
+        "passive_status_counts": {
+          "UNCERTAIN": 83,
+          "LIVE": 1
+        },
+        "challenge_status_counts": {
+          "NOT_STARTED": 71,
+          "CANCELLED": 13
+        },
+        "passive_scored_observations": 1,
+        "pad_live_score_summary": {
+          "min": 0.9852356186745388,
+          "max": 0.9852356186745388
+        },
+        "all_events_locked_deny": true
+      }
+    },
+    {
+      "summary": {
+        "stage": 3,
+        "mode": "liveness_preview",
+        "status": "completed",
+        "auth_status": "LOCKED",
+        "decision": "DENY",
+        "protocol_status": "NOT_CONFIGURED",
+        "commands_emitted": 0,
+        "requested_duration_seconds": 5.0,
+        "warmup_frames_requested": 10,
+        "warmup_frames_read": 10,
+        "frames_read": 99,
+        "measured_seconds": 5.061786,
+        "measured_fps": 19.558,
+        "read_latency_ms": {
+          "p50": 0.5809009999211412,
+          "p95": 10.926857299909898
+        },
+        "actual_frame_sizes": [
+          [
+            640,
+            480
+          ]
+        ],
+        "camera": {
+          "device": 0,
+          "backend": {
+            "requested": "auto",
+            "reported": "V4L2"
+          },
+          "requested": {
+            "width": 640,
+            "height": 480,
+            "fps": 30.0
+          },
+          "reported": {
+            "width": 640.0,
+            "height": 480.0,
+            "fps": 30.0
+          },
+          "warnings": [],
+          "is_open": true
+        },
+        "errors": [],
+        "timestamp_semantics": "Monotonic host arrival after read; not sensor exposure time",
+        "latency_semantics": "Time spent in read(), not camera-to-command latency",
+        "vision": {
+          "frames_processed": 99,
+          "max_faces_in_frame": 1,
+          "max_retained_tracks": 1,
+          "uncertain_detections": 49,
+          "track_ids_seen": [
+            1
+          ],
+          "processing_latency_ms": {
+            "p50": 35.849943999892275,
+            "p95": 54.390520799370265
+          },
+          "identity_status": "TEMPLATE_MATCHING",
+          "liveness_status": "PAD_AND_RANDOM_CHALLENGE",
+          "member_match_observations": 42,
+          "liveness_observations": {
+            "LIVE": 0,
+            "SPOOF": 0,
+            "UNCERTAIN": 99
+          }
+        },
+        "test_case": "unspecified",
+        "test_case_source": "Operator label; not inferred ground truth",
+        "camera_after_close": {
+          "device": 0,
+          "backend": {
+            "requested": "auto",
+            "reported": "V4L2"
+          },
+          "requested": {
+            "width": 640,
+            "height": 480,
+            "fps": 30.0
+          },
+          "reported": {
+            "width": 640.0,
+            "height": 480.0,
+            "fps": 30.0
+          },
+          "warnings": [],
+          "is_open": false
+        },
+        "environment": {
+          "created_at_utc": "2026-11-03T13:24:56.086953+00:00",
+          "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+          "machine": "x86_64",
+          "python": "3.12.15 (main, Oct  3 2026, 01:03:07) [Clang 22.1.3 ]",
+          "python_executable": ".venv/bin/python",
+          "cpu_logical_count": 8,
+          "packages": {
+            "opencv-python": "4.13.0.92",
+            "numpy": "2.4.2",
+            "PyYAML": "6.0.3"
+          },
+          "camera_devices": [
+            "/dev/video0",
+            "/dev/video1"
+          ],
+          "kernel_camera_devices": [
+            "/sys/class/video4linux/video0",
+            "/sys/class/video4linux/video1"
+          ],
+          "display": {
+            "DISPLAY": ":0",
+            "WAYLAND_DISPLAY": "wayland-0",
+            "XDG_SESSION_TYPE": "wayland"
+          },
+          "nvidia_smi_available": false,
+          "gpu_compute": "NOT_BENCHMARKED",
+          "camera_access": "OPENED",
+          "note": "Không có /dev/video* có thể do sandbox; không kết luận laptop không có webcam."
+        },
+        "session_id": "20261103T132449-8f8d5090",
+        "config_path": "config/liveness.yaml",
+        "event_log_path": "logs/private/20261103T132449-8f8d5090.jsonl"
+      },
+      "analysis": {
+        "frames_analyzed": 99,
+        "reason_counts": {
+          "LOW_QUALITY": 49,
+          "IDENTITY_NOT_CONFIRMED": 8,
+          "INSUFFICIENT_CONTEXT": 35,
+          "PAD_STABILIZING": 3,
+          "HOLDING_POSE": 3,
+          "WAITING_FOR_POSE": 1
+        },
+        "passive_status_counts": {
+          "UNCERTAIN": 92,
+          "LIVE": 7
+        },
+        "challenge_status_counts": {
+          "NOT_STARTED": 60,
+          "CANCELLED": 35,
+          "ACTIVE": 4
+        },
+        "passive_scored_observations": 7,
+        "pad_live_score_summary": {
+          "min": 0.9870565663969831,
+          "max": 0.9978422917903865
+        },
+        "all_events_locked_deny": true
+      }
+    }
+  ]
+}

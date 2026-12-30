@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-10",
+  "scope": "Source quality review only; no training, PAD metrics or authorization",
+  "audit_assets": 85,
+  "sampled_observations": 1810,
+  "held_out_test_assets": 45,
+  "test_decoded": 0,
+  "source_snapshot": "manifest_20261210T065111449653Z.json",
+  "initial_fps_sampling": "ABORTED; retained privately; WebM FPS=1000 under-sampled",
+  "corrected_sampling": "Sequential PTS, at least 700 ms between samples",
+  "processing_seconds": 552.196025937,
+  "models_and_configs_preserved": true,
+  "legacy_gallery_preserved": true,
+  "selected_source_assets": 48,
+  "selected_enroll_assets": 19,
+  "selected_validation_assets": 29,
+  "selected_original_videos": 30,
+  "selected_original_images": 18,
+  "selected_members": [
+    "anh_hao",
+    "van_hoang",
+    "xuan_huan"
+  ],
+  "members": {
+    "xuan_huan": {
+      "assets": 21,
+      "sampled_observations": 440,
+      "outcomes": {
+        "USABLE": 440
+      },
+      "quality_reasons": {},
+      "selected_for_next_stage": true,
+      "retained_templates": 40,
+      "validation": {
+        "usable_frames": 181,
+        "identity_outcomes": {
+          "xuan_huan": 181
+        },
+        "match_reasons": {
+          "MATCHED": 181
+        },
+        "other_outcomes": {}
+      }
+    },
+    "anh_hao": {
+      "assets": 4,
+      "sampled_observations": 197,
+      "outcomes": {
+        "USABLE": 187,
+        "LOW_QUALITY": 5,
+        "EXTREME_POSE": 5
+      },
+      "quality_reasons": {
+        "LOW_CONFIDENCE": 5
+      },
+      "selected_for_next_stage": true,
+      "retained_templates": 40,
+      "validation": {
+        "usable_frames": 68,
+        "identity_outcomes": {
+          "anh_hao": 68
+        },
+        "match_reasons": {
+          "MATCHED": 68
+        },
+        "other_outcomes": {
+          "EXTREME_POSE": 2,
+          "LOW_QUALITY": 1
+        }
+      }
+    },
+    "van_hoang": {
+      "assets": 23,
+      "sampled_observations": 814,
+      "outcomes": {
+        "USABLE": 753,
+        "EXTREME_POSE": 16,
+        "LOW_QUALITY": 45
+      },
+      "quality_reasons": {
+        "LOW_CONFIDENCE": 45
+      },
+      "selected_for_next_stage": true,
+      "retained_templates": 40,
+      "validation": {
+        "usable_frames": 336,
+        "identity_outcomes": {
+          "van_hoang": 336
+        },
+        "match_reasons": {
+          "MATCHED": 336
+        },
+        "other_outcomes": {
+          "LOW_QUALITY": 25,
+          "EXTREME_POSE": 5
+        }
+      }
+    },
+    "nhat_trung": {
+      "assets": 37,
+      "sampled_observations": 359,
+      "outcomes": {
+        "LOW_QUALITY": 297,
+        "USABLE": 46,
+        "NO_FACE": 16
+      },
+      "quality_reasons": {
+        "BLUR": 284,
+        "LOW_CONFIDENCE": 230
+      },
+      "selected_for_next_stage": false,
+      "retained_templates": 0,
+      "validation": {
+        "usable_frames": 0,
+        "identity_outcomes": {},
+        "match_reasons": {},
+        "other_outcomes": {
+          "LOW_QUALITY": 79,
+          "NO_FACE": 6
+        }
+      }
+    }
+  },
+  "actual_new_pad_trials": 0,
+  "pad_metrics": {
+    "APCER": "NOT_EVALUATED",
+    "BPCER": "NOT_EVALUATED",
+    "APNRR": "NOT_EVALUATED",
+    "BPNRR": "NOT_EVALUATED",
+    "FPS": "NOT_EVALUATED",
+    "decision_latency": "NOT_EVALUATED"
+  },
+  "regression": {
+    "total": 640,
+    "passed": 640
+  },
+  "limits": [
+    "Unverified participant identity claims; group review pending",
+    "Correlated frames do not represent independent trials",
+    "No test decoding, threshold tuning, training or runtime gallery publication",
+    "V diagnostics used four provisional candidates; not a metric for the filtered three-person system"
+  ]
+}

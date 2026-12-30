@@ -1,0 +1,28 @@
+Diagnostic directory: /tmp/tmpwji6gf03/logs/private/crowd_diagnostic_20261213T063346013490Z
+Saved diagnostic image 1 | detected faces: 1
+Saved diagnostic image 2 | detected faces: 1
+Saved diagnostic image 3 | detected faces: 1
+Saved diagnostic image 4 | detected faces: 1
+Saved diagnostic image 5 | detected faces: 1
+Saved diagnostic image 6 | detected faces: 1
+Saved diagnostic image 7 | detected faces: 1
+Saved diagnostic image 8 | detected faces: 1
+Saved diagnostic image 9 | detected faces: 1
+Saved diagnostic image 10 | detected faces: 1
+Deleted local diagnostic PNGs: 10
+Diagnostic directory: /tmp/tmp7ejxncuh/logs/private/crowd_diagnostic_20261213T063346031452Z
+Saved diagnostic image 1 | detected faces: 0
+Saved diagnostic image 2 | detected faces: 0
+Saved diagnostic image 3 | detected faces: 0
+Saved diagnostic image 4 | detected faces: 0
+Saved diagnostic image 5 | detected faces: 0
+Saved diagnostic image 6 | detected faces: 0
+Saved diagnostic image 7 | detected faces: 0
+Saved diagnostic image 8 | detected faces: 0
+Saved diagnostic image 9 | detected faces: 0
+Saved diagnostic image 10 | detected faces: 0
+----------------------------------------------------------------------
+Ran 738 tests in 11.216s
+
+OK
+Deleted local diagnostic PNGs: 10

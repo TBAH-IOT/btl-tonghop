@@ -1,0 +1,16 @@
+# Chỉ giai đoạn 0. Giá trị yêu cầu có thể khác giá trị camera thực nhận.
+stage: 0
+camera:
+  device: 0
+  backend: auto
+  width: 640
+  height: 480
+  fps: 30
+preview:
+  window_title: BTL AI - Webcam baseline
+  mirror: true
+benchmark:
+  duration_seconds: 10
+  warmup_frames: 10
+logging:
+  directory: logs/private

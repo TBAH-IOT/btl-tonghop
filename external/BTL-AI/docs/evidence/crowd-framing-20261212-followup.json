@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "session_id": "20261212T055325-70eeee50",
+  "scope": "FRAMING_ONLY_NOT_PAD_TRIAL",
+  "runtime_changes": false,
+  "frames": 695,
+  "measured_seconds": 30.004832,
+  "fps": 23.163,
+  "detected_face_counts": {
+    "1": 334,
+    "2": 361
+  },
+  "frames_with_two_good_faces": 0,
+  "smaller_face_observations": 361,
+  "smaller_face_size_median": [
+    18.278276443481445,
+    23.362314224243164
+  ],
+  "smaller_face_quality_reasons": {
+    "LOW_CONFIDENCE": 242,
+    "SMALL_FACE": 360
+  },
+  "smaller_face_quality_counts": {
+    "UNCERTAIN": 361
+  },
+  "smaller_face_detector_score_median": 0.8578492999076843,
+  "operator_review": {
+    "role": "PHONE_PHOTO",
+    "confirmed": true,
+    "source": "User post-preview answer: Bám đúng mặt trên điện thoại",
+    "independent_visual_verification": false
+  },
+  "camera_closed": true,
+  "errors": [],
+  "commands_emitted": 0,
+  "media_saved": false,
+  "raw_sha256": {
+    "logs/private/20261212T055325-70eeee50.json": "e80122b6051cfd6c4af5209457141752df56dc23c15b6b3ec5495b7d725e5e62",
+    "logs/private/20261212T055325-70eeee50.jsonl": "164075db405e5e1cd1111a6997c17d51540f6d29c50aa01baf44ce57d417eb25"
+  },
+  "previous_failed_attempt": {
+    "session_id": "20261212T055143-8901df0c",
+    "frames": 0,
+    "error": "CameraError: Cannot open webcam device 0 (auto)",
+    "camera_holder_process": "obs",
+    "user_action": "Confirmed OBS closed before retry",
+    "retained": true
+  },
+  "thresholds_changed": false,
+  "scope_limitations": [
+    "Stage 1 does not run identity/PAD/challenge/authentication",
+    "Not an accuracy or PAD trial",
+    "No successful simultaneous two-good-face framing observed",
+    "Cannot estimate spoof rejection from this preview"
+  ],
+  "next_improved_preview": {
+    "session_id": "20261212T055601-cffc749d",
+    "frames": 667,
+    "measured_seconds": 30.0076,
+    "fps": 22.228,
+    "detected_face_counts": {
+      "1": 99,
+      "2": 568
+    },
+    "two_good": 550,
+    "media_saved": false,
+    "scope": "FRAMING_ONLY_NOT_PAD_TRIAL",
+    "raw_sha256": {
+      "logs/private/20261212T055601-cffc749d.json": "c942ff2c3841ffebf23888e89181390f72eea283ecdde03d3d725221bbc78d69",
+      "logs/private/20261212T055601-cffc749d.jsonl": "2bce0b05f44c15fd06996ce3c002f23f6ba2582088407a9c6209b060ede22da4"
+    }
+  }
+}

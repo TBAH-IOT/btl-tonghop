@@ -1,0 +1,478 @@
+{
+  "schema_version": 1,
+  "run_id": "pad_pilot_20261104T051328_61b1ed77",
+  "trial_id": "T01_P01_001",
+  "ground_truth": "LIVE",
+  "frame_count": 143,
+  "scored_frames": 143,
+  "time_axis": "Recorded monotonic post-inference time minus first recorded decision; not FPS-derived or exact trial-start time",
+  "time_span_seconds": 7.966,
+  "events": {
+    "first_raw_spoof": 21,
+    "first_raw_live": 71,
+    "first_raw_stable_spoof": 139
+  },
+  "thresholds": {
+    "live_threshold": 0.9,
+    "spoof_threshold": 0.2
+  },
+  "correlations": {
+    "bbox_x1": {
+      "level": {
+        "pairs": 143,
+        "pearson": -0.8757101945847942,
+        "spearman": -0.7033717456252667
+      },
+      "first_difference": {
+        "pairs": 142,
+        "pearson": -0.1778504189385914,
+        "spearman": -0.287689834887917
+      }
+    },
+    "bbox_y1": {
+      "level": {
+        "pairs": 143,
+        "pearson": 0.7524894842214495,
+        "spearman": 0.6808250435010998
+      },
+      "first_difference": {
+        "pairs": 142,
+        "pearson": 0.030363880569206837,
+        "spearman": 0.07815528792454174
+      }
+    },
+    "bbox_x2": {
+      "level": {
+        "pairs": 143,
+        "pearson": -0.3027844634710366,
+        "spearman": -0.24763616665025115
+      },
+      "first_difference": {
+        "pairs": 142,
+        "pearson": -0.14911462859374136,
+        "spearman": -0.19195458422308886
+      }
+    },
+    "bbox_y2": {
+      "level": {
+        "pairs": 143,
+        "pearson": 0.9157372658236249,
+        "spearman": 0.8357012705604255
+      },
+      "first_difference": {
+        "pairs": 142,
+        "pearson": 0.0775782678164409,
+        "spearman": 0.20564721463732552
+      }
+    },
+    "center_x": {
+      "level": {
+        "pairs": 143,
+        "pearson": -0.765907573521181,
+        "spearman": -0.6682056206704095
+      },
+      "first_difference": {
+        "pairs": 142,
+        "pearson": -0.33270446989849956,
+        "spearman": -0.3725698933969836
+      }
+    },
+    "center_y": {
+      "level": {
+        "pairs": 143,
+        "pearson": 0.9031831138328578,
+        "spearman": 0.846244131455399
+      },
+      "first_difference": {
+        "pairs": 142,
+        "pearson": 0.06227965038343493,
+        "spearman": 0.1878555966059712
+      }
+    },
+    "width": {
+      "level": {
+        "pairs": 143,
+        "pearson": 0.8893037269264145,
+        "spearman": 0.8274319577136479
+      },
+      "first_difference": {
+        "pairs": 142,
+        "pearson": 0.05952575730327376,
+        "spearman": 0.09073306076602451
+      }
+    },
+    "height": {
+      "level": {
+        "pairs": 143,
+        "pearson": 0.8986932567310091,
+        "spearman": 0.7626071111986605
+      },
+      "first_difference": {
+        "pairs": 142,
+        "pearson": 0.03385321675205785,
+        "spearman": 0.09131563671569665
+      }
+    },
+    "area": {
+      "level": {
+        "pairs": 143,
+        "pearson": 0.9085272570590244,
+        "spearman": 0.8189697626317345
+      },
+      "first_difference": {
+        "pairs": 142,
+        "pearson": 0.053046471526833665,
+        "spearman": 0.14235180462330596
+      }
+    },
+    "aspect_ratio": {
+      "level": {
+        "pairs": 143,
+        "pearson": -0.13586826499269639,
+        "spearman": -0.13864539216651892
+      },
+      "first_difference": {
+        "pairs": 142,
+        "pearson": 0.053065743473924544,
+        "spearman": -0.044223382251551265
+      }
+    },
+    "effective_crop_scale_x": {
+      "level": {
+        "pairs": 143,
+        "pearson": -0.8986648716413256,
+        "spearman": -0.764888867001543
+      },
+      "first_difference": {
+        "pairs": 142,
+        "pearson": -0.025299679480547312,
+        "spearman": -0.07228761648899497
+      }
+    },
+    "effective_crop_scale_y": {
+      "level": {
+        "pairs": 143,
+        "pearson": -0.8991932993677033,
+        "spearman": -0.7626071111986605
+      },
+      "first_difference": {
+        "pairs": 142,
+        "pearson": -0.03646690376564773,
+        "spearman": -0.09332321858543015
+      }
+    },
+    "effective_crop_scale_min": {
+      "level": {
+        "pairs": 143,
+        "pearson": -0.8992211213978484,
+        "spearman": -0.7646508421156308
+      },
+      "first_difference": {
+        "pairs": 142,
+        "pearson": -0.03915064621950407,
+        "spearman": -0.09184372714489586
+      }
+    },
+    "effective_crop_width": {
+      "level": {
+        "pairs": 143,
+        "pearson": -0.13743678407312032,
+        "spearman": -0.15045216656841037
+      },
+      "first_difference": {
+        "pairs": 142,
+        "pearson": 0.06012408628885401,
+        "spearman": -0.02781338379166653
+      }
+    },
+    "effective_crop_height": {
+      "level": {
+        "pairs": 143,
+        "pearson": null,
+        "spearman": null
+      },
+      "first_difference": {
+        "pairs": 142,
+        "pearson": null,
+        "spearman": null
+      }
+    },
+    "effective_crop_area": {
+      "level": {
+        "pairs": 143,
+        "pearson": -0.13743678407312032,
+        "spearman": -0.15045216656841037
+      },
+      "first_difference": {
+        "pairs": 142,
+        "pearson": 0.06012408628885402,
+        "spearman": -0.02781338379166653
+      }
+    },
+    "face_pixels_original": {
+      "level": {
+        "pairs": 143,
+        "pearson": 0.9085272570590244,
+        "spearman": 0.8189697626317345
+      },
+      "first_difference": {
+        "pairs": 142,
+        "pearson": 0.053046471526833665,
+        "spearman": 0.14235180462330596
+      }
+    },
+    "face_width_at_80_estimate": {
+      "level": {
+        "pairs": 143,
+        "pearson": 0.8981300569047981,
+        "spearman": 0.764888867001543
+      },
+      "first_difference": {
+        "pairs": 142,
+        "pearson": 0.02418103749601978,
+        "spearman": 0.07213673350922377
+      }
+    },
+    "face_height_at_80_estimate": {
+      "level": {
+        "pairs": 143,
+        "pearson": 0.898693256731009,
+        "spearman": 0.7626071111986605
+      },
+      "first_difference": {
+        "pairs": 142,
+        "pearson": 0.03385321675205848,
+        "spearman": 0.09131563671569665
+      }
+    },
+    "face_pixels_at_80_estimate": {
+      "level": {
+        "pairs": 143,
+        "pearson": 0.8978595526685724,
+        "spearman": 0.7627630585377064
+      },
+      "first_difference": {
+        "pairs": 142,
+        "pearson": 0.028083878598949393,
+        "spearman": 0.08246383523578608
+      }
+    },
+    "blur": {
+      "level": {
+        "pairs": 143,
+        "pearson": -0.7220876757164445,
+        "spearman": -0.7373108112544732
+      },
+      "first_difference": {
+        "pairs": 142,
+        "pearson": -0.17213543824447453,
+        "spearman": -0.10755651301051361
+      }
+    },
+    "confidence": {
+      "level": {
+        "pairs": 143,
+        "pearson": -0.6374556377431615,
+        "spearman": -0.5716906333103516
+      },
+      "first_difference": {
+        "pairs": 142,
+        "pearson": 0.01827256903582291,
+        "spearman": 0.018921144782697075
+      }
+    }
+  },
+  "feature_summary": {
+    "bbox_x1": {
+      "samples": 143,
+      "min": 200.46890258789062,
+      "median": 219.96337890625,
+      "max": 223.86895751953125
+    },
+    "bbox_y1": {
+      "samples": 143,
+      "min": 120.31362915039062,
+      "median": 126.24832916259766,
+      "max": 136.748779296875
+    },
+    "bbox_x2": {
+      "samples": 143,
+      "min": 366.6912078857422,
+      "median": 372.6558380126953,
+      "max": 378.23094177246094
+    },
+    "bbox_y2": {
+      "samples": 143,
+      "min": 327.7377166748047,
+      "median": 334.36634063720703,
+      "max": 363.37062072753906
+    },
+    "center_x": {
+      "samples": 143,
+      "min": 286.1449203491211,
+      "median": 294.5856399536133,
+      "max": 300.5891799926758
+    },
+    "center_y": {
+      "samples": 143,
+      "min": 224.78846740722656,
+      "median": 230.0352020263672,
+      "max": 249.8128433227539
+    },
+    "width": {
+      "samples": 143,
+      "min": 146.53021240234375,
+      "median": 155.11300659179688,
+      "max": 171.35203552246094
+    },
+    "height": {
+      "samples": 143,
+      "min": 201.41427612304688,
+      "median": 208.94967651367188,
+      "max": 232.45401000976562
+    },
+    "area": {
+      "samples": 143,
+      "min": 29751.18066337891,
+      "median": 32314.724467305467,
+      "max": 39668.657271032454
+    },
+    "aspect_ratio": {
+      "samples": 143,
+      "min": 0.6937430577845003,
+      "median": 0.7363488535518403,
+      "max": 0.7550636062657266
+    },
+    "effective_crop_scale_x": {
+      "samples": 143,
+      "min": 2.0651592819755744,
+      "median": 2.2997735840104148,
+      "max": 2.3882642242598555
+    },
+    "effective_crop_scale_y": {
+      "samples": 143,
+      "min": 2.0649245843504045,
+      "median": 2.297203843570406,
+      "max": 2.383147854458743
+    },
+    "effective_crop_scale_min": {
+      "samples": 143,
+      "min": 2.0649245843504045,
+      "median": 2.297203843570406,
+      "max": 2.383147854458743
+    },
+    "effective_crop_width": {
+      "samples": 143,
+      "min": 333.0,
+      "median": 354.0,
+      "max": 362.0
+    },
+    "effective_crop_height": {
+      "samples": 143,
+      "min": 480.0,
+      "median": 480.0,
+      "max": 480.0
+    },
+    "effective_crop_area": {
+      "samples": 143,
+      "min": 159840.0,
+      "median": 169920.0,
+      "max": 173760.0
+    },
+    "face_pixels_original": {
+      "samples": 143,
+      "min": 29751.18066337891,
+      "median": 32314.724467305467,
+      "max": 39668.657271032454
+    },
+    "face_width_at_80_estimate": {
+      "samples": 143,
+      "min": 33.49713117475213,
+      "median": 34.78603309308979,
+      "max": 38.737932080217234
+    },
+    "face_height_at_80_estimate": {
+      "samples": 143,
+      "min": 33.56904602050781,
+      "median": 34.82494608561198,
+      "max": 38.7423350016276
+    },
+    "face_pixels_at_80_estimate": {
+      "samples": 143,
+      "min": 1124.466737960241,
+      "median": 1211.372521501458,
+      "max": 1500.7979419220728
+    },
+    "blur": {
+      "samples": 143,
+      "min": 113.9443535037695,
+      "median": 130.95737434209008,
+      "max": 148.95005006055382
+    },
+    "confidence": {
+      "samples": 143,
+      "min": 0.9285954833030701,
+      "median": 0.934942364692688,
+      "max": 0.9385724067687988
+    }
+  },
+  "temporal_parameters": {
+    "min_spoof_frames": 3,
+    "min_spoof_ms": 250,
+    "max_gap_ms": 500
+  },
+  "feature_definitions": {
+    "bbox": "Original half-open xyxy pixels; width=x2-x1, height=y2-y1",
+    "area_and_face_pixels_original": "Identical bbox pixel-area estimates, not a segmented face mask",
+    "effective_crop": "Actual recorded half-open crop dimensions; effective axes=dimension/face dimension",
+    "face_at_80": "80*face_dimension/effective_crop_dimension; product is estimated bbox occupancy, not actual tensor pixels",
+    "blur": "Recorded Laplacian variance on the original face ROI; confidence is detector confidence"
+  },
+  "input_sha256_before": {
+    "config.json": "f75bba740a0d3c155898d05355b7effcf9aaa5103df4ec5427494561db847693",
+    "manifest.json": "2ddbcd64b73e4fb20fce476a83517ea186811833018dec3762cc4f85268e5934",
+    "trials.csv": "143904a4de45adeb453d4366e44838bdbc9630f259b1279e37a9afa1a200d01f",
+    "frame_predictions.csv": "18d262495994a4f07c3385693715a1e0c5f279af33af3c9082d5b0f81685cab8"
+  },
+  "input_sha256_after": {
+    "config.json": "f75bba740a0d3c155898d05355b7effcf9aaa5103df4ec5427494561db847693",
+    "manifest.json": "2ddbcd64b73e4fb20fce476a83517ea186811833018dec3762cc4f85268e5934",
+    "trials.csv": "143904a4de45adeb453d4366e44838bdbc9630f259b1279e37a9afa1a200d01f",
+    "frame_predictions.csv": "18d262495994a4f07c3385693715a1e0c5f279af33af3c9082d5b0f81685cab8"
+  },
+  "inputs_unchanged": true,
+  "tensor_contract": {
+    "shape": [
+      1,
+      3,
+      80,
+      80
+    ],
+    "dtype": "float32",
+    "channels": "BGR",
+    "range": [
+      0,
+      255
+    ],
+    "actual_tensor_pixels_verified": false,
+    "occupancy": "bbox/crop geometry estimate only; not a segmented face or a reconstructed tensor"
+  },
+  "provenance": {
+    "source_commit": "90fac9bbe4c7888099c4cfae44feeb45d7aba011",
+    "source_fingerprint_sha256": "78e8ed652467e1da914007e3b7d4ab2616e688c7691147dd8cf3e3507f7158d0",
+    "analysis_source_sha256": "cd39e661fe1da22e9b8db0f02d6f466def674340d1789271d2154905d93c4df3"
+  },
+  "limits": [
+    "One presentation/person; consecutive samples are correlated, not independent trials.",
+    "Pearson/Spearman describe association; no IID p-values, causality or population inference.",
+    "First differences reduce sensitivity to slow trends but do not remove all time dependence or confounding.",
+    "Constant/missing features or fewer than three pairs return null, not zero association.",
+    "No raw pixels: lighting/glare/pose and the 80x80 tensor appearance cannot be verified.",
+    "No source data/model/threshold changes and no improvement/accuracy claim."
+  ],
+  "artifacts": [
+    "summary.json",
+    "all_numeric.csv",
+    "live_score_vs_time.png"
+  ]
+}

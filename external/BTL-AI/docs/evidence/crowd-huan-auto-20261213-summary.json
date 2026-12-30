@@ -1,0 +1,543 @@
+{
+  "schema_version": 1,
+  "scope": "AUTOMATIC_PASSIVE_LABELS_NOT_CONTROL_AUTHORIZATION",
+  "allowed_members": [
+    "xuan_huan"
+  ],
+  "tests_passed": 716,
+  "raw_prior_logs_unchanged": true,
+  "model_crop_quality_threshold_changes": false,
+  "automatic_true_definition": "Stable member match AND current quality-gated temporal and raw PAD LIVE; no challenge; no control",
+  "offline_ablation": {
+    "scope": "NUMERIC_AUTOMATIC_LABEL_ABLATION_NOT_NEW_PHYSICAL_TEST",
+    "upstream_detection_identity_pad_frozen": true,
+    "runs": [
+      {
+        "source_session": "20261213T043732-ccd75af8",
+        "source_sha256": "6062267e9ab58cbeedeceecb69ecf9bf7f39b538fc6673bd4c2ece6c7e01b285",
+        "frames": 948,
+        "recorded_raw_pad_calls": 1146,
+        "source_labels": {
+          "UNKNOWN": 1497,
+          "FALSE": 246,
+          "PENDING": 195
+        },
+        "automatic_labels": {
+          "UNKNOWN": 1497,
+          "FALSE": 246,
+          "TRUE": 187,
+          "PENDING": 8
+        },
+        "automatic_labels_by_track": {
+          "1": {
+            "UNKNOWN": 195,
+            "FALSE": 232
+          },
+          "2": {
+            "UNKNOWN": 172,
+            "TRUE": 41
+          },
+          "3": {
+            "UNKNOWN": 71,
+            "TRUE": 27,
+            "PENDING": 2
+          },
+          "4": {
+            "UNKNOWN": 285,
+            "PENDING": 5,
+            "TRUE": 114
+          },
+          "5": {
+            "UNKNOWN": 14
+          },
+          "6": {
+            "UNKNOWN": 37
+          },
+          "7": {
+            "UNKNOWN": 198,
+            "FALSE": 14,
+            "PENDING": 1
+          },
+          "8": {
+            "UNKNOWN": 238
+          },
+          "9": {
+            "UNKNOWN": 124
+          },
+          "10": {
+            "UNKNOWN": 163,
+            "TRUE": 5
+          }
+        },
+        "first_true_host_arrival_delta_ms": 2320,
+        "active_challenges_created": 0,
+        "control_authority": false,
+        "checkpoint_or_threshold_changed": false
+      },
+      {
+        "source_session": "20261213T050134-f0e95795",
+        "source_sha256": "d8237caa294352052e2638f4ce0867842b713460eaaa8d84dabe1aa036853971",
+        "frames": 569,
+        "recorded_raw_pad_calls": 754,
+        "source_labels": {
+          "UNKNOWN": 1201,
+          "FALSE": 307,
+          "PENDING": 102
+        },
+        "automatic_labels": {
+          "UNKNOWN": 1201,
+          "FALSE": 307,
+          "TRUE": 100,
+          "PENDING": 2
+        },
+        "automatic_labels_by_track": {
+          "1": {
+            "UNKNOWN": 309,
+            "FALSE": 258,
+            "PENDING": 2
+          },
+          "2": {
+            "UNKNOWN": 469,
+            "TRUE": 100
+          },
+          "3": {
+            "UNKNOWN": 10
+          },
+          "4": {
+            "UNKNOWN": 91
+          },
+          "5": {
+            "UNKNOWN": 55
+          },
+          "6": {
+            "UNKNOWN": 6
+          },
+          "7": {
+            "UNKNOWN": 164,
+            "FALSE": 49
+          },
+          "8": {
+            "UNKNOWN": 19
+          },
+          "9": {
+            "UNKNOWN": 18
+          },
+          "10": {
+            "UNKNOWN": 60
+          }
+        },
+        "first_true_host_arrival_delta_ms": 439,
+        "active_challenges_created": 0,
+        "control_authority": false,
+        "checkpoint_or_threshold_changed": false
+      },
+      {
+        "source_session": "20261213T050346-1f8efe59",
+        "source_sha256": "4b1612a67ecd2b550697154bd9ced09b1441d28b3d9cd7e54cd556ed2c9a09f8",
+        "frames": 911,
+        "recorded_raw_pad_calls": 1448,
+        "source_labels": {
+          "UNKNOWN": 653,
+          "FALSE": 724,
+          "PENDING": 654,
+          "TRUE": 33
+        },
+        "automatic_labels": {
+          "UNKNOWN": 653,
+          "FALSE": 724,
+          "TRUE": 686,
+          "PENDING": 1
+        },
+        "automatic_labels_by_track": {
+          "1": {
+            "UNKNOWN": 186,
+            "FALSE": 724,
+            "PENDING": 1
+          },
+          "2": {
+            "UNKNOWN": 225,
+            "TRUE": 686
+          },
+          "3": {
+            "UNKNOWN": 188
+          },
+          "4": {
+            "UNKNOWN": 54
+          }
+        },
+        "first_true_host_arrival_delta_ms": 434,
+        "active_challenges_created": 0,
+        "control_authority": false,
+        "checkpoint_or_threshold_changed": false
+      },
+      {
+        "source_session": "20261213T051451-e3e12a0c",
+        "source_sha256": "5afe677dbeca85a429f44b24b557f28d5a017e581afb185546562b7907ebf4f2",
+        "frames": 1250,
+        "recorded_raw_pad_calls": 429,
+        "source_labels": {
+          "UNKNOWN": 2644,
+          "FALSE": 122,
+          "PENDING": 78
+        },
+        "automatic_labels": {
+          "UNKNOWN": 2644,
+          "FALSE": 122,
+          "TRUE": 76,
+          "PENDING": 2
+        },
+        "automatic_labels_by_track": {
+          "1": {
+            "UNKNOWN": 490,
+            "FALSE": 41
+          },
+          "2": {
+            "UNKNOWN": 257
+          },
+          "3": {
+            "UNKNOWN": 9
+          },
+          "4": {
+            "UNKNOWN": 15
+          },
+          "5": {
+            "UNKNOWN": 12
+          },
+          "6": {
+            "UNKNOWN": 12
+          },
+          "7": {
+            "UNKNOWN": 9
+          },
+          "8": {
+            "UNKNOWN": 13
+          },
+          "9": {
+            "UNKNOWN": 11
+          },
+          "10": {
+            "UNKNOWN": 9
+          },
+          "11": {
+            "UNKNOWN": 191
+          },
+          "12": {
+            "UNKNOWN": 9
+          },
+          "13": {
+            "UNKNOWN": 911,
+            "TRUE": 76
+          },
+          "14": {
+            "UNKNOWN": 500
+          },
+          "15": {
+            "UNKNOWN": 196,
+            "FALSE": 81,
+            "PENDING": 2
+          }
+        },
+        "first_true_host_arrival_delta_ms": 41604,
+        "active_challenges_created": 0,
+        "control_authority": false,
+        "checkpoint_or_threshold_changed": false
+      },
+      {
+        "source_session": "20261213T052020-2deb19f3",
+        "source_sha256": "65de97fc57f49b0da9ba38163b5abb67c7f2b4176a25c480c79af6f27e34efde",
+        "frames": 974,
+        "recorded_raw_pad_calls": 1123,
+        "source_labels": {
+          "UNKNOWN": 2804,
+          "FALSE": 44,
+          "PENDING": 93
+        },
+        "automatic_labels": {
+          "UNKNOWN": 2804,
+          "FALSE": 44,
+          "TRUE": 93
+        },
+        "automatic_labels_by_track": {
+          "1": {
+            "UNKNOWN": 930,
+            "FALSE": 44
+          },
+          "2": {
+            "UNKNOWN": 881,
+            "TRUE": 93
+          },
+          "3": {
+            "UNKNOWN": 82
+          },
+          "4": {
+            "UNKNOWN": 10
+          },
+          "5": {
+            "UNKNOWN": 7
+          },
+          "6": {
+            "UNKNOWN": 7
+          },
+          "7": {
+            "UNKNOWN": 25
+          },
+          "8": {
+            "UNKNOWN": 18
+          },
+          "9": {
+            "UNKNOWN": 236
+          },
+          "10": {
+            "UNKNOWN": 87
+          },
+          "11": {
+            "UNKNOWN": 7
+          },
+          "12": {
+            "UNKNOWN": 7
+          },
+          "13": {
+            "UNKNOWN": 210
+          },
+          "14": {
+            "UNKNOWN": 8
+          },
+          "15": {
+            "UNKNOWN": 26
+          },
+          "16": {
+            "UNKNOWN": 13
+          },
+          "17": {
+            "UNKNOWN": 8
+          },
+          "18": {
+            "UNKNOWN": 12
+          },
+          "19": {
+            "UNKNOWN": 6
+          },
+          "20": {
+            "UNKNOWN": 53
+          },
+          "21": {
+            "UNKNOWN": 18
+          },
+          "22": {
+            "UNKNOWN": 13
+          },
+          "23": {
+            "UNKNOWN": 5
+          },
+          "24": {
+            "UNKNOWN": 16
+          },
+          "25": {
+            "UNKNOWN": 75
+          },
+          "26": {
+            "UNKNOWN": 22
+          },
+          "27": {
+            "UNKNOWN": 6
+          },
+          "28": {
+            "UNKNOWN": 6
+          },
+          "29": {
+            "UNKNOWN": 10
+          }
+        },
+        "first_true_host_arrival_delta_ms": 1527,
+        "active_challenges_created": 0,
+        "control_authority": false,
+        "checkpoint_or_threshold_changed": false
+      },
+      {
+        "source_session": "20261213T052621-724d9003",
+        "source_sha256": "63f9f6ecf337cc50274d202d28d655c8ee16b00f23d476631971c69f0df97745",
+        "frames": 978,
+        "recorded_raw_pad_calls": 1907,
+        "source_labels": {
+          "UNKNOWN": 200,
+          "FALSE": 935,
+          "PENDING": 767,
+          "TRUE": 54
+        },
+        "automatic_labels": {
+          "UNKNOWN": 200,
+          "FALSE": 935,
+          "TRUE": 769,
+          "PENDING": 52
+        },
+        "automatic_labels_by_track": {
+          "1": {
+            "UNKNOWN": 41,
+            "FALSE": 935,
+            "PENDING": 2
+          },
+          "2": {
+            "UNKNOWN": 159,
+            "TRUE": 769,
+            "PENDING": 50
+          }
+        },
+        "first_true_host_arrival_delta_ms": 372,
+        "active_challenges_created": 0,
+        "control_authority": false,
+        "checkpoint_or_threshold_changed": false
+      },
+      {
+        "source_session": "20261212T063048-c2d66fb5",
+        "source_sha256": "325af1b117841c092ae0fdeae8d0b3143f3fa1c4e0c8821e92551a0719c5a143",
+        "frames": 654,
+        "recorded_raw_pad_calls": 1238,
+        "source_labels": {
+          "UNKNOWN": 132,
+          "PENDING": 397,
+          "SPOOF": 573,
+          "TRUE": 206
+        },
+        "automatic_labels": {
+          "UNKNOWN": 132,
+          "PENDING": 1,
+          "SPOOF": 573,
+          "TRUE": 602
+        },
+        "automatic_labels_by_track": {
+          "1": {
+            "UNKNOWN": 51,
+            "PENDING": 1,
+            "TRUE": 602
+          },
+          "2": {
+            "UNKNOWN": 81,
+            "SPOOF": 573
+          }
+        },
+        "first_true_host_arrival_delta_ms": 445,
+        "active_challenges_created": 0,
+        "control_authority": false,
+        "checkpoint_or_threshold_changed": false
+      }
+    ]
+  },
+  "live_attempt": {
+    "session": "20261213T053608-4720aa47",
+    "frames": 2702,
+    "seconds": 90.014802,
+    "fps": 30.017,
+    "no_face_frames": 2702,
+    "labels": {
+      "TRUE": 0,
+      "FALSE": 0,
+      "SPOOF": 0,
+      "PENDING": 0,
+      "UNKNOWN": 0
+    },
+    "errors": [],
+    "camera_closed": true,
+    "commands_emitted": 0,
+    "ever_armed": false,
+    "raw_log_sha256": "1eb5845ba28c7727f19b607fe227d9e734bee9c93b25a0af0da9f01fc253688f",
+    "interpretation": "No face detected throughout; not a live automatic-label success test"
+  },
+  "official_metrics": {
+    "APCER": "NOT_MEASURED_NO_NEW_ANNOTATED_PHYSICAL_TEST",
+    "BPCER": "NOT_MEASURED_NO_NEW_ANNOTATED_PHYSICAL_TEST",
+    "APNRR": "NOT_MEASURED_NO_NEW_ANNOTATED_PHYSICAL_TEST",
+    "BPNRR": "NOT_MEASURED_NO_NEW_ANNOTATED_PHYSICAL_TEST",
+    "FAR": "NOT_MEASURED_NO_NEW_ANNOTATED_PHYSICAL_TEST"
+  },
+  "privacy": "No new images or video stored in this stage",
+  "live_retry": {
+    "session": "20261213T055454-225c8d4d",
+    "scope": "AD_HOC_AUTOMATIC_PASSIVE_LABELS_REAL_CAMERA_TWO_PEOPLE_NOT_CONTROL",
+    "frames": 1053,
+    "seconds": 90.013849,
+    "fps": 11.698,
+    "labels": {
+      "TRUE": 327,
+      "FALSE": 382,
+      "SPOOF": 0,
+      "PENDING": 22,
+      "UNKNOWN": 1238
+    },
+    "track_observations": 1969,
+    "detected_face_histogram": {
+      "2": 537,
+      "3": 173,
+      "1": 343
+    },
+    "first_true_host_arrival_delta_ms": 339,
+    "simultaneous_true_false_frames": 198,
+    "huan_track_2": {
+      "active_frames": 1053,
+      "continuity_epochs": [
+        0
+      ],
+      "labels": {
+        "UNKNOWN": 708,
+        "TRUE": 327,
+        "PENDING": 18
+      },
+      "reasons": {
+        "IDENTITY_NOT_CONFIRMED": 26,
+        "LIVE_STABILIZING": 61,
+        "AUTOMATIC_MEMBER_PAD_LIVE_NO_CONTROL": 327,
+        "IDENTITY_STABILIZING": 18,
+        "PAD_CROP_OTHER_FACE": 176,
+        "LOW_QUALITY": 13,
+        "INSUFFICIENT_CONTEXT": 431,
+        "INCONCLUSIVE_SCORE": 1
+      }
+    },
+    "unique_display_ids": 8,
+    "processing_latency_ms": {
+      "p50": 61.57534499925532,
+      "p95": 93.69024179977714
+    },
+    "read_latency_ms": {
+      "p50": 0.646272000267345,
+      "p95": 1.1166436002895352
+    },
+    "final_verdicts": [
+      {
+        "track_id": 2,
+        "continuity_epoch": 0,
+        "label": "UNKNOWN",
+        "identity": "xuan_huan",
+        "reason": "INSUFFICIENT_CONTEXT"
+      }
+    ],
+    "all_control_locked": true,
+    "no_head_turn_prompts": true,
+    "active_challenge_enabled_in_any_frame": false,
+    "commands_emitted": 0,
+    "camera_closed": true,
+    "errors": [],
+    "projection_replay": {
+      "frames": 1053,
+      "mismatch_frames": 0,
+      "clock": "Exact logged authorization clock; only label projection replayed, no temporal/model rerun"
+    },
+    "source_config_model_gallery_hashes_unchanged": true,
+    "raw_log_sha256": "a376378b6f55eac04a1da7bde5fe5a7d9fe960bfca6fff6486c49e6ca1e55c36",
+    "operator_review": {
+      "true_track_2_confirmed_real_huan": true,
+      "no_head_turn_sequence_required_confirmed": true,
+      "real_people_declared": 2,
+      "phone_present_declared": false,
+      "exact_statement_true": "Đúng, TRUE bám Huấn và không cần quay đầu",
+      "exact_statement_composition": "Chỉ Huấn và một người thật khác",
+      "per_frame_outsider_track_mapping": "NOT_INDEPENDENTLY_CONFIRMED"
+    },
+    "limitations": [
+      "No new spoof presentation tested",
+      "Only two real people, not a four-person acceptance test",
+      "Third detection in 173 frames requires investigation; no diagnostic pixels were stored",
+      "Observation counts are correlated, not independent trials",
+      "716 regression tests reused: no runtime source changes in this stage"
+    ]
+  }
+}

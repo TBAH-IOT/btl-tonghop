@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "scope": "SOFTWARE_CANDIDATE_NOT_CAMERA_ACCEPTANCE",
+  "tests_passed": 693,
+  "originals_unchanged": {
+    "data/processed/members.npz": true,
+    "config/liveness.yaml": true,
+    "config/pad_optimization.yaml": true,
+    "config/team_members.yaml": true,
+    "config/team_auth.yaml": true,
+    "models/public_models/MiniFASNetV2.onnx": true,
+    "models/public_models/face_detection_yunet_2023mar.onnx": true,
+    "models/public_models/face_recognition_sface_2021dec.onnx": true,
+    "reports/pad_single_member_test_20261210T080253Z/trials.csv": true,
+    "reports/pad_single_member_test_20261210T080253Z/frame_predictions.csv": true,
+    "outputs/collection_high_quality_20261210/sources.json": true,
+    "outputs/collection_high_quality_20261210/selection.json": true
+  },
+  "default_candidate_enabled": false,
+  "replay_frames": 4607,
+  "replay_runs": 5,
+  "baseline_label_mismatch_frames": 0,
+  "candidate_changed_label_frames": 0,
+  "physical_camera_candidate_runs": 1,
+  "source_files": {
+    "src/auth/negative_evidence.py": "0aa5c4ae1896965ce0ddafacce337861fe212d8f6dc53a0b9debeefc03cba4cd",
+    "src/auth/policy.py": "d1803e78caf0f528bb7adaf0fe903542dff74eb9a6ebeb70e2d0adc73afd2d83",
+    "src/vision/crowd_verdict.py": "4b3dd9495f03c5be31a72566d9f18b53ff2ea62f459a51fe7e49ea4d83fcd21b",
+    "scripts/crowd_candidate.sh": "d88573f08cd8bcf1b497462f35b897400e1af806fc21234a906f4a6c71779e0a"
+  },
+  "remaining": [
+    "Outsider FALSE validation",
+    "Crop non-response and final UNKNOWN",
+    "Printed photo/replay-video candidate validation",
+    "Crowd identity switches and permission transfer"
+  ],
+  "physical_camera_evidence": "docs/evidence/crowd-isolation-20261212-camera.json",
+  "physical_camera_simultaneous_true_spoof_frames": 148,
+  "physical_camera_frames": 654,
+  "replay_tool_post_camera_tests_passed": 4
+}

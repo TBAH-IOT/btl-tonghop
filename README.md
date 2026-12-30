@@ -25,7 +25,7 @@ Camera ─► [BTL-AI] khuôn mặt: TRUE / FALSE / SPOOF
 
 ## Chạy thử trên Windows
 
-Cần Python 3.11–3.13. Bản zip đầy đủ đã kèm code hai repo trong `external/`; nếu thiếu thư mục đó thì cần thêm Git để script tự tải.
+Cần Python 3.11–3.13. Bản Git đã kèm mã khuôn mặt trong `external/BTL-AI`; phần airwrite được script tải nếu còn thiếu, khi đó cần Git.
 
 1. Bấm đúp `CHAY_THU.bat`. Lần đầu script tự tạo `.venv`, cài thư viện, tải hai repo vào `external/`
    và tải hai model MediaPipe vào `models/` (cần mạng, mất vài phút).
@@ -36,7 +36,8 @@ Cần Python 3.11–3.13. Bản zip đầy đủ đã kèm code hai repo trong `
 Dùng chế độ này để thử phần khung người, bàn tay, viết chữ và byte SPI mà không cần có mặt trong gallery.
 
 `CHAY_XAC_THUC.bat` chạy **đầy đủ**: chỉ thành viên có trong gallery của BTL-AI và vượt chống giả mạo mới được điều khiển.
-Gallery đi kèm repo hiện có `xuan_huan`, `anh_hao`, `van_hoang`.
+Bản mã AI trong `external/BTL-AI` không kèm gallery cá nhân. Máy chạy cần gallery đã đăng ký hợp lệ;
+trỏ `face.gallery` trong `config/system.json` tới file gallery cục bộ. Không dùng ảnh/video test làm template.
 
 Linux/Jetson: `./setup.sh` rồi `./run.sh --face off` hoặc `./run.sh --face passive`.
 
@@ -229,4 +230,5 @@ Chưa kiểm chứng, cần bạn chạy bằng camera thật:
 
 - Python ≥ 3.11 (do BTL-AI), `mediapipe` ≥ 1.4, `opencv-contrib-python` 4.13.
 - Jetson: MediaPipe 1.4 bản aarch64 cần glibc ≥ 2.28 (Ubuntu 20.04 trở lên). PyTorch cài theo bản NVIDIA cấp cho JetPack đang dùng.
-- Repo BTL-AI được tải dạng rút gọn (code, model, gallery), không kéo video khuôn mặt gốc về máy.
+- Mã BTL-AI và checkpoint công khai đã được quản lý trực tiếp trong `external/BTL-AI`;
+gallery, ảnh/video và log cá nhân giữ riêng. [Phiên bản nguồn và cách cập nhật](CAP_NHAT_AI.md).

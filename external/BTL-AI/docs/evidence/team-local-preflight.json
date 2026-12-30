@@ -1,0 +1,15 @@
+{
+  "machine": "x86_64",
+  "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+  "python_compatible": true,
+  "device_model": null,
+  "l4t": null,
+  "camera_nodes": [],
+  "status": "PREFLIGHT_ONLY; NO_CAMERA_OPENED; NO_SPI_OR_MOTOR",
+  "required_next": [
+    "Confirm Jetson model/RAM/JetPack",
+    "Probe installed OpenCV DNN and FFmpeg on device",
+    "Benchmark actual source/read age and end-to-end pipeline",
+    "Supply teacher SPI protocol and pin mapping"
+  ]
+}

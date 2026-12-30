@@ -1,0 +1,190 @@
+{
+  "checks": {
+    "all_80_planned_ids_retained": true,
+    "retries": 0,
+    "full_frame_count": 12267,
+    "causal_prefix_and_final_replay": "PASS",
+    "historical_block_snapshots_checked": 20,
+    "historical_frame_prefix_hashes": "EXACT_MATCH",
+    "historical_trial_hashes": "MATCH_AFTER_LAST_ROW_DISTANCE_ANGLE_FORMAT_RECONSTRUCTION; numeric values unchanged",
+    "frozen_model_config_code_environment_fingerprint": "MATCH_AT_COMPLETION_BEFORE_REPORT_COMMIT",
+    "raw_csv_config_manifest_unchanged_during_audit": true,
+    "frozen_pilot_raw_hashes_unchanged": true,
+    "prepared_test_source_hashes": "MATCH",
+    "all_20_replay_trials_operator_confirmed_after_blocks": true,
+    "protocol_unverified_trial_ids": [
+      "T03_P01_018"
+    ],
+    "source_split_checks": "PASS_AT_PLANNING; source/session/content",
+    "raw_camera_media_saved": false,
+    "model_threshold_preprocessing_changed": false
+  },
+  "snapshots": [
+    {
+      "snapshot": "live_block_01_results.json",
+      "trial_prefix": 4,
+      "frame_prefix": 704,
+      "trial_hash": "MATCH_AFTER_LAST_ROW_NUMBER_FORMAT_RECONSTRUCTION",
+      "frame_hash": "EXACT_PREFIX_MATCH",
+      "status": "PASS"
+    },
+    {
+      "snapshot": "live_block_02_results.json",
+      "trial_prefix": 8,
+      "frame_prefix": 1412,
+      "trial_hash": "MATCH_AFTER_LAST_ROW_NUMBER_FORMAT_RECONSTRUCTION",
+      "frame_hash": "EXACT_PREFIX_MATCH",
+      "status": "PASS"
+    },
+    {
+      "snapshot": "live_block_03_results.json",
+      "trial_prefix": 12,
+      "frame_prefix": 2148,
+      "trial_hash": "MATCH_AFTER_LAST_ROW_NUMBER_FORMAT_RECONSTRUCTION",
+      "frame_hash": "EXACT_PREFIX_MATCH",
+      "status": "PASS"
+    },
+    {
+      "snapshot": "live_block_04_results.json",
+      "trial_prefix": 16,
+      "frame_prefix": 2817,
+      "trial_hash": "MATCH_AFTER_LAST_ROW_NUMBER_FORMAT_RECONSTRUCTION",
+      "frame_hash": "EXACT_PREFIX_MATCH",
+      "status": "PASS"
+    },
+    {
+      "snapshot": "live_block_05_results.json",
+      "trial_prefix": 20,
+      "frame_prefix": 3571,
+      "trial_hash": "MATCH_AFTER_LAST_ROW_NUMBER_FORMAT_RECONSTRUCTION",
+      "frame_hash": "EXACT_PREFIX_MATCH",
+      "status": "PASS"
+    },
+    {
+      "snapshot": "phone_photo_block_01_results.json",
+      "trial_prefix": 44,
+      "frame_prefix": 6979,
+      "trial_hash": "MATCH_AFTER_LAST_ROW_NUMBER_FORMAT_RECONSTRUCTION",
+      "frame_hash": "EXACT_PREFIX_MATCH",
+      "status": "PASS"
+    },
+    {
+      "snapshot": "phone_photo_block_02_results.json",
+      "trial_prefix": 48,
+      "frame_prefix": 7620,
+      "trial_hash": "MATCH_AFTER_LAST_ROW_NUMBER_FORMAT_RECONSTRUCTION",
+      "frame_hash": "EXACT_PREFIX_MATCH",
+      "status": "PASS"
+    },
+    {
+      "snapshot": "phone_photo_block_03_results.json",
+      "trial_prefix": 52,
+      "frame_prefix": 8258,
+      "trial_hash": "MATCH_AFTER_LAST_ROW_NUMBER_FORMAT_RECONSTRUCTION",
+      "frame_hash": "EXACT_PREFIX_MATCH",
+      "status": "PASS"
+    },
+    {
+      "snapshot": "phone_photo_block_04_results.json",
+      "trial_prefix": 56,
+      "frame_prefix": 8818,
+      "trial_hash": "MATCH_AFTER_LAST_ROW_NUMBER_FORMAT_RECONSTRUCTION",
+      "frame_hash": "EXACT_PREFIX_MATCH",
+      "status": "PASS"
+    },
+    {
+      "snapshot": "phone_photo_block_05_results.json",
+      "trial_prefix": 60,
+      "frame_prefix": 9435,
+      "trial_hash": "MATCH_AFTER_LAST_ROW_NUMBER_FORMAT_RECONSTRUCTION",
+      "frame_hash": "EXACT_PREFIX_MATCH",
+      "status": "PASS"
+    },
+    {
+      "snapshot": "print_block_01_results.json",
+      "trial_prefix": 24,
+      "frame_prefix": 4129,
+      "trial_hash": "MATCH_AFTER_LAST_ROW_NUMBER_FORMAT_RECONSTRUCTION",
+      "frame_hash": "EXACT_PREFIX_MATCH",
+      "status": "PASS"
+    },
+    {
+      "snapshot": "print_block_02_results.json",
+      "trial_prefix": 28,
+      "frame_prefix": 4692,
+      "trial_hash": "MATCH_AFTER_LAST_ROW_NUMBER_FORMAT_RECONSTRUCTION",
+      "frame_hash": "EXACT_PREFIX_MATCH",
+      "status": "PASS"
+    },
+    {
+      "snapshot": "print_block_03_results.json",
+      "trial_prefix": 32,
+      "frame_prefix": 5284,
+      "trial_hash": "MATCH_AFTER_LAST_ROW_NUMBER_FORMAT_RECONSTRUCTION",
+      "frame_hash": "EXACT_PREFIX_MATCH",
+      "status": "PASS"
+    },
+    {
+      "snapshot": "print_block_04_results.json",
+      "trial_prefix": 36,
+      "frame_prefix": 5840,
+      "trial_hash": "MATCH_AFTER_LAST_ROW_NUMBER_FORMAT_RECONSTRUCTION",
+      "frame_hash": "EXACT_PREFIX_MATCH",
+      "status": "PASS"
+    },
+    {
+      "snapshot": "print_block_05_results.json",
+      "trial_prefix": 40,
+      "frame_prefix": 6442,
+      "trial_hash": "MATCH_AFTER_LAST_ROW_NUMBER_FORMAT_RECONSTRUCTION",
+      "frame_hash": "EXACT_PREFIX_MATCH",
+      "status": "PASS"
+    },
+    {
+      "snapshot": "replay_block_01_results.json",
+      "trial_prefix": 64,
+      "frame_prefix": 10103,
+      "trial_hash": "MATCH_AFTER_LAST_ROW_NUMBER_FORMAT_RECONSTRUCTION",
+      "frame_hash": "EXACT_PREFIX_MATCH",
+      "status": "PASS"
+    },
+    {
+      "snapshot": "replay_block_02_results.json",
+      "trial_prefix": 68,
+      "frame_prefix": 10676,
+      "trial_hash": "MATCH_AFTER_LAST_ROW_NUMBER_FORMAT_RECONSTRUCTION",
+      "frame_hash": "EXACT_PREFIX_MATCH",
+      "status": "PASS"
+    },
+    {
+      "snapshot": "replay_block_03_results.json",
+      "trial_prefix": 72,
+      "frame_prefix": 11206,
+      "trial_hash": "MATCH_AFTER_LAST_ROW_NUMBER_FORMAT_RECONSTRUCTION",
+      "frame_hash": "EXACT_PREFIX_MATCH",
+      "status": "PASS"
+    },
+    {
+      "snapshot": "replay_block_04_results.json",
+      "trial_prefix": 76,
+      "frame_prefix": 11744,
+      "trial_hash": "MATCH_AFTER_LAST_ROW_NUMBER_FORMAT_RECONSTRUCTION",
+      "frame_hash": "EXACT_PREFIX_MATCH",
+      "status": "PASS"
+    },
+    {
+      "snapshot": "replay_block_05_results.json",
+      "trial_prefix": 80,
+      "frame_prefix": 12267,
+      "trial_hash": "MATCH_AFTER_LAST_ROW_NUMBER_FORMAT_RECONSTRUCTION",
+      "frame_hash": "EXACT_PREFIX_MATCH",
+      "status": "PASS"
+    }
+  ],
+  "input_sha256": {
+    "trials.csv": "d238fa99c8e7f8e66b9b5ac2d70a343a99f4ba760025f6d562ebf72e5982a1e2",
+    "frame_predictions.csv": "1db83ab4580b0d59dd74d36ecfb72f65861b82996805937d14bc3fc150181745",
+    "config.json": "da7f31aacb58cbd9dbfb36e6ffd0707ac7f7c95ce9f1a39561033112e88523f9",
+    "manifest.json": "ef6af02b88bc5ff34524f3166f729a4f3592de6fefd1a186dccaffea8111e1d7"
+  }
+}

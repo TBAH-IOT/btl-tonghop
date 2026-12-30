@@ -1,0 +1,33 @@
+# Bước 1: phát hiện nhiều mặt, chưa nhận dạng danh tính hoặc cấp quyền.
+stage: 1
+camera:
+  device: 0
+  backend: auto
+  width: 640
+  height: 480
+  fps: 30
+preview:
+  window_title: BTL AI - Multiple faces
+  mirror: true
+benchmark:
+  duration_seconds: 60
+  warmup_frames: 10
+logging:
+  directory: logs/private
+face_detector:
+  model_path: models/public_models/face_detection_yunet_2023mar.onnx
+  model_sha256: 8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4
+  score_threshold: 0.8
+  nms_threshold: 0.3
+  top_k: 5000
+  min_face_size: 48
+  min_blur_variance: 40
+  min_quality_score: 0.9
+tracker:
+  min_iou: 0.25
+  ambiguity_margin: 0.15
+  max_missing_ms: 500
+  # Chỉ phục hồi ID hiển thị khi mất detection ngắn và ghép hình học rõ ràng.
+  # continuity_epoch vẫn tăng khi mất dấu; không kế thừa xác thực theo ID.
+  reacquire_max_ms: 300
+  reacquire_min_iou: 0.5

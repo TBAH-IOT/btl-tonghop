@@ -1,0 +1,41 @@
+{
+  "enrollment_sessions": [
+    {
+      "session_id": "20261103T124418-enroll-235d9031",
+      "result": "interrupted",
+      "last_accepted_samples": 11,
+      "pose_counts": {
+        "LEFT": 0,
+        "CENTER": 10,
+        "RIGHT": 1
+      },
+      "duration_from_start_to_last_event_seconds": 9.200103,
+      "templates_saved": false,
+      "error_reason": "KeyboardInterrupt: ",
+      "all_events_locked_deny": true
+    },
+    {
+      "session_id": "20261103T124428-enroll-40fc26fa",
+      "result": "saved",
+      "last_accepted_samples": 30,
+      "pose_counts": {
+        "LEFT": 10,
+        "CENTER": 10,
+        "RIGHT": 10
+      },
+      "duration_from_start_to_last_event_seconds": 63.662213,
+      "templates_saved": true,
+      "error_reason": null,
+      "all_events_locked_deny": true
+    }
+  ],
+  "gallery_metadata": {
+    "member_template_counts": {
+      "member_001": 30
+    },
+    "model_sha256": "0ba9fbfa01b5270c96627c4ef784da859931e02f04419c829e83484087c34e79",
+    "file_permissions": "0o600",
+    "directory_permissions": "0o700"
+  },
+  "privacy": "Only counts and settings copied; no embeddings, crops or camera images included."
+}

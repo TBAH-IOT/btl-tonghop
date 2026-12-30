@@ -1,0 +1,40 @@
+test_one_slot_drops_backlog_and_never_reuses_consumed_frame (tests.unit.test_stream_sources.StreamSourceTest.test_one_slot_drops_backlog_and_never_reuses_consumed_frame) ... ok
+test_rtsp_invalid_uri_and_backend_failure (tests.unit.test_stream_sources.StreamSourceTest.test_rtsp_invalid_uri_and_backend_failure) ... ok
+test_rtsp_keeps_frame_contract_and_redacts_uri (tests.unit.test_stream_sources.StreamSourceTest.test_rtsp_keeps_frame_contract_and_redacts_uri) ... ok
+test_source_failure_never_returns_prior_slot (tests.unit.test_stream_sources.StreamSourceTest.test_source_failure_never_returns_prior_slot) ... ok
+test_stale_and_future_host_arrival_rejected (tests.unit.test_stream_sources.StreamSourceTest.test_stale_and_future_host_arrival_rejected) ... ok
+test_explicit_link_only_and_ambiguous_wrong_epoch_rejected (tests.unit.test_control_contracts.ControlContractsTest.test_explicit_link_only_and_ambiguous_wrong_epoch_rejected) ... ok
+test_missing_teacher_protocol_never_maps_command (tests.unit.test_control_contracts.ControlContractsTest.test_missing_teacher_protocol_never_maps_command) ... ok
+test_reviewed_fixture_mock_bytes_and_expiration (tests.unit.test_control_contracts.ControlContractsTest.test_reviewed_fixture_mock_bytes_and_expiration) ... ok
+test_stale_links_and_hand_without_pose_fail_closed (tests.unit.test_control_contracts.ControlContractsTest.test_stale_links_and_hand_without_pose_fail_closed) ... ok
+test_two_authorized_members_need_controller_choice_and_no_right_transfer (tests.unit.test_control_contracts.ControlContractsTest.test_two_authorized_members_need_controller_choice_and_no_right_transfer) ... ok
+test_auth_mode_uses_stage_four_without_recording_images (tests.unit.test_app_capture.AppCaptureTests.test_auth_mode_uses_stage_four_without_recording_images) ... ok
+test_default_cli_request_does_not_supply_a_capture_directory (tests.unit.test_app_capture.AppCaptureTests.test_default_cli_request_does_not_supply_a_capture_directory) ... ok
+test_explicit_cli_request_uses_private_session_directory (tests.unit.test_app_capture.AppCaptureTests.test_explicit_cli_request_uses_private_session_directory) ... ok
+test_invalid_capture_requests_do_not_initialize_camera_or_diagnostics (tests.unit.test_app_capture.AppCaptureTests.test_invalid_capture_requests_do_not_initialize_camera_or_diagnostics) ... ok
+test_backend_and_requested_properties_are_passed_to_capture (tests.unit.test_webcam.WebcamSourceTest.test_backend_and_requested_properties_are_passed_to_capture) ... ok
+test_clock_exception_releases (tests.unit.test_webcam.WebcamSourceTest.test_clock_exception_releases) ... ok
+test_constructor_is_lazy_and_validates_arguments (tests.unit.test_webcam.WebcamSourceTest.test_constructor_is_lazy_and_validates_arguments) ... ok
+test_context_reads_frames_with_monotonic_arrival_time_and_releases (tests.unit.test_webcam.WebcamSourceTest.test_context_reads_frames_with_monotonic_arrival_time_and_releases) ... ok
+test_context_releases_on_application_error (tests.unit.test_webcam.WebcamSourceTest.test_context_releases_on_application_error) ... ok
+test_duplicate_open_rejected_without_releasing_current_device (tests.unit.test_webcam.WebcamSourceTest.test_duplicate_open_rejected_without_releasing_current_device) ... ok
+test_explicit_reopen_resets_frame_sequence (tests.unit.test_webcam.WebcamSourceTest.test_explicit_reopen_resets_frame_sequence) ... ok
+test_factory_exception_is_wrapped_and_stays_closed (tests.unit.test_webcam.WebcamSourceTest.test_factory_exception_is_wrapped_and_stays_closed) ... ok
+test_failed_open_releases_and_stays_closed (tests.unit.test_webcam.WebcamSourceTest.test_failed_open_releases_and_stays_closed) ... ok
+test_failed_read_releases_and_requires_explicit_reopen (tests.unit.test_webcam.WebcamSourceTest.test_failed_read_releases_and_requires_explicit_reopen) ... ok
+test_frame_contract_is_frozen (tests.unit.test_webcam.WebcamSourceTest.test_frame_contract_is_frozen) ... ok
+test_info_separates_requests_from_driver_reports (tests.unit.test_webcam.WebcamSourceTest.test_info_separates_requests_from_driver_reports) ... ok
+test_invalid_clock_fails_closed (tests.unit.test_webcam.WebcamSourceTest.test_invalid_clock_fails_closed) ... ok
+test_invalid_image_shapes_and_types_fail_closed (tests.unit.test_webcam.WebcamSourceTest.test_invalid_image_shapes_and_types_fail_closed) ... ok
+test_keyboard_interrupt_during_read_releases_without_wrapping (tests.unit.test_webcam.WebcamSourceTest.test_keyboard_interrupt_during_read_releases_without_wrapping) ... ok
+test_keyboard_interrupt_during_setup_releases_without_wrapping (tests.unit.test_webcam.WebcamSourceTest.test_keyboard_interrupt_during_setup_releases_without_wrapping) ... ok
+test_open_probe_and_setup_exceptions_release (tests.unit.test_webcam.WebcamSourceTest.test_open_probe_and_setup_exceptions_release) ... ok
+test_read_before_open_does_not_implicitly_acquire (tests.unit.test_webcam.WebcamSourceTest.test_read_before_open_does_not_implicitly_acquire) ... ok
+test_read_failure_is_preserved_when_release_also_fails (tests.unit.test_webcam.WebcamSourceTest.test_read_failure_is_preserved_when_release_also_fails) ... ok
+test_release_exception_still_forgets_handle (tests.unit.test_webcam.WebcamSourceTest.test_release_exception_still_forgets_handle) ... ok
+test_timestamp_cannot_move_backwards (tests.unit.test_webcam.WebcamSourceTest.test_timestamp_cannot_move_backwards) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 0.228s
+
+OK

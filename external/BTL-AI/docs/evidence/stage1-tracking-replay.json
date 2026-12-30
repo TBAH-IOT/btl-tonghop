@@ -1,0 +1,32 @@
+{
+  "is_replay": true,
+  "source_log": "20261103T024217-bce3f50b.jsonl",
+  "face_frame_count": 1406,
+  "total_detections": 2712,
+  "logged_unique_visible_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "logged_unique_visible_id_count": 8,
+  "replay_unique_visible_ids": [
+    1,
+    2
+  ],
+  "replay_unique_visible_id_count": 2,
+  "reacquired_events": 6,
+  "max_observed_faces": 2,
+  "tracker_config": {
+    "min_iou": 0.25,
+    "ambiguity_margin": 0.15,
+    "max_missing_ms": 500,
+    "reacquire_max_ms": 300,
+    "reacquire_min_iou": 0.5
+  },
+  "interpretation": "Geometry replay only; no ground truth or detection/tracking accuracy measured. Track IDs do not establish identity, liveness or authorization."
+}

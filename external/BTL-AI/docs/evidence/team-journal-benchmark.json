@@ -1,0 +1,12 @@
+{
+  "scope": "LOCAL_SYNTHETIC_JOURNAL_IO_ONLY; NOT_CAMERA_OR_NANO",
+  "frames": 160,
+  "repeats": 3,
+  "writes": 480,
+  "p50_ms": 1.403817500090554,
+  "p95_ms": 2.8972869999961404,
+  "max_ms": 4.730196000082287,
+  "total_written_bytes": 83610825,
+  "max_snapshot_bytes": 346196,
+  "policy": "Retain atomic fsync snapshot unless measured I/O is a bottleneck on target; no durability change made"
+}

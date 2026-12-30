@@ -1,0 +1,67 @@
+# Stage 3: PAD/challenge scores require real validation; motor control stays LOCKED.
+stage: 3
+camera:
+  device: 0
+  backend: auto
+  width: 640
+  height: 480
+  fps: 30
+preview:
+  window_title: BTL AI - PAD and random challenge
+  mirror: true
+benchmark:
+  duration_seconds: 60
+  warmup_frames: 10
+logging:
+  directory: logs/private
+face_detector:
+  model_path: models/public_models/face_detection_yunet_2023mar.onnx
+  model_sha256: 8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4
+  score_threshold: 0.8
+  nms_threshold: 0.3
+  top_k: 5000
+  min_face_size: 48
+  min_blur_variance: 40
+  min_quality_score: 0.9
+tracker:
+  min_iou: 0.25
+  ambiguity_margin: 0.15
+  max_missing_ms: 500
+  reacquire_max_ms: 300
+  reacquire_min_iou: 0.5
+recognition:
+  model_path: models/public_models/face_recognition_sface_2021dec.onnx
+  model_sha256: 0ba9fbfa01b5270c96627c4ef784da859931e02f04419c829e83484087c34e79
+  database_path: data/processed/members.npz
+  allowed_member_ids:
+  - member_001
+  similarity_threshold: 0.5
+  match_margin: 0.05
+  stable_frames: 5
+  max_templates_per_member: 64
+enrollment:
+  samples_per_pose: 10
+  sample_interval_ms: 700
+  duplicate_cosine_threshold: 0.9995
+  min_subject_similarity: 0.55
+  yaw_threshold: 0.15
+  timeout_seconds: 180
+pad:
+  model_path: models/public_models/MiniFASNetV2.onnx
+  model_sha256: b32929adc2d9c34b9486f8c4c7bc97c1b69bc0ea9befefc380e4faae4e463907
+  crop_scale: 2.7
+  min_crop_scale: 2.0
+  live_threshold: 0.9
+  spoof_threshold: 0.2
+  stable_frames: 3
+challenge:
+  turns: 3
+  turn_threshold: 0.15
+  center_threshold: 0.07
+  hold_frames: 3
+  hold_ms: 250
+  step_timeout_ms: 6000
+  session_timeout_ms: 35000
+  max_observation_gap_ms: 500
+  valid_for_ms: 10000
+  retry_cooldown_ms: 2000

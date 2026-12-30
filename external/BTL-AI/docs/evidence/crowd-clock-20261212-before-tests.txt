@@ -1,0 +1,26 @@
+test_42ms_inference_delay_cannot_make_a_real_passed_challenge_invalid (tests.integration.test_challenge_deadline.ChallengeDeadlineTests.test_42ms_inference_delay_cannot_make_a_real_passed_challenge_invalid) ... FAIL
+test_deadline_does_not_slide_with_variable_processing_delay (tests.integration.test_challenge_deadline.ChallengeDeadlineTests.test_deadline_does_not_slide_with_variable_processing_delay) ... FAIL
+test_policy_still_rejects_an_inflated_deadline (tests.integration.test_challenge_deadline.ChallengeDeadlineTests.test_policy_still_rejects_an_inflated_deadline) ... ok
+test_source_validity_expires_during_inference_without_crashing_or_granting (tests.integration.test_challenge_deadline.ChallengeDeadlineTests.test_source_validity_expires_during_inference_without_crashing_or_granting) ... ok
+test_spoof_after_pass_keeps_veto_and_revokes_permission (tests.integration.test_challenge_deadline.ChallengeDeadlineTests.test_spoof_after_pass_keeps_veto_and_revokes_permission) ... ok
+
+======================================================================
+FAIL: test_42ms_inference_delay_cannot_make_a_real_passed_challenge_invalid (tests.integration.test_challenge_deadline.ChallengeDeadlineTests.test_42ms_inference_delay_cannot_make_a_real_passed_challenge_invalid)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/xuan-huan/Downloads/HUST- ARTIFICIAL INTELLIGENT/BTL-AI/tests/integration/test_challenge_deadline.py", line 56, in test_42ms_inference_delay_cannot_make_a_real_passed_challenge_invalid
+    self.assertEqual(analysis.liveness[0].valid_until_ms, frame.timestamp_ms + self.config.challenge.valid_for_ms)
+AssertionError: 12842 != 12800
+
+======================================================================
+FAIL: test_deadline_does_not_slide_with_variable_processing_delay (tests.integration.test_challenge_deadline.ChallengeDeadlineTests.test_deadline_does_not_slide_with_variable_processing_delay)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/xuan-huan/Downloads/HUST- ARTIFICIAL INTELLIGENT/BTL-AI/tests/integration/test_challenge_deadline.py", line 69, in test_deadline_does_not_slide_with_variable_processing_delay
+    self.assertLessEqual(deadline, frame.timestamp_ms + self.config.challenge.valid_for_ms)
+AssertionError: 12842 not less than or equal to 12800
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.179s
+
+FAILED (failures=2)

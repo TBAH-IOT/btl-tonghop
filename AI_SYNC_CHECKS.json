@@ -1,0 +1,20 @@
+{
+  "scope": "SOFTWARE_SYNC_NOT_NEW_CAMERA_OR_JETSON_BENCHMARK",
+  "source_commit": "f1cbe778869e669158796e29e32ca607bbc386dc",
+  "face_project_unittest": {
+    "passed": 738,
+    "command": "python -m unittest discover -s tests -q",
+    "seconds": 15.018
+  },
+  "combined_project_pytest": {
+    "passed": 81,
+    "command": "python -m pytest -q",
+    "summary": "81 passed in 2.78s"
+  },
+  "code_file_hashes_match_upstream": true,
+  "files": 398,
+  "protected_group_runtime_modified": false,
+  "runtime_models_thresholds_spi_mapping_changed": false,
+  "hardware_commands_emitted": 0,
+  "local_gallery_needed_for_face_auth": true
+}

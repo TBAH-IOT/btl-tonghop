@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-10",
+  "run_id": "pad_test_20261210T080254_5c124bd3",
+  "status": "POST_HOC_BINARY_ONLY_VIEW",
+  "scope": "Trial-level presentation filter; not a new dataset, experiment, model improvement or independent quality screen",
+  "filter": {
+    "unit": "trial",
+    "include_if": "final_decision in ('LIVE', 'SPOOF')",
+    "ground_truth_used_for_selection": false,
+    "selection_after_outcomes_observed": true,
+    "frame_rows_inside_selected_trials_filtered": false
+  },
+  "counts": {
+    "source_attempts": 80,
+    "included": 74,
+    "excluded": 6,
+    "source_coverage_percent": 92.5,
+    "included_final_decisions": {
+      "LIVE": 19,
+      "SPOOF": 55
+    },
+    "excluded_final_decisions": {
+      "UNKNOWN": 6
+    }
+  },
+  "groups": [
+    {
+      "attack_type": "NONE",
+      "source_attempts": 20,
+      "included": 19,
+      "excluded": 1,
+      "final_decisions": {
+        "LIVE": 19
+      }
+    },
+    {
+      "attack_type": "PRINT",
+      "source_attempts": 20,
+      "included": 17,
+      "excluded": 3,
+      "final_decisions": {
+        "SPOOF": 17
+      }
+    },
+    {
+      "attack_type": "PHONE_PHOTO",
+      "source_attempts": 20,
+      "included": 19,
+      "excluded": 1,
+      "final_decisions": {
+        "SPOOF": 19
+      }
+    },
+    {
+      "attack_type": "REPLAY_VIDEO",
+      "source_attempts": 20,
+      "included": 19,
+      "excluded": 1,
+      "final_decisions": {
+        "SPOOF": 19
+      }
+    }
+  ],
+  "included_trial_ids": [
+    "T01_P01_001",
+    "T01_P01_002",
+    "T01_P01_003",
+    "T01_P01_004",
+    "T01_P01_005",
+    "T01_P01_006",
+    "T01_P01_007",
+    "T01_P01_008",
+    "T01_P01_009",
+    "T01_P01_010",
+    "T01_P01_011",
+    "T01_P01_012",
+    "T01_P01_014",
+    "T01_P01_015",
+    "T01_P01_016",
+    "T01_P01_017",
+    "T01_P01_018",
+    "T01_P01_019",
+    "T01_P01_020",
+    "T02_P01_002",
+    "T02_P01_003",
+    "T02_P01_004",
+    "T02_P01_005",
+    "T02_P01_007",
+    "T02_P01_009",
+    "T02_P01_010",
+    "T02_P01_011",
+    "T02_P01_012",
+    "T02_P01_013",
+    "T02_P01_014",
+    "T02_P01_015",
+    "T02_P01_016",
+    "T02_P01_017",
+    "T02_P01_018",
+    "T02_P01_019",
+    "T02_P01_020",
+    "T03_P01_001",
+    "T03_P01_002",
+    "T03_P01_003",
+    "T03_P01_004",
+    "T03_P01_005",
+    "T03_P01_006",
+    "T03_P01_007",
+    "T03_P01_008",
+    "T03_P01_009",
+    "T03_P01_010",
+    "T03_P01_011",
+    "T03_P01_012",
+    "T03_P01_013",
+    "T03_P01_014",
+    "T03_P01_015",
+    "T03_P01_016",
+    "T03_P01_017",
+    "T03_P01_019",
+    "T03_P01_020",
+    "T04_P01_002",
+    "T04_P01_003",
+    "T04_P01_004",
+    "T04_P01_005",
+    "T04_P01_006",
+    "T04_P01_007",
+    "T04_P01_008",
+    "T04_P01_009",
+    "T04_P01_010",
+    "T04_P01_011",
+    "T04_P01_012",
+    "T04_P01_013",
+    "T04_P01_014",
+    "T04_P01_015",
+    "T04_P01_016",
+    "T04_P01_017",
+    "T04_P01_018",
+    "T04_P01_019",
+    "T04_P01_020"
+  ],
+  "excluded_trials": [
+    {
+      "trial_id": "T01_P01_013",
+      "ground_truth": "LIVE",
+      "attack_type": "NONE",
+      "final_decision": "UNKNOWN",
+      "frames": 199,
+      "scored_frames": 39,
+      "raw_reasons": {
+        "INSUFFICIENT_CONTEXT": 160,
+        "LIVE_THRESHOLD_MET": 39
+      },
+      "quality_reasons": {},
+      "final_reason": "INSUFFICIENT_CONTEXT"
+    },
+    {
+      "trial_id": "T02_P01_001",
+      "ground_truth": "SPOOF",
+      "attack_type": "PRINT",
+      "final_decision": "UNKNOWN",
+      "frames": 152,
+      "scored_frames": 0,
+      "raw_reasons": {
+        "LOW_QUALITY": 152
+      },
+      "quality_reasons": {
+        "BLUR": 152,
+        "LOW_CONFIDENCE": 1
+      },
+      "final_reason": "LOW_QUALITY"
+    },
+    {
+      "trial_id": "T02_P01_006",
+      "ground_truth": "SPOOF",
+      "attack_type": "PRINT",
+      "final_decision": "UNKNOWN",
+      "frames": 133,
+      "scored_frames": 0,
+      "raw_reasons": {
+        "LOW_QUALITY": 133
+      },
+      "quality_reasons": {
+        "SMALL_FACE": 132,
+        "BLUR": 75,
+        "LOW_CONFIDENCE": 4
+      },
+      "final_reason": "LOW_QUALITY"
+    },
+    {
+      "trial_id": "T02_P01_008",
+      "ground_truth": "SPOOF",
+      "attack_type": "PRINT",
+      "final_decision": "UNKNOWN",
+      "frames": 146,
+      "scored_frames": 0,
+      "raw_reasons": {
+        "LOW_QUALITY": 146
+      },
+      "quality_reasons": {
+        "BLUR": 13,
+        "SMALL_FACE": 144,
+        "LOW_CONFIDENCE": 6
+      },
+      "final_reason": "LOW_QUALITY"
+    },
+    {
+      "trial_id": "T03_P01_018",
+      "ground_truth": "SPOOF",
+      "attack_type": "PHONE_PHOTO",
+      "final_decision": "UNKNOWN",
+      "frames": 127,
+      "scored_frames": 125,
+      "raw_reasons": {
+        "SPOOF_THRESHOLD_MET": 125,
+        "MULTI_FACE": 1,
+        "LOW_QUALITY": 1
+      },
+      "quality_reasons": {
+        "LOW_CONFIDENCE": 1
+      },
+      "final_reason": "MULTI_FACE_CONTAMINATION"
+    },
+    {
+      "trial_id": "T04_P01_001",
+      "ground_truth": "SPOOF",
+      "attack_type": "REPLAY_VIDEO",
+      "final_decision": "UNKNOWN",
+      "frames": 130,
+      "scored_frames": 2,
+      "raw_reasons": {
+        "NO_FACE": 48,
+        "LOW_QUALITY": 80,
+        "SPOOF_THRESHOLD_MET": 2
+      },
+      "quality_reasons": {
+        "SMALL_FACE": 80,
+        "LOW_CONFIDENCE": 5
+      },
+      "final_reason": "LOW_QUALITY"
+    }
+  ],
+  "binary_metrics": {
+    "apcer_print_percent": 0.0,
+    "apcer_phone_photo_percent": 0.0,
+    "apcer_replay_video_percent": 0.0,
+    "bpcer_percent": 0.0,
+    "apcer_worst_percent": 0.0,
+    "apcer_mean_3_percent": 0.0,
+    "acer_report_percent": 0.0,
+    "precision_spoof_percent": 100.0,
+    "recall_spoof_percent": 100.0,
+    "f1_spoof_percent": 100.0,
+    "accuracy_binary_percent": 100.0
+  },
+  "binary_denominators": {
+    "apcer_print_percent": {
+      "numerator": 0,
+      "denominator": 17
+    },
+    "apcer_phone_photo_percent": {
+      "numerator": 0,
+      "denominator": 19
+    },
+    "apcer_replay_video_percent": {
+      "numerator": 0,
+      "denominator": 19
+    },
+    "bpcer_percent": {
+      "numerator": 0,
+      "denominator": 19
+    },
+    "precision_spoof_percent": {
+      "numerator": 55,
+      "denominator": 55
+    },
+    "recall_spoof_percent": {
+      "numerator": 55,
+      "denominator": 55
+    },
+    "f1_spoof_percent": {
+      "numerator": 110,
+      "denominator": 110
+    },
+    "accuracy_binary_percent": {
+      "numerator": 74,
+      "denominator": 74
+    }
+  },
+  "confusion_matrix": {
+    "positive": "SPOOF",
+    "TP": 55,
+    "FN": 0,
+    "FP": 0,
+    "TN": 19,
+    "included_binary_trials": 74,
+    "excluded_nonresponses": 0,
+    "source_excluded_nonresponses": 6
+  },
+  "source_operational_nonresponse": {
+    "scope": "All original 80 attempts; rates do not become zero by filtering",
+    "apnrr_percent": 8.333333333333334,
+    "apnrr_counts": {
+      "numerator": 5,
+      "denominator": 60
+    },
+    "bpnrr_percent": 5.0,
+    "bpnrr_counts": {
+      "numerator": 1,
+      "denominator": 20
+    },
+    "overall_percent": 7.5,
+    "overall_counts": {
+      "numerator": 6,
+      "denominator": 80
+    }
+  },
+  "source_provenance": {
+    "full_summary": "pad-solo-test-20261210-summary.json",
+    "full_summary_sha256": "d40a5a141c86da72b68f27b716855f23b98de3f5bebff6aa43f1decb36521ded",
+    "measurement_commit": "e856e18bb1790b4543ec62f9447ec39a605a5ef8",
+    "fingerprint_sha256": "2e7925703b90236e68e11f0f329f896c77909133a6a1551df897713447eaa99a",
+    "manifest_sha256": "022e4e17bedf4e9a9a1ab4ab9da82460f236d668255dc71946260320897515ed",
+    "trials_sha256": "d238fa99c8e7f8e66b9b5ac2d70a343a99f4ba760025f6d562ebf72e5982a1e2",
+    "frames_sha256": "1db83ab4580b0d59dd74d36ecfb72f65861b82996805937d14bc3fc150181745",
+    "config_sha256": "3d9224d605d402e328b973501c8a3bbd10aede69affd6d1ff005eb2b331a9ec6",
+    "models": {
+      "face_detector": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+      "pad": "b32929adc2d9c34b9486f8c4c7bc97c1b69bc0ea9befefc380e4faae4e463907"
+    },
+    "profile": "temporal_negative_latch",
+    "optimization_sha256": "f952033d065ee65ca8ae808dff3008d568ccf3211a184dd74d34875be567a7c2",
+    "live_threshold": 0.9,
+    "spoof_threshold": 0.2
+  },
+  "private_exports": {
+    "directory_relative_to_run": "binary_only",
+    "trials.csv": {
+      "rows": 74,
+      "sha256": "7b2f7b944ed2c7da7a5c8d1ac4d623021bb964a255bdcea2d4e41b5d6dd00f3c"
+    },
+    "excluded_trials.csv": {
+      "rows": 6,
+      "sha256": "47ce11e356b87093f4ab921d2450099f78a0f6f4ea6757d9b85ff2376ae08e19"
+    }
+  },
+  "checks": {
+    "counts_and_exact_excluded_ids_verified": true,
+    "partitions_disjoint_and_cover_all_source_trials": true,
+    "csv_export_values_and_columns_unchanged": true,
+    "source_trial_frame_config_manifest_and_runtime_yaml_hashes_unchanged": true,
+    "ground_truth_and_predictions_not_relabelled": true
+  },
+  "limits": [
+    "74/74 binary accuracy is conditional on classification; not accuracy on all 80 attempts.",
+    "Six nonresponses remain in source evidence and operational rates.",
+    "No independent glare/exposure measurement; causes cannot all be assigned to bright lighting.",
+    "One excluded trial has unresolved multi-face contamination; exclusions are not all low image quality.",
+    "No model, checkpoint, threshold, preprocessing or temporal policy change."
+  ]
+}

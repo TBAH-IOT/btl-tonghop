@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "run_id": "pad_pilot_20261104T051328_61b1ed77",
+  "trial_id": "T01_P01_001",
+  "ground_truth": "LIVE",
+  "scope": "One recorded presentation, not independent frame accuracy",
+  "frame_count": 143,
+  "scored_frames": 143,
+  "raw_labels": {
+    "LIVE": 40,
+    "SPOOF": 27,
+    "UNKNOWN": 76,
+    "NO_FACE": 0,
+    "ERROR": 0
+  },
+  "raw_reasons": {
+    "INCONCLUSIVE_SCORE": 76,
+    "SPOOF_THRESHOLD_MET": 27,
+    "LIVE_THRESHOLD_MET": 40
+  },
+  "low_quality_frames": 0,
+  "insufficient_context_frames": 0,
+  "temporal_labels": {
+    "UNKNOWN": 143
+  },
+  "temporal_reasons": {
+    "INCONCLUSIVE_SCORE": 60,
+    "SPOOF_STABILIZING": 11,
+    "CONFLICTING_PAD_EVIDENCE": 72
+  },
+  "first_spoof_veto": {
+    "frame_idx": 21,
+    "arrival_ms": 11894369.0,
+    "decision_ms": 11894401,
+    "score": 0.11037102681344314,
+    "elapsed_arrival_ms": 1225.0,
+    "condition": "Single trusted current quality-gated score <= spoof_threshold; no duration requirement"
+  },
+  "first_raw_live_frame": 71,
+  "negative_latch_ever": false,
+  "final": {
+    "status": "UNKNOWN",
+    "reason": "CONFLICTING_PAD_EVIDENCE",
+    "ever_accepted_live": false,
+    "current_live_allowed": false,
+    "stable_live_frames": 0,
+    "stable_spoof_frames": 0,
+    "spoof_veto": true,
+    "valid_until_ms": null
+  },
+  "negative_bursts": [
+    {
+      "start_frame": 21,
+      "end_frame": 21,
+      "frames": 1,
+      "decision_span_ms": 0,
+      "arrival_span_ms": 0.0,
+      "first_confirmable_frame": null
+    },
+    {
+      "start_frame": 24,
+      "end_frame": 24,
+      "frames": 1,
+      "decision_span_ms": 0,
+      "arrival_span_ms": 0.0,
+      "first_confirmable_frame": null
+    },
+    {
+      "start_frame": 30,
+      "end_frame": 30,
+      "frames": 1,
+      "decision_span_ms": 0,
+      "arrival_span_ms": 0.0,
+      "first_confirmable_frame": null
+    },
+    {
+      "start_frame": 34,
+      "end_frame": 37,
+      "frames": 4,
+      "decision_span_ms": 161,
+      "arrival_span_ms": 161.0,
+      "first_confirmable_frame": null
+    },
+    {
+      "start_frame": 40,
+      "end_frame": 40,
+      "frames": 1,
+      "decision_span_ms": 0,
+      "arrival_span_ms": 0.0,
+      "first_confirmable_frame": null
+    },
+    {
+      "start_frame": 45,
+      "end_frame": 45,
+      "frames": 1,
+      "decision_span_ms": 0,
+      "arrival_span_ms": 0.0,
+      "first_confirmable_frame": null
+    },
+    {
+      "start_frame": 48,
+      "end_frame": 48,
+      "frames": 1,
+      "decision_span_ms": 0,
+      "arrival_span_ms": 0.0,
+      "first_confirmable_frame": null
+    },
+    {
+      "start_frame": 62,
+      "end_frame": 62,
+      "frames": 1,
+      "decision_span_ms": 0,
+      "arrival_span_ms": 0.0,
+      "first_confirmable_frame": null
+    },
+    {
+      "start_frame": 123,
+      "end_frame": 127,
+      "frames": 5,
+      "decision_span_ms": 232,
+      "arrival_span_ms": 230.0,
+      "first_confirmable_frame": null
+    },
+    {
+      "start_frame": 129,
+      "end_frame": 131,
+      "frames": 3,
+      "decision_span_ms": 114,
+      "arrival_span_ms": 113.0,
+      "first_confirmable_frame": null
+    },
+    {
+      "start_frame": 134,
+      "end_frame": 140,
+      "frames": 7,
+      "decision_span_ms": 336,
+      "arrival_span_ms": 332.0,
+      "first_confirmable_frame": 139
+    },
+    {
+      "start_frame": 142,
+      "end_frame": 142,
+      "frames": 1,
+      "decision_span_ms": 0,
+      "arrival_span_ms": 0.0,
+      "first_confirmable_frame": null
+    }
+  ],
+  "confirmed_bursts_before_first_live": [],
+  "quality_states": {
+    "GOOD": 143
+  },
+  "context_states": {
+    "AVAILABLE": 143
+  },
+  "tracking_states": {
+    "ACTIVE": 143
+  },
+  "confidence": {
+    "minimum": 0.9285954833030701,
+    "maximum": 0.9385724067687988
+  },
+  "blur_variance": {
+    "minimum": 113.9443535037695,
+    "maximum": 148.95005006055382
+  },
+  "face_width_pixels": {
+    "minimum": 146.53021240234375,
+    "maximum": 171.35203552246094
+  },
+  "face_height_pixels": {
+    "minimum": 201.41427612304688,
+    "maximum": 232.45401000976562
+  },
+  "effective_crop_scale": {
+    "minimum": 2.0649245843504045,
+    "maximum": 2.3882642242598555
+  },
+  "frame_age_ms": {
+    "minimum": 21,
+    "maximum": 39
+  },
+  "timing": {
+    "inference_ms": {
+      "samples": 143,
+      "mean": 2.9865121468901634,
+      "p50": 2.832821999618318,
+      "p95": 3.7450764006280233,
+      "p99": 5.060328120125635
+    },
+    "pipeline_ms": {
+      "samples": 143,
+      "mean": 26.45911791610574,
+      "p50": 25.78283600087161,
+      "p95": 32.20819160069368,
+      "p99": 35.371244741036215
+    },
+    "decision_ms": {
+      "samples": 143,
+      "mean": 0.4404072028496653,
+      "p50": 0.4439870008354774,
+      "p95": 0.5001862993594841,
+      "p99": 0.5327656801091508
+    },
+    "measured_seconds": "8.040122241998688",
+    "avg_fps": 17.785799232382285,
+    "first_live_acceptance_ms": null
+  },
+  "parameters": {
+    "min_live_frames": 3,
+    "min_live_ms": 250,
+    "min_spoof_frames": 3,
+    "min_spoof_ms": 250,
+    "window_ms": 1000,
+    "max_gap_ms": 500,
+    "spoof_hold_ms": 500,
+    "hold_spoof": true,
+    "keep_scored_gray": true,
+    "final_negative_latch": true
+  },
+  "input_sha256": {
+    "config.json": "f75bba740a0d3c155898d05355b7effcf9aaa5103df4ec5427494561db847693",
+    "manifest.json": "2ddbcd64b73e4fb20fce476a83517ea186811833018dec3762cc4f85268e5934",
+    "trials.csv": "143904a4de45adeb453d4366e44838bdbc9630f259b1279e37a9afa1a200d01f",
+    "frame_predictions.csv": "18d262495994a4f07c3385693715a1e0c5f279af33af3c9082d5b0f81685cab8"
+  },
+  "provenance": {
+    "source_commit": "90fac9bbe4c7888099c4cfae44feeb45d7aba011",
+    "source_fingerprint_sha256": "78e8ed652467e1da914007e3b7d4ab2616e688c7691147dd8cf3e3507f7158d0",
+    "analysis_source_sha256": "2d7ed0327603107e750b39c4b4b6be9bc314b5d5d07d817cc0f576a01b0cdd7b",
+    "temporal_source_sha256": "cb74ccc55c3ea7f9ea5fe2878909fb261f9b1183e23548b836896138556f784f"
+  },
+  "limits": [
+    "No raw pixels retained: lighting, glare and 80x80 image appearance cannot be verified.",
+    "GOOD quality and available context do not prove the PAD model is correct.",
+    "A transient LIVE in any counterfactual must be retained even if the final becomes UNKNOWN."
+  ]
+}

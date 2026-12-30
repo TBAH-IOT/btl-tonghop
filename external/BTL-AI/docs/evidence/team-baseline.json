@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-09",
+  "baseline_commit": "deaa9379a664d087059898e14dcb4042f8b100e3",
+  "working_tree_initial": "clean",
+  "config_sha256": {
+    "config/faces.yaml": "82069f822259bd39c959b05de2a92ab2587eb54458efccb671022cb2778b3716",
+    "config/liveness.yaml": "3d9224d605d402e328b973501c8a3bbd10aede69affd6d1ff005eb2b331a9ec6",
+    "config/members.yaml": "48306db34c03c77a6c857865b17fba61393bf60c0a0f6bc9f8d857aa74754111",
+    "config/teacher_protocol.yaml": "fa3a2076b60f9f6a567e55363bb75e8562545feb56689f44907d380f6e337d2e",
+    "config/laptop.yaml": "ad38f758f559183674e1ef16189138e865d878ac270a6675e87c42d56920e946",
+    "config/auth.yaml": "0be1340ef9dc7e6b777cf1f78b09d1a57612425502dcb9679b037cc4953fcda8",
+    "config/pad_optimization.yaml": "f952033d065ee65ca8ae808dff3008d568ccf3211a184dd74d34875be567a7c2"
+  },
+  "models": {
+    "models/public_models/face_recognition_sface_2021dec.onnx": "0ba9fbfa01b5270c96627c4ef784da859931e02f04419c829e83484087c34e79",
+    "models/public_models/MiniFASNetV2.onnx": "b32929adc2d9c34b9486f8c4c7bc97c1b69bc0ea9befefc380e4faae4e463907",
+    "models/public_models/face_detection_yunet_2023mar.onnx": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4"
+  },
+  "source_sha256": {
+    "src/__init__.py": "3d9213ea14b5cd6ca6e4059d13eed5deb8ebdd1fb2b367eab5840fdb28cc8493",
+    "src/session.py": "79f7fa3e1f3a15e1f12a2057a3dc6db2e739a6aef0feb4047d479317a7b56158",
+    "src/diagnostics.py": "6da62c510b26fa55ebf941c1e637411b40e51b3ec09ceddfc800d74f81d3f789",
+    "src/config.py": "cb42b34a48873218ed74a742da9edb68b73fe2ee104474164d5689a9361950b1",
+    "src/event_log.py": "7c61c0966f44ce38f46c6e4e18ce6d83ddedadf9f152439705fd12bb1d5c38d7",
+    "src/app.py": "87be613401de055f9111fc9f2620f5fed42e3705c49383c6de0a4067756d5bc3",
+    "src/private_capture.py": "725756a70629a2a08a1bebc758d79f3689ba664fe1619515ff713b13e14f8c39",
+    "src/ui/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/ui/overlay.py": "f2683820890e88a3adedb11998b9006291847ddcb88e2c4a33dc125eb4f3c442",
+    "src/core/__init__.py": "0eaaa66414c7f4f7d58c43f65913ced6b267282b938cc13699502311a9479488",
+    "src/core/types.py": "b0b68b7291901bb0d284d20a5ac73fb3f8a4da7d8c1f1e5fb949878bd9ab3cc2",
+    "src/vision/temporal_decision.py": "17dc73b68384b836b6132b248a8c8653f0123ce29bc418582d3e2a85eecb0246",
+    "src/vision/confirmed_temporal.py": "c35a45372b4bc0ee6c04fde4dfbadee61cadd3329a752e02457167470c33ad2c",
+    "src/vision/adaptive_quality.py": "ecc396b08fa288bbc86f25456d93b7a26f78a9f4b9564876a57a9efca3efb738",
+    "src/vision/pipeline.py": "8b2e85ea2858f81faf5a75667ee454847ef04551fa47a85730840251e77a1fc4",
+    "src/vision/active_challenge.py": "8d424ebdd8af389d2ae3919ccf3e94af4ff6d1159690444e166311ac6a2d94bf",
+    "src/vision/enrollment.py": "333cd70b811243a35648fd89c6dd5e3d2b1944f70999ce50b397580d25d45def",
+    "src/vision/__init__.py": "d50d1a52c604cba41efc9c464c8e4bb2b04a62b316c4e92fd4b186c83bcd80d1",
+    "src/vision/face_detector.py": "8d4326d35ef5350c1a6f24462ae85348a89be4381185420708b3dde37e5d6fd1",
+    "src/vision/passive_pad.py": "918ec8d76b4329c5c0dd1db79ff778bed7f5955ebbf3954e0c97316a53ed5546",
+    "src/vision/tracker.py": "70920e533e0ac153f051ad4b63e2e1b7399e23c376703da7c5748da07cb2a066",
+    "src/vision/liveness.py": "1f901d199ef4e7032c86e06b1fbd99ead566fde2b288a1b142f2eb79201c8954",
+    "src/vision/face_recognizer.py": "da06643ce63d6eae97d62f30865d5c49297494e454c8864a9f263a7e58e540d9",
+    "src/auth/__init__.py": "08bc707ad133c8296036465608e33c6bc1cf34c5e4c2e16941193968563986c2",
+    "src/auth/policy.py": "7c02323746d3c6d29803200d0d720213f86ec0e0f4fcdc521a5dd95940b3e1c0",
+    "src/camera/__init__.py": "46123bbc8d37b1116ff1bdee0dce674765734cab07bb1ed36ac8d8c1383ea874",
+    "src/camera/webcam.py": "67c66a7e608b30fad744dfac8f4f6c027c6c393e9766e69613ba480749f22033",
+    "src/camera/base.py": "c55933dab3225dd9d2e9db8948f73fdaa22c764a407f115f9774937da4780dff",
+    "evaluation/pad_protocol.py": "270695da7947aebe0e9b1c237db2306e5eea0aa89233e1af77ed39861d064e2e",
+    "evaluation/pad_confirmation_ablation.py": "fdb01759fe89dd5a28c15b9a6d83168425c86c2bbcda46cb6f0faf9919b9f0b5",
+    "evaluation/__init__.py": "28c415f3d0205d3808b4fdb042d3418c7907157fef22ec1fbbd45ab3c448548e",
+    "evaluation/cli.py": "715352bf2c59d63381fb4c90f29e9e349f2317cb4a2c1bc5bdb8ba4f80d458e2",
+    "evaluation/pad_score_audit.py": "cd39e661fe1da22e9b8db0f02d6f466def674340d1789271d2154905d93c4df3",
+    "evaluation/pad_report.py": "80e589385f94f7a2f7b08a791a4732d7e6dacc525e953d7929ff978c3c91b29f",
+    "evaluation/pad_trial_diagnosis.py": "2d7ed0327603107e750b39c4b4b6be9bc314b5d5d07d817cc0f576a01b0cdd7b",
+    "evaluation/pad_audit_cli.py": "d1178b56727107496eaf4694e2011a5c322732c7f87f8415601d538defdcae2d",
+    "evaluation/pad_metrics.py": "1bbccf6396be68861750477769e14c991aecb7acea59146a7aa02c5cba43d92e",
+    "evaluation/pad_settings.py": "fda4bc3087c046c8b086c886058bc09f66afb2653e2b9b970e29a659f1bcc522",
+    "evaluation/pad_crop_capture.py": "a13b461d937639d3a122c813e67f9b506ce2a4429b55b40e1396f7471734699e",
+    "evaluation/pad_runner.py": "9143a78bd3c29bbd1ed466a16ba15bf0bca8f4b2692f500d9f0b78c0f0be5d84",
+    "evaluation/pad_distance_audit.py": "d25464f2fca33eb18434442b52f0d134eca7b3000b4435ec9e47dd29e60a3db9",
+    "evaluation/pad_ablation.py": "8be03e7d3961c62b2fb642010d0e45f7ee854c50b4d1041c44c9ba1e156594d3"
+  },
+  "history_sha256": {
+    "reports/pad_distance_audit_1/manifest.json": "70aa982f4403eac22e5961cacae420d4200dab3cd9c5d6d3a5773a5145cba631",
+    "reports/pad_distance_audit_1/frame_predictions.csv": "8125337d5ca767ce54f48d1086b21014bc92b74000b2dd93a32f363b9ccd1186",
+    "reports/pad_distance_audit_1/config.json": "0ef59230551243a13eb0fd6dbb86ed66aa3aa531c12c5b6a62008c1b6712c881",
+    "reports/pad_distance_audit_1/trials.csv": "c92093b26ad680e68ef2f46bda396908b169706129d54db4adf4cc51b0386bf9",
+    "reports/pad_temporal_validation_1/manifest.json": "2ddbcd64b73e4fb20fce476a83517ea186811833018dec3762cc4f85268e5934",
+    "reports/pad_temporal_validation_1/frame_predictions.csv": "18d262495994a4f07c3385693715a1e0c5f279af33af3c9082d5b0f81685cab8",
+    "reports/pad_temporal_validation_1/config.json": "f75bba740a0d3c155898d05355b7effcf9aaa5103df4ec5427494561db847693",
+    "reports/pad_temporal_validation_1/trials.csv": "143904a4de45adeb453d4366e44838bdbc9630f259b1279e37a9afa1a200d01f",
+    "reports/pad_pilot/manifest.json": "0e3a1f1167abda2222307d485485a5688eb0be295ba1c2db4fb6c38086ca1ce3",
+    "reports/pad_pilot/frame_predictions.csv": "a80c2b8c1f9bdb2b2fab9203a561976c580cc81a7e2215d12f15c7c6c17ddbf1",
+    "reports/pad_pilot/config.json": "0737023a39cc506138d0784e9d8990430ac89822f3495494d8a126389728a577",
+    "reports/pad_pilot/trials.csv": "aa8d85e277a7b0ae4dec56411403edf684f4a16df1558b6ad30bd2f0130b243f",
+    "reports/pad_pilot_2/manifest.json": "b450fdc6a3bedfe058416df13a2769709b6a4c38b2de984fd10c7c3d6bf24eaa",
+    "reports/pad_pilot_2/frame_predictions.csv": "c81df639a2b44a4c5c9fd106b0830ae6037012aa326ab9bdbf9943f3eecc6e6c",
+    "reports/pad_pilot_2/config.json": "8635912497af426381be997ed1705b1359bd804aef0b5c4792d8cf694ccf1131",
+    "reports/pad_pilot_2/trials.csv": "5589b19ca59250118f38436f10ac2982c84339938700ebd82907d8d78c7913c0"
+  },
+  "baseline_tests": {
+    "run": 580,
+    "passed": 580,
+    "failures": 0,
+    "skips": 0,
+    "log": "docs/evidence/team-baseline-tests.txt"
+  },
+  "gallery_summary": {
+    "id": "member_001",
+    "templates": 30,
+    "dimension": 128,
+    "owner": "UNCONFIRMED"
+  },
+  "effective_liveness_config": {
+    "camera": {
+      "device": 0,
+      "backend": "auto",
+      "width": 640,
+      "height": 480,
+      "fps": 30.0
+    },
+    "window_title": "BTL AI - PAD and random challenge",
+    "mirror": true,
+    "duration_seconds": 60.0,
+    "warmup_frames": 10,
+    "log_directory": "/home/xuan-huan/Downloads/HUST- ARTIFICIAL INTELLIGENT/BTL-AI/logs/private",
+    "stage": 3,
+    "face_detector": {
+      "model_path": "/home/xuan-huan/Downloads/HUST- ARTIFICIAL INTELLIGENT/BTL-AI/models/public_models/face_detection_yunet_2023mar.onnx",
+      "model_sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+      "score_threshold": 0.8,
+      "nms_threshold": 0.3,
+      "top_k": 5000,
+      "min_face_size": 48,
+      "min_blur_variance": 40.0,
+      "min_quality_score": 0.9
+    },
+    "tracker": {
+      "min_iou": 0.25,
+      "ambiguity_margin": 0.15,
+      "max_missing_ms": 500,
+      "reacquire_max_ms": 300,
+      "reacquire_min_iou": 0.5
+    },
+    "recognition": {
+      "model_path": "/home/xuan-huan/Downloads/HUST- ARTIFICIAL INTELLIGENT/BTL-AI/models/public_models/face_recognition_sface_2021dec.onnx",
+      "model_sha256": "0ba9fbfa01b5270c96627c4ef784da859931e02f04419c829e83484087c34e79",
+      "database_path": "/home/xuan-huan/Downloads/HUST- ARTIFICIAL INTELLIGENT/BTL-AI/data/processed/members.npz",
+      "allowed_member_ids": [
+        "member_001"
+      ],
+      "similarity_threshold": 0.5,
+      "match_margin": 0.05,
+      "stable_frames": 5,
+      "max_templates_per_member": 64
+    },
+    "enrollment": {
+      "samples_per_pose": 10,
+      "sample_interval_ms": 700,
+      "duplicate_cosine_threshold": 0.9995,
+      "min_subject_similarity": 0.55,
+      "yaw_threshold": 0.15,
+      "timeout_seconds": 180.0
+    },
+    "pad": {
+      "model_path": "/home/xuan-huan/Downloads/HUST- ARTIFICIAL INTELLIGENT/BTL-AI/models/public_models/MiniFASNetV2.onnx",
+      "model_sha256": "b32929adc2d9c34b9486f8c4c7bc97c1b69bc0ea9befefc380e4faae4e463907",
+      "crop_scale": 2.7,
+      "min_crop_scale": 2.0,
+      "live_threshold": 0.9,
+      "spoof_threshold": 0.2,
+      "stable_frames": 3
+    },
+    "challenge": {
+      "turns": 3,
+      "turn_threshold": 0.15,
+      "center_threshold": 0.07,
+      "hold_frames": 3,
+      "hold_ms": 250,
+      "step_timeout_ms": 6000,
+      "session_timeout_ms": 35000,
+      "max_observation_gap_ms": 500,
+      "valid_for_ms": 10000,
+      "retry_cooldown_ms": 2000
+    },
+    "authorization": null
+  }
+}

@@ -1,0 +1,471 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-12",
+  "scope": "SINGLE_PARTICIPANT_CROWD_PIPELINE_VALIDATION",
+  "previous_attempts_preserved": true,
+  "attempts": [
+    {
+      "schema_version": 1,
+      "case_id": "C01",
+      "status": "MEASURED_NO_VERIFIED_MEMBER",
+      "operator_declared_ground_truth": "LIVE",
+      "expected_identity": "xuan_huan",
+      "session_id": "20261212T011940-038d3b30",
+      "frames": 921,
+      "measured_seconds": 60.086092,
+      "fps": 15.328,
+      "verdict_counts": {
+        "TRUE": 0,
+        "FALSE": 0,
+        "SPOOF": 0,
+        "PENDING": 252,
+        "UNKNOWN": 669
+      },
+      "identity_counts": {
+        "UNKNOWN": 10,
+        "xuan_huan": 911
+      },
+      "passive_counts": {
+        "UNCERTAIN": 566,
+        "LIVE": 355
+      },
+      "challenge_counts": {
+        "CANCELLED": 566,
+        "NOT_STARTED": 7,
+        "ACTIVE": 314,
+        "FAILED": 1,
+        "COOLDOWN": 33
+      },
+      "liveness_reasons": {
+        "IDENTITY_NOT_CONFIRMED": 8,
+        "LIVE_STABILIZING": 97,
+        "HOLDING_POSE": 16,
+        "WAITING_FOR_POSE": 196,
+        "INSUFFICIENT_CONTEXT": 562,
+        "STEP_COMPLETED": 5,
+        "LOW_QUALITY": 2,
+        "STEP_TIMEOUT": 1,
+        "CHALLENGE_REQUIRED": 34
+      },
+      "ever_armed": false,
+      "final_verdicts": [
+        {
+          "track_id": 1,
+          "continuity_epoch": 0,
+          "label": "PENDING",
+          "identity": "xuan_huan",
+          "reason": "CHALLENGE_PENDING"
+        }
+      ],
+      "max_challenge_step": 1,
+      "max_faces": 1,
+      "commands_emitted": 0,
+      "errors": [],
+      "camera_closed": true,
+      "raw_paths": {
+        "summary": "logs/private/20261212T011940-038d3b30.json",
+        "frames": "logs/private/20261212T011940-038d3b30.jsonl"
+      },
+      "raw_sha256": {
+        "summary": "edd8d4f0ffe3546c2b95edebb05808493c90085a95583495f91df02bd0b82cf6",
+        "frames": "fb46b2ed3424e51a48b1b3965cae8e4422e5a2c5d07f9858f9d2cafae8dda859"
+      },
+      "original_gallery_unchanged": true,
+      "model_or_threshold_changes": false,
+      "media_saved": false,
+      "scope": "Single user validation; not outsider/crowd accuracy; retry must retain this attempt",
+      "remaining_tests": {
+        "LIVE_TRUE": "NOT_OBSERVED",
+        "phone_photo": "NOT_MEASURED",
+        "real_plus_photo": "NOT_MEASURED",
+        "outsider_FALSE": "NOT_MEASURED"
+      }
+    },
+    {
+      "schema_version": 1,
+      "case_id": "C01_R001",
+      "repeat_of": "C01",
+      "status": "MEASURED_CHALLENGE_PASSED_AUTH_BLOCKED_CLOCK_BUG",
+      "session_id": "20261212T012318-e6d68c99",
+      "operator_declared_ground_truth": "LIVE",
+      "expected_identity": "xuan_huan",
+      "frames": 1275,
+      "measured_seconds": 90.035341,
+      "fps": 14.161,
+      "verdict_counts": {
+        "TRUE": 0,
+        "FALSE": 0,
+        "SPOOF": 0,
+        "PENDING": 1271,
+        "UNKNOWN": 4
+      },
+      "identity_counts": {
+        "UNKNOWN": 4,
+        "xuan_huan": 1271
+      },
+      "passive_counts": {
+        "LIVE": 1275
+      },
+      "challenge_counts": {
+        "NOT_STARTED": 7,
+        "ACTIVE": 892,
+        "FAILED": 2,
+        "COOLDOWN": 92,
+        "PASSED": 280,
+        "EXPIRED": 2
+      },
+      "liveness_reasons": {
+        "IDENTITY_NOT_CONFIRMED": 4,
+        "WAITING_FOR_POSE": 784,
+        "HOLDING_POSE": 92,
+        "STEP_COMPLETED": 16,
+        "STEP_TIMEOUT": 2,
+        "CHALLENGE_REQUIRED": 95,
+        "PAD_AND_CHALLENGE_PASSED": 280,
+        "VALIDITY_EXPIRED": 2
+      },
+      "authorization_reasons": {
+        "IDENTITY_NOT_CONFIRMED": 4,
+        "CHALLENGE_PENDING": 892,
+        "LIVENESS_NOT_CONFIRMED": 99,
+        "INVALID_LIVENESS_DEADLINE": 2,
+        "REAUTH_REQUIRED": 278
+      },
+      "ever_armed": false,
+      "max_challenge_step": 7,
+      "max_faces": 1,
+      "final_verdicts": [
+        {
+          "track_id": 1,
+          "continuity_epoch": 0,
+          "label": "PENDING",
+          "identity": "xuan_huan",
+          "reason": "LIVENESS_NOT_CONFIRMED"
+        }
+      ],
+      "root_cause": {
+        "first_passed_frame_id": 672,
+        "frame_timestamp_ms": 3237010,
+        "published_deadline_ms": 3247052,
+        "source_deadline_upper_bound_ms": 3247010,
+        "excess_ms": 42,
+        "policy_reason": "INVALID_LIVENESS_DEADLINE"
+      },
+      "commands_emitted": 0,
+      "errors": [],
+      "camera_closed": true,
+      "media_saved": false,
+      "raw_paths": {
+        "summary": "logs/private/20261212T012318-e6d68c99.json",
+        "frames": "logs/private/20261212T012318-e6d68c99.jsonl"
+      },
+      "raw_sha256": {
+        "summary": "8f2fe9d73fefb7c254e7a3a8b688d3ca0d4b5267ca3030824cdb916d5c195224",
+        "frames": "d97a3d0076e30ce6549e206134c8423183d1d6ac18fef59c6280c99cc7331a94"
+      },
+      "scope": "Single genuine validation; no outsider/attack/crowd performance measured; raw results retained"
+    },
+    {
+      "schema_version": 1,
+      "case_id": "C01",
+      "status": "MEASURED_TRUE_OBSERVED_AFTER_CLOCK_FIX",
+      "session_id": "20261212T013019-da5cf8c5",
+      "operator_declared_ground_truth": "LIVE",
+      "expected_identity": "xuan_huan",
+      "measured_seconds": 90.01653,
+      "frames": 1231,
+      "fps": 13.675,
+      "verdict_counts": {
+        "TRUE": 409,
+        "FALSE": 0,
+        "SPOOF": 0,
+        "PENDING": 818,
+        "UNKNOWN": 4
+      },
+      "identity_counts": {
+        "UNKNOWN": 4,
+        "xuan_huan": 1227
+      },
+      "passive_counts": {
+        "LIVE": 1231
+      },
+      "challenge_counts": {
+        "NOT_STARTED": 5,
+        "ACTIVE": 731,
+        "PASSED": 409,
+        "EXPIRED": 3,
+        "COOLDOWN": 83
+      },
+      "liveness_reasons": {
+        "IDENTITY_NOT_CONFIRMED": 4,
+        "WAITING_FOR_POSE": 598,
+        "HOLDING_POSE": 112,
+        "STEP_COMPLETED": 21,
+        "PAD_AND_CHALLENGE_PASSED": 409,
+        "VALIDITY_EXPIRED": 3,
+        "CHALLENGE_REQUIRED": 84
+      },
+      "authorization_reasons": {
+        "IDENTITY_NOT_CONFIRMED": 4,
+        "CHALLENGE_PENDING": 731,
+        "FRESH_CHALLENGE_VERIFIED": 3,
+        "AUTHENTICATED_CURRENT_TRACK": 406,
+        "LIVENESS_NOT_CONFIRMED": 87
+      },
+      "ever_armed": true,
+      "verification_sessions": 3,
+      "safe_stop_requests": 3,
+      "final_verdicts": [
+        {
+          "track_id": 1,
+          "continuity_epoch": 0,
+          "label": "PENDING",
+          "identity": "xuan_huan",
+          "reason": "CHALLENGE_PENDING"
+        }
+      ],
+      "first_true_frame": 242,
+      "first_true_arrival_delta_ms": 17020,
+      "latency_scope": "Difference between host arrival timestamps of first logged and first TRUE frame; not camera exposure/display/command latency",
+      "first_true_deadline_ms": 3638717,
+      "first_true_timestamp_ms": 3628717,
+      "max_faces": 1,
+      "commands_emitted": 0,
+      "errors": [],
+      "camera_closed": true,
+      "media_saved": false,
+      "raw_paths": {
+        "summary": "logs/private/20261212T013019-da5cf8c5.json",
+        "frames": "logs/private/20261212T013019-da5cf8c5.jsonl"
+      },
+      "raw_sha256": {
+        "summary": "25df7addb9e3250cdcef48706c200261f6e1e07af36f155dfb5ca333ee5b5e7d",
+        "frames": "03288061bd834f48e5c60fd492e68b78693e46a115770a947e42d9219a7732dd"
+      },
+      "scope": "One genuine validation session, three expiring authentications; not 409 independent tests, no attack/outsider/crowd accuracy"
+    },
+    {
+      "schema_version": 1,
+      "case_id": "C02",
+      "status": "MEASURED_SPOOF_OBSERVED_NO_TRUE",
+      "session_id": "20261212T013344-09a77893",
+      "operator_declared_ground_truth": "SPOOF",
+      "presentation": "PHONE_PHOTO_SELF",
+      "operator_post_confirmation": {
+        "case_id": "C02",
+        "confirmed_at_utc": "2026-12-12T01:37:02.537173+00:00",
+        "static_photo_continuous": true,
+        "real_face_outside_frame": true,
+        "source": "User post-trial confirmation in chat"
+      },
+      "measured_seconds": 60.046985,
+      "frames": 1057,
+      "fps": 17.603,
+      "detected_face_counts": {
+        "0": 392,
+        "1": 665
+      },
+      "verdict_counts": {
+        "TRUE": 0,
+        "FALSE": 0,
+        "SPOOF": 286,
+        "PENDING": 0,
+        "UNKNOWN": 393
+      },
+      "identity_counts": {
+        "UNKNOWN": 302,
+        "xuan_huan": 377
+      },
+      "passive_counts": {
+        "UNCERTAIN": 309,
+        "SPOOF": 370
+      },
+      "challenge_counts": {
+        "CANCELLED": 679
+      },
+      "liveness_reasons": {
+        "LOW_QUALITY": 194,
+        "IDENTITY_NOT_CONFIRMED": 93,
+        "INSUFFICIENT_CONTEXT": 92,
+        "TRACK_OCCLUDED": 14,
+        "TRACK_REACQUIRED": 1,
+        "SUSTAINED_SPOOF": 285
+      },
+      "ever_passive_live": false,
+      "ever_temporal_live": false,
+      "ever_true": false,
+      "ever_armed": false,
+      "final_verdicts": [
+        {
+          "track_id": 2,
+          "continuity_epoch": 1,
+          "label": "SPOOF",
+          "identity": "xuan_huan",
+          "reason": "SUSTAINED_TRACK_SPOOF"
+        }
+      ],
+      "commands_emitted": 0,
+      "errors": [],
+      "camera_closed": true,
+      "media_saved": false,
+      "raw_paths": {
+        "summary": "logs/private/20261212T013344-09a77893.json",
+        "frames": "logs/private/20261212T013344-09a77893.jsonl"
+      },
+      "raw_sha256": {
+        "summary": "9140633ca1a8e04aaa09578f3bc960570ee89174f544d531a6e4af4575646879",
+        "frames": "c24d1752491e7a4cacd4d801e0a1c28a0b9e76c1eb6fb50e0a2d20ea0f71b0b9"
+      },
+      "scope": "One displayed-photo validation session; track observations are not independent trials; no outsider/crowd accuracy"
+    },
+    {
+      "schema_version": 1,
+      "case_id": "C03",
+      "session_id": "20261212T013702-e7f46ecb",
+      "status": "MIXED_SCENARIO_NOT_VALIDATED",
+      "scope": "REAL_FACE_PLUS_PHONE_PHOTO_NOT_MULTIPLE_REAL_PEOPLE_NOT_SOLO_PAD",
+      "frames": 828,
+      "measured_seconds": 60.026613,
+      "fps": 13.794,
+      "detected_face_counts": {
+        "1": 826,
+        "2": 2
+      },
+      "verdict_counts": {
+        "UNKNOWN": 203,
+        "PENDING": 634,
+        "TRUE": 7
+      },
+      "liveness_reasons": {
+        "IDENTITY_NOT_CONFIRMED": 29,
+        "INSUFFICIENT_CONTEXT": 66,
+        "INCONCLUSIVE_SCORE": 18,
+        "LIVE_STABILIZING": 13,
+        "LOW_QUALITY": 38,
+        "WAITING_FOR_POSE": 437,
+        "STEP_COMPLETED": 11,
+        "HOLDING_POSE": 59,
+        "STEP_TIMEOUT": 2,
+        "CHALLENGE_REQUIRED": 53,
+        "PAD_AND_CHALLENGE_PASSED": 79,
+        "TRACK_OCCLUDED": 14,
+        "CONFLICTING_PAD_EVIDENCE": 24,
+        "PAD_CROP_OTHER_FACE": 1
+      },
+      "authorization_reasons": {
+        "IDENTITY_NOT_CONFIRMED": 29,
+        "PAD_NOT_LIVE": 109,
+        "CHALLENGE_PENDING": 520,
+        "LOW_QUALITY": 37,
+        "IDENTITY_CHANGED": 1,
+        "LIVENESS_NOT_CONFIRMED": 55,
+        "FRESH_CHALLENGE_VERIFIED": 1,
+        "AUTHENTICATED_CURRENT_TRACK": 6,
+        "REAUTH_REQUIRED": 72,
+        "TRACK_OCCLUDED": 14
+      },
+      "true_observations": [
+        {
+          "frame_id": 719,
+          "track_id": 1,
+          "continuity_epoch": 0,
+          "detected_faces": 1
+        },
+        {
+          "frame_id": 720,
+          "track_id": 1,
+          "continuity_epoch": 0,
+          "detected_faces": 1
+        },
+        {
+          "frame_id": 721,
+          "track_id": 1,
+          "continuity_epoch": 0,
+          "detected_faces": 1
+        },
+        {
+          "frame_id": 722,
+          "track_id": 1,
+          "continuity_epoch": 0,
+          "detected_faces": 1
+        },
+        {
+          "frame_id": 723,
+          "track_id": 1,
+          "continuity_epoch": 0,
+          "detected_faces": 1
+        },
+        {
+          "frame_id": 724,
+          "track_id": 1,
+          "continuity_epoch": 0,
+          "detected_faces": 1
+        },
+        {
+          "frame_id": 725,
+          "track_id": 1,
+          "continuity_epoch": 0,
+          "detected_faces": 1
+        }
+      ],
+      "operator_review": {
+        "case_id": "C03",
+        "confirmed_at_utc": "2026-12-12T01:40:50.285120+00:00",
+        "track_1_role": "REAL_FACE",
+        "phone_quality_issue": true,
+        "description": "Phone photo small, glare, blurred or out of frame",
+        "source": "User post-trial review; no pixel recording available",
+        "status": "MIXED_SCENARIO_NOT_VALIDATED"
+      },
+      "commands_emitted": 0,
+      "errors": [],
+      "camera_closed": true,
+      "media_saved": false,
+      "raw_paths": {
+        "summary": "logs/private/20261212T013702-e7f46ecb.json",
+        "frames": "logs/private/20261212T013702-e7f46ecb.jsonl"
+      },
+      "raw_sha256": {
+        "summary": "6fcf60d85b90df7c6c3bf2b55e2769e948bdb187833737508b1e1c9d551d3720",
+        "frames": "3ef01cf4077156d9d06ea7064c37d93f28985e978c5a959adc4c2b162a8c9830"
+      },
+      "limitations": [
+        "7 TRUE observations map to real face by operator report, no pixel recording to independently verify",
+        "Two faces in 2/828 frames only; photo quality insufficient for mixed-case validation",
+        "No claim of simultaneous real TRUE and phone SPOOF"
+      ]
+    }
+  ],
+  "software_regression_tests": 676,
+  "unchanged": [
+    "checkpoint",
+    "quality",
+    "crop",
+    "recognition/PAD thresholds",
+    "temporal veto",
+    "authorization TTL/policy"
+  ],
+  "not_measured": [
+    "outsider FALSE",
+    "simultaneous multiple real people",
+    "gesture ownership",
+    "camera IP",
+    "SPI",
+    "photo/video generalization"
+  ],
+  "protected_originals_unchanged": {
+    "data/processed/members.npz": true,
+    "config/liveness.yaml": true,
+    "config/pad_optimization.yaml": true,
+    "config/team_members.yaml": true,
+    "config/team_auth.yaml": true,
+    "models/public_models/MiniFASNetV2.onnx": true,
+    "models/public_models/face_detection_yunet_2023mar.onnx": true,
+    "models/public_models/face_recognition_sface_2021dec.onnx": true,
+    "reports/pad_single_member_test_20261210T080253Z/trials.csv": true,
+    "reports/pad_single_member_test_20261210T080253Z/frame_predictions.csv": true,
+    "outputs/collection_high_quality_20261210/sources.json": true,
+    "outputs/collection_high_quality_20261210/selection.json": true
+  },
+  "calibration_evidence": "docs/evidence/crowd-framing-20261212-summary.json"
+}

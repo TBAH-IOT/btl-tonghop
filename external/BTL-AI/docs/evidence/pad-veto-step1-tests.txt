@@ -1,0 +1,12 @@
+test_burst_needs_elapsed_time_not_just_frame_count (tests.unit.test_pad_trial_diagnosis.TrialDiagnosisTests.test_burst_needs_elapsed_time_not_just_frame_count) ... ok
+test_clock_gap_breaks_even_consecutive_spoof (tests.unit.test_pad_trial_diagnosis.TrialDiagnosisTests.test_clock_gap_breaks_even_consecutive_spoof) ... ok
+test_missing_trial_and_corrupt_raw_score_are_rejected (tests.unit.test_pad_trial_diagnosis.TrialDiagnosisTests.test_missing_trial_and_corrupt_raw_score_are_rejected) ... ok
+test_private_output_contains_all_prefixes_and_cannot_overwrite_source (tests.unit.test_pad_trial_diagnosis.TrialDiagnosisTests.test_private_output_contains_all_prefixes_and_cannot_overwrite_source) ... ok
+test_single_frame_veto_is_distinct_from_later_reliable_burst (tests.unit.test_pad_trial_diagnosis.TrialDiagnosisTests.test_single_frame_veto_is_distinct_from_later_reliable_burst) ... ok
+test_stable_negative_latch_is_identified_when_it_really_occurs (tests.unit.test_pad_trial_diagnosis.TrialDiagnosisTests.test_stable_negative_latch_is_identified_when_it_really_occurs) ... ok
+test_unscored_unknown_remains_quality_nonresponse (tests.unit.test_pad_trial_diagnosis.TrialDiagnosisTests.test_unscored_unknown_remains_quality_nonresponse) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.060s
+
+OK
