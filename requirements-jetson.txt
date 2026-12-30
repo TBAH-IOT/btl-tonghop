@@ -1,0 +1,9 @@
+# Runtime for the optimized launcher on the repo's supported Python >= 3.11.
+# PyTorch/torchvision are only needed for fallback, training or ONNX export.
+# The bundled cp38 wheel is for an existing, separately adapted Python 3.8 setup.
+numpy>=2.0,<3
+opencv-contrib-python==4.13.0.92
+PyYAML>=6,<7
+Pillow>=10,<13
+mediapipe>=1.4,<2
+onnxruntime>=1.16.3,<2

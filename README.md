@@ -40,6 +40,47 @@ Gallery đi kèm repo hiện có `xuan_huan`, `anh_hao`, `van_hoang`.
 
 Linux/Jetson: `./setup.sh` rồi `./run.sh --face off` hoặc `./run.sh --face passive`.
 
+## Bản AI tối ưu cho Jetson
+
+Đã tích hợp gói bàn giao `btl-jetson-toi-uu`: model chữ dùng ONNX Runtime, mặt và Pose chạy ở luồng nền,
+và chỉ bám một bàn tay khi đang viết. Chạy bằng `chay_jetson.py` để bật các tối ưu này.
+Model ONNX và dữ liệu cá nhân hoá được quản lý tại `models/jetson/personalized_v5/`,
+không phụ thuộc vào việc chép model vào thư mục `external/` đang bị Git bỏ qua.
+
+Với môi trường đã cài theo `setup.sh` (Python ≥ 3.11):
+
+```bash
+git pull --ff-only
+.venv/bin/python -m pip install 'onnxruntime>=1.16.3,<2'
+.venv/bin/python kiem_tra.py
+.venv/bin/python chay_jetson.py --source 0 --face off --host 0.0.0.0
+```
+
+`kiem_tra.py` phải kết thúc bằng `DAT`. Có thể dùng `--chi-chu` để chỉ đối chiếu 36 mẫu chữ,
+không chạy MediaPipe. Sau khi thử ổn, đổi `--face off` thành `--face passive`.
+Mở `http://<IP-Jetson>:8770/` trên laptop. `requirements-jetson.txt` cung cấp các thư viện chạy
+cho Python ≥ 3.11 khi không cần cài PyTorch; vẫn cần tải hai repo và model MediaPipe theo `setup.sh`.
+
+Với camera GStreamer đã thiết lập trên Jetson:
+
+```bash
+export BTL_GST='rtspsrc location=rtsp://... ! rtph264depay ! h264parse ! nvv4l2decoder ! nvvidconv ! video/x-raw ! appsink'
+.venv/bin/python chay_jetson.py --face off --host 0.0.0.0
+```
+
+Cũng có thể dùng `BTL_GST_FILE` trỏ tới file Python chứa chuỗi `appsink`, hoặc file sẵn có `~/test_cam.py`.
+`--source` nhận webcam, video, RTSP hoặc chuỗi GStreamer; nếu không chỉ định, launcher dùng nguồn camera
+từ cấu hình/biến môi trường như chương trình gốc. Bộ giải mã NVIDIA cần GStreamer/JetPack phù hợp trên Jetson.
+
+Wheel trong `wheels/` chỉ dành cho **Linux aarch64, CPython 3.8** và môi trường Jetson Python 3.8 đã được điều chỉnh riêng.
+Repo hiện vẫn yêu cầu Python ≥ 3.11; wheel đó không làm bản cài mới tương thích Python 3.8.
+Xem [BAN_GIAO.md](BAN_GIAO.md) để cài vào môi trường cũ, đọc kết quả đo và các biến tuỳ chỉnh.
+
+SPI thật vẫn cần các xác nhận trong cấu hình, model đã nghiệm thu và xác thực khuôn mặt.
+`BTL_CHU_NHO=1` chỉ dùng thử nghiệm, bị chặn khi bật `--spi`.
+Kết quả mặt/Pose ở luồng nền được dùng tối đa 700 ms mặc định; cần đo lại độ trễ và độ chính xác
+trên Jetson/camera thật trước khi nối động cơ.
+
 ## Thao tác viết
 
 | Cử chỉ tay phải | Tác dụng |

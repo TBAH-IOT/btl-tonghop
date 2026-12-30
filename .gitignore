@@ -1,6 +1,9 @@
 .venv/
+.venv38/
+.venv-jetson/
 external/
 models/*.task
 runs/
 __pycache__/
 .pytest_cache/
+*.pyc
